@@ -1,11 +1,14 @@
 ## AngularJS 2.0
 http://ng-learn.org/2014/03/AngularJS-2-Status-Preview/
 https://blog.angularjs.org/
+http://angularjs.io/
 
 * Performance improvements
 * Precompilation
 * Officially supports Script Languages like ES5, ES6, Typescript and Dart
 * Browser Compatiblity: IE 9, 10, 11, Microsoft Edge, Safari, Firefox, Chrome, Mobile Safari, and Android 4.1+
+
+> From what I have seen with ngEurope, Angular 2.0 will most likely be coming out in Mid 2016.  There are no official release dates as of current.
 
 [Scala vs. Typescript](http://www.slideshare.net/razvanc/quick-typescript-vs-scala-sample)
 
