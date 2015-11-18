@@ -21,3 +21,6 @@ ScalaJS for Angular 2.0 is still under development:
 > WARNING: This is work in progress (not even alpha, more like a playground)!
 * https://github.com/jokade/angulate2
 * http://www.scala-js.org/doc/js-interoperability.html
+
+## Aurelia
+[http://aurelia.io/](http://aurelia.io/)
