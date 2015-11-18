@@ -24,3 +24,7 @@ ScalaJS for Angular 2.0 is still under development:
 
 ## Aurelia
 [http://aurelia.io/](http://aurelia.io/)
+
+## Schlussfolgerung
+Aufgrund des unbekannten Releasedatums (wahrscheinlich Mitte 2016) sollte die Neuentwicklung der produktiven App basierend auf einer aktuellen 1.x Version (bspw. 1.5) erfolgen. 
+Zur einfacheren Portierung sollte aber eine von AngularJS 2.0 unterstütze Sprache wie TypeScript eingeführt werden.
