@@ -1,7 +1,10 @@
 ## AngularJS 2.0
 http://ng-learn.org/2014/03/AngularJS-2-Status-Preview/
+
 https://blog.angularjs.org/
+
 http://angularjs.io/
+
 [AngularJS 2.0 Roadmap / Issues](https://github.com/angular/angular/milestones)
 
 * Performance improvements
