@@ -11,6 +11,6 @@ https://blog.angularjs.org/
 
 ## ScalaJS
 ScalaJS for Angular 2.0 is still under development:
-* https://github.com/jokade/angulate2
-
 > WARNING: This is work in progress (not even alpha, more like a playground)!
+* https://github.com/jokade/angulate2
+* http://www.scala-js.org/doc/js-interoperability.html
