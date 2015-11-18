@@ -1,0 +1,16 @@
+## AngularJS 2.0
+http://ng-learn.org/2014/03/AngularJS-2-Status-Preview/
+https://blog.angularjs.org/
+
+* Performance improvements
+* Precompilation
+* Officially supports Script Languages like ES5, ES6, Typescript and Dart
+* Browser Compatiblity: IE 9, 10, 11, Microsoft Edge, Safari, Firefox, Chrome, Mobile Safari, and Android 4.1+
+
+[Scala vs. Typescript](http://www.slideshare.net/razvanc/quick-typescript-vs-scala-sample)
+
+## ScalaJS
+ScalaJS for Angular 2.0 is still under development:
+* https://github.com/jokade/angulate2
+
+> WARNING: This is work in progress (not even alpha, more like a playground)!
