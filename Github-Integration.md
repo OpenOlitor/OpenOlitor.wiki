@@ -6,3 +6,8 @@ Evaluation von möglichen Github Services, welche für OpenSource Projekte frei 
 * [Code climate](https://github.com/integrations/code-climate) - static code analysis
 * [Codecov](https://github.com/integrations/codecov) - Code coverage
 * [Codacy](https://github.com/integrations/codacy) - Automated code review analog sonar
+* [Bintray](https://bintray.com/) - Automated software distribution
+
+### Deployment
+* [Google Container Engine](https://cloud.google.com/container-engine/) - Deploy Docker images
+* [OpenShift Online](https://openshift.redhat.com)
