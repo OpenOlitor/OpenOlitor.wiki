@@ -11,3 +11,5 @@ Evaluation von möglichen Github Services, welche für OpenSource Projekte frei 
 ### Deployment
 * [Google Container Engine](https://cloud.google.com/container-engine/) - Deploy Docker images
 * [OpenShift Online](https://openshift.redhat.com)
+* [Nodejitsu](https://opensource.jit.su/)
+* [Heroku](https://dashboard.heroku.com)
