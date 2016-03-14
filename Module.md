@@ -1,4 +1,6 @@
-|    | Modul  Module        | Paket Paquet                                        | Stand Etat                               |
+Folgende Module sind zur Umsetzung vorgesehen. Wir publizieren den jeweiligen Entwicklungsstand auf dieser Seite.
+
+| Nr | Modul / Module        | Paket / Paquet                                        | Stand / Etat                               |
 |----|----------------------|-----------------------------------------------------|------------------------------------------|
 | 1  | Kernfunktionalität   |                                                     |                                          |
 | 1a |                      | Softwareplattform                                   | Client & Server: ok PDF generieren: TBD  |
