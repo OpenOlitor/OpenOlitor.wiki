@@ -1,5 +1,5 @@
 # Dokumentation
 
-## ## Glossar
+** Glossar
 
 Teilnehmer (Kunde) = 
