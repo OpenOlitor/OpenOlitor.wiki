@@ -2,4 +2,4 @@
 
 ** Glossar
 
-* Teilnehmer (Kunde) = 
+Teilnehmer (Kunde) = 
