@@ -19,6 +19,9 @@ OpenOlitor kann für die verschiedenen Formen von Initiativen der regionalen Ver
 
 Obwohl das Abonnement im Zentrum steht, kann mit OpenOlitor das ganze soziale Umfeld einer Initiative abgebildet werden (also nicht nur AbonnentInnen, sondern auch GönnerInnen, Genossenschaftsmitglieder, etc.).
 
+# Stammdaten und Module
+
+
 ***
 # Glossar
 * Teilnehmer (Kunde) = 
