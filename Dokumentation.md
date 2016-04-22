@@ -24,4 +24,3 @@ Obwohl das Abonnement im Zentrum steht, kann mit OpenOlitor das ganze soziale Um
 
 ***
 # Glossar
-* Teilnehmer (Kunde) = 
