@@ -1,5 +1,3 @@
-## ## Dokumentation
+Glossar
 
-## ## ## Glossar
-
-Teilnehmer (Kunde) = 
+* Teilnehmer (Kunde) = 
