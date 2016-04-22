@@ -13,6 +13,10 @@ OpenOlitor ist nicht auf eine spezifische Form der regionalen Vertragslandwirtsc
 * Betrieb, selbst eine Produktion von Lebensmitteln betreibt und mit KonsumentInnen Verträge über den Bezug von Lebensmitteln in Abonnementsform abschliesst.
 * usw.
 
+### Soziales Leben rund um eine Initiative abbilden
+
+Obwohl das Abonnement im Zentrum steht, kann mit OpenOlitor das ganze soziale Umfeld einer Initiative abgebildet werden (also nicht nur AbonnentInnen, sondern auch GönnerInnen, Genossenschaftsmitglieder, etc.).
+
 ***
 # Glossar
 * Teilnehmer (Kunde) = 
