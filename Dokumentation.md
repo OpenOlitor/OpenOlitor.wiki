@@ -13,6 +13,8 @@ OpenOlitor ist nicht auf eine spezifische Form der regionalen Vertragslandwirtsc
 * Betrieb, selbst eine Produktion von Lebensmitteln betreibt und mit KonsumentInnen Verträge über den Bezug von Lebensmitteln in Abonnementsform abschliesst.
 * usw.
 
+OpenOlitor kann für die verschiedenen Formen von Initiativen der regionalen Vertragslandwirtschaft (oder Direktvermarktung im Abonnementssystem) konfiguriert werden: Es kann mit oder ohne Abwesenheiten-Funktion gearbeitet werden, die Abonnements können frei gestaltet werden (Jahresabos, Abos pro Saison, etc.). Eine Initiative kann von OpenOlitor neben den Stammdaten auch nur einzelne Module verwenden.
+
 ### Soziales Leben rund um eine Initiative abbilden
 
 Obwohl das Abonnement im Zentrum steht, kann mit OpenOlitor das ganze soziale Umfeld einer Initiative abgebildet werden (also nicht nur AbonnentInnen, sondern auch GönnerInnen, Genossenschaftsmitglieder, etc.).
