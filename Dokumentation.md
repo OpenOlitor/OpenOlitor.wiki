@@ -1,5 +1,4 @@
-Glossar
+
 ***
-
-
+Glossar
 * Teilnehmer (Kunde) = 
