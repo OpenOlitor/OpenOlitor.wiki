@@ -1,6 +1,6 @@
 # Einleitung
 
-OpenOlitor ist eine Administrations-Plattform für Initiativen der regionalen Vertragslandwirtschaft (agriculture contractuelle de proximité, ACP) und für weitere Formen der Vermarktung von landwirtschaftlichen Produktion in Abonnements-Form. Das Abonnement für den Bezug von Nahrungsmitteln prägt die Software. OpenOlitor bildet zur Zeit keine Shop-Funktionen ab.
+OpenOlitor ist eine Administrations-Plattform für Initiativen der regionalen Vertragslandwirtschaft, RVL, die in der Romandie agriculture contractuelle de proximité, ACP, genannt wird. OpenOlitor eignet sich auch für weitere Formen der Vermarktung von landwirtschaftlichen Produktion in Abonnements-Form. Das Abonnement für den Bezug von Nahrungsmitteln prägt die Software. OpenOlitor bildet zur Zeit keine Shop-Funktionen ab.
 
 OpenOlitor ist nicht auf eine spezifische Form der regionalen Vertragslandwirtschaft ausgerichtet, sondern bildet verschiedene RVL-Formen administrativ ab:
 
