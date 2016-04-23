@@ -29,7 +29,11 @@ Bei den Projekteinstellungen (unter "Einstellungen" in der Navigation links) wer
 
 Weiter sind in den Projekteinstellungen Konfigurationsmöglichkeiten enthalten. Dort kann zum einen festgelegt werden, ob die Preise von Produkten im Tool eine Rolle spielen sollen oder nicht. Wenn mit Produktpreisen gearbeitet wird, kann zusätzlich festgelegt werden, ob diese Preise in der Produkteliste fix hinterlegt werden (und damit auch in der Korbplanung so übernommen werden) oder ob die Preise editierbar sein sollen.
 
-Fixe Preise sind in RVL-Initiativen verbreitet, es gibt aber auch Formen der Vertragslandwirtschaft oder der DIrektvermarktung im Abosystem, wo Tages-, Wochen- oder Monatspreise zum Einsatz kommen. Für die weitere Entwicklung von OpenOlitor besteht die Möglichkeit, veröffentlichte Preislisten zu importieren, damit wechselnde Preis nicht vollständig manuell eingegeben werden müssen.
+Fixe Preise sind in RVL-Initiativen verbreitet, es gibt aber auch Formen der Vertragslandwirtschaft oder der DIrektvermarktung im Abosystem, wo Tages-, Wochen- oder Monatspreise zum Einsatz kommen. Im Rahmen der weiteren Entwicklung von OpenOlitor besteht die Möglichkeit, veröffentlichte Preislisten zu importieren, damit wechselnde Preis nicht vollständig manuell eingegeben werden müssen.
+
+Ebenfalls in den Projekteinstellungen wird festgelegt, ob Email-Adressen von Teilnehmern (Kunden) obligatorische Felder sind oder nicht.
+
+In der Konfiguration können zusätzlich Eigenschaften (Flags) konfiguriert werden, die den einzelnen Teilnehmer zugeordnet werden können (einfache oder mehrfache Zuteilung). Hat eine Initiative beispielsweise die Flags "Abonnentin", "Gönnerin", "Interessierte" und "Genossenschafterin" definiert, können diese den einzelnen Teilnehmerinnen zugeordnet werden, was ein späteres Filtern, beispielsweise für die Erstellung von Serienbriefen oder Serienmails für einzelne der Gruppen, die durch Flags definiert wurden, aus OpenOlitor ermöglicht.
 
 
 
