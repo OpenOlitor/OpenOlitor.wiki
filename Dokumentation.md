@@ -1,3 +1,5 @@
+Diese Dokumentation ist derzeit in Erarbeitung (keine definitive Version)
+
 # Einleitung
 
 ### Prägendes Element: Das Abonnement
