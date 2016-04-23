@@ -21,7 +21,17 @@ OpenOlitor kann für die verschiedenen Formen von Initiativen der regionalen Ver
 
 Obwohl das Abonnement im Zentrum steht, kann mit OpenOlitor das ganze soziale Umfeld einer Initiative abgebildet werden (also nicht nur AbonnentInnen, sondern auch GönnerInnen, Genossenschaftsmitglieder, etc.).
 
-# Stammdaten und Module
+# Projekteinstellungen, Stammdaten und Module
+
+### Projekteinstellungen
+
+Bei den Projekteinstellungen (unter "Einstellungen" in der Navigation links) werden einerseits Stammdaten zum Projekt bzw. zur Initiative, die das Tool benutzt, eingeben. Die Stammdaten umfassen Bezeichnung und Adresse ebenso wie Angaben zur verwendeten Währung und zu Start und Ende eines Geschäftsjahres (bspw. Geschäftsjahr des Vereins, der Genossenschaft, des Einzelunternehmens, welche das Tool führt).
+
+Weiter sind in den Projekteinstellungen Konfigurationsmöglichkeiten enthalten. Dort kann zum einen festgelegt werden, ob die Preise von Produkten im Tool eine Rolle spielen sollen oder nicht. Wenn mit Produktpreisen gearbeitet wird, kann zusätzlich festgelegt werden, ob diese Preise in der Produkteliste fix hinterlegt werden (und damit auch in der Korbplanung so übernommen werden) oder ob die Preise editierbar sein sollen.
+
+Fixe Preise sind in RVL-Initiativen verbreitet, es gibt aber auch Formen der Vertragslandwirtschaft oder der DIrektvermarktung im Abosystem, wo Tages-, Wochen- oder Monatspreise zum Einsatz kommen. Für die weitere Entwicklung von OpenOlitor besteht die Möglichkeit, veröffentlichte Preislisten zu importieren, damit wechselnde Preis nicht vollständig manuell eingegeben werden müssen.
+
+
 
 
 ***
