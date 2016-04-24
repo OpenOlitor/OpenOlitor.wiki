@@ -25,7 +25,7 @@ Obwohl das Abonnement im Zentrum steht, kann mit OpenOlitor das ganze soziale Um
 
 ### Projekteinstellungen
 
-Bei den Projekteinstellungen (unter "Einstellungen" in der Navigation links) werden einerseits Stammdaten zum Projekt bzw. zur Initiative, die das Tool benutzt, eingeben. Die Stammdaten umfassen Bezeichnung und Adresse ebenso wie Angaben zur verwendeten Währung und zu Start und Ende eines Geschäftsjahres (bspw. Geschäftsjahr des Vereins, der Genossenschaft, des Einzelunternehmens, welche das Tool führt).
+Bei den Projekteinstellungen (unter "Einstellungen" in der Navigation links) werden einerseits Stammdaten zum Projekt bzw. zur Initiative, die das Tool benutzt, eingeben. Die Stammdaten umfassen Bezeichnung und Adresse ebenso wie Angaben zur verwendeten Währung und zu Start und Ende eines Geschäftsjahres (bspw. Geschäftsjahr des Vereins, der Genossenschaft, des Einzelunternehmens, welche das Tool führt). Bei den Stammdaten kann auch das Logo der Initiative hochgeladen werden.
 
 Weiter sind in den Projekteinstellungen Konfigurationsmöglichkeiten enthalten. Dort kann zum einen festgelegt werden, ob die Preise von Produkten im Tool eine Rolle spielen sollen oder nicht. Wenn mit Produktpreisen gearbeitet wird, kann zusätzlich festgelegt werden, ob diese Preise in der Produkteliste fix hinterlegt werden (und damit auch in der Korbplanung so übernommen werden) oder ob die Preise editierbar sein sollen.
 
@@ -35,7 +35,11 @@ Ebenfalls in den Projekteinstellungen wird festgelegt, ob Email-Adressen von Tei
 
 In der Konfiguration können zusätzlich Eigenschaften (Flags) konfiguriert werden, die den einzelnen Teilnehmer zugeordnet werden können (einfache oder mehrfache Zuteilung). Hat eine Initiative beispielsweise die Flags "Abonnentin", "Gönnerin", "Interessierte" und "Genossenschafterin" definiert, können diese den einzelnen Teilnehmerinnen zugeordnet werden, was ein späteres Filtern, beispielsweise für die Erstellung von Serienbriefen oder Serienmails für einzelne der Gruppen, die durch Flags definiert wurden, aus OpenOlitor ermöglicht.
 
+### Stammdaten
 
+In den Stammdaten werden Depots und "Touren, Abotypen, ProduzentInnen und Produkte erfasst. Nicht zu den Stammdaten gehören die TeilnehmerInnen (Kunden).
+
+Bei den Stammdaten **Depot** können beliebig viele Depots eingerichtet werden. Die Basisdaten der einzelnen Depot enthalten die Anschrift (Bezeichnung, Adresse, PLZ und Ort) sowie ein Kurzzeichen (für Etiketten und andere Anwendungszwecke, bei denen nicht die volle Bezeichnung des Depots sichtbar gemacht werden soll) und die Information, ob das Depot überhaupt aktiv ist. Ein nicht aktives Depot kann bei der Einrichtung von Abotypen (und folglich auch bei der Erstellung von Abonnements) nicht oder nicht mehr angewählt werden. Depots, die nicht mehr verwendet werden, werden als nicht gelöscht, sondern nur auf inaktiv gesetzt. Bei den Zusatzdaten der Depots kann festgelegt werden, ob eine Maximalzahl von Körben für das Depot besteht (falls ja, kann in diesem Feld eine Zahl eingegeben werden). Ebenso kann ein Farbcode pro Depot hinterlegt werden. Das bewährt sich bei der Verteilung: Mit Etiketten in unterschiedlichen Depot-Farben kann einfach visuell kontrolliert werden, ob nicht versehentlich ein Korb im falschen Depot ausgeladen wurde.
 
 
 ***
