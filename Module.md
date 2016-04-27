@@ -14,7 +14,7 @@ Folgende Module sind zur Umsetzung vorgesehen. Wir publizieren den jeweiligen En
 | 2c |                      | E-Mail- & Post-Versand                              | TBD                                      |
 | 3  | Lieferungsplanung    |                                                     |                                          |
 | 3a |                      | Produkte- & Preislisten / Lieferanten- & Stammdaten | ok                                       |
-| 3b |                      | Zusammenstellung der Lieferungen                    | UI-Prototyp                              |
+| 3b |                      | [Zusammenstellung der Lieferungen](https://github.com/OpenOlitor/OpenOlitor/wiki/Zusammenstellung-der-Lieferungen)                    | UI-Prototyp                              |
 | 3c |                      | Auslösen der Bestellungen & Bereitstellen der Körbe | In Entwicklung                           |
 | 3d |                      | Lieferabrechnung (Produzenten)                      | TBD                                      |
 | 3e |                      | Lieferabrechnung (Abonnemente)                      | TBD                                      |
