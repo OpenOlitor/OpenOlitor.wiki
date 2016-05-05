@@ -23,7 +23,7 @@ Obwohl das Abonnement im Zentrum steht, kann mit OpenOlitor das ganze soziale Um
 
 ### Benutzeroberfläche der AbonnentInnen und Benutzeroberfläche der Administratoren
 
-Die AdministratorInnen haben Zugang zum Administratoren-Front-End (zu sehen unter http://wwwtest.openolitor.ch). Dieser Zugang ist mit einer 2-Faktor-Authentifizierung versehen. Die AbonnentInnen haben Zugang zum AbonnentInnen-Front-End, auf dem die Daten des/der Teilnehmerin (KundIn) zu sehen sind und verändert werden können. Ebenfalls verändert werden können allfällige Abwesenheiten, sofern die Initiative Abwesenheiten vorsieht. Neue Abonnements und Kündigungen können nur von den AdministratorInnen eingetragen werden.
+Die AdministratorInnen haben Zugang zum Administratoren-Front-End (zu sehen unter http://wwwtest.openolitor.ch). Dieser Zugang ist mit einer 2-Faktor-Authentifizierung versehen. Die AbonnentInnen haben Zugang (Username, Passwort) zum AbonnentInnen-Front-End, auf dem die Daten des/der Teilnehmerin (KundIn) zu sehen sind und gewisse Daten (Adresse, Telefonnummer, Lieferadresse) verändert werden können. Ebenfalls verändert werden können allfällige Abwesenheiten, sofern die Initiative Abwesenheiten vorsieht. Neue Abonnements und Kündigungen können nur von den AdministratorInnen eingetragen werden.
 
 # Projekteinstellungen und Stammdaten
 
