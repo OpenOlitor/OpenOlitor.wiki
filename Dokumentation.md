@@ -49,5 +49,15 @@ In den **Stammdaten Produkte** kann eine Liste von Produkten erfasst werden, die
 
 # Module
 
+### Rechnungen und Inkasso
+
+Rechnungen können derzeit nur für AbonnentInnen erstellt werden. Sind andere TeilnehmerInnen erfasst (bspw. GönnerInnen oder GenossenschafterInnen ohne Abonnement), müssen Serienbriefe mithilfe eines Datenexports ausserhalb des Tools erstellt werden. Alternativ könnte ein "Fake"-Abotyp erstellt werden. Rechnungen an AbonnentInnen können entweder einzeln erfasst werden oder für eine Auswahl von AbonnentInnen. Die Auswahl erfolgt über den Einsatz von Filtern. Gefiltert werden kann nach Abonnement, nach Flags sowie allen weiteren in OpenOlitor hinterlegten Daten. Generell wird bei der Erstellung von Rechnungen jeder einzelnen Rechnung eine Referenznummer und eine ESR-Nummer automatisch zugeteilt. So können Einzahlungsscheine erstellt werden, die anschliessend eine automatisierter Verarbeitung den eingegangenen Zahlungen ebenfalls in OpenOlitor ermöglicht. Die Rechnungen können entweder als PDF (oder LibreOffice-Datei) exportiert und per Mail direkt aus OpenOlitor versendet werden oder als PDF oder LibreOffice erstellt und anschliessend ausgedruckt werden.
+
+Bei der manuellen Erstellung von einzelnen Rechnungen können alle Felder ausser der Kundennummer, die nach Auswahl des Abonnenten zugewiesen wird, und der ESR- und Referenznummer, die automatisch erstellt wird, alle Felder manuell verändert bzw. editiert werden. Bei der serienmässigen Erstellung von Rechnungen werden gewisse Daten aus den Abonnementsdaten übernommen.
+
+Anhand des Rechnungsdatums wird der Status der einzelnen Rechnung automatisch festgelegt: 30 Tage nach Rechnungsdatum wird auf Mahnungsstatus gewechselt. Im Statutsfeld können Rechnungen auch storniert werden.
+
+Für die Inkassokontrolle werden bei der Bank die sogenannten "ESR-Dateien" heruntergeladen und in OpenOlitor eingespiesen. Beim Import zeigt ein Inkasso-Verarbeitungsfenster an, ob mit einer Rechnung, die bezahlt wurde, alles in Ordnung ist (Status "OK") oder ob Fehler aufgetreten sind. Wenn der einbezahlte Betrag nicht stimmt, meldet OpenOlitor "Betrag falsch", wenn diese Referenznummer bereits verwendet wurde, heisst es "Bereits verarbeitet", wenn die ESR-Nummer nicht lesbar war, heisst es "ESR nicht erkannt", und so weiter. Im Inkasso-Verarbeitungsfenster können diese Fehler (die es leider regelämssig gibt), bearbeitet werden und gelöste Fälle können mit einem "OK" versehen werden.
+
 ***
 # Glossar
