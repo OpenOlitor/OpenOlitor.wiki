@@ -63,5 +63,9 @@ Anhand des Rechnungsdatums wird der Status der einzelnen Rechnung automatisch fe
 
 Für die Inkassokontrolle werden bei der Bank die sogenannten "ESR-Dateien" heruntergeladen und in OpenOlitor eingespiesen. Beim Import zeigt ein Inkasso-Verarbeitungsfenster an, ob mit einer Rechnung, die bezahlt wurde, alles in Ordnung ist (Status "OK") oder ob Fehler aufgetreten sind. Wenn der einbezahlte Betrag nicht stimmt, meldet OpenOlitor "Betrag falsch", wenn diese Referenznummer bereits verwendet wurde, heisst es "Bereits verarbeitet", wenn die ESR-Nummer nicht lesbar war, heisst es "ESR nicht erkannt", und so weiter. Im Inkasso-Verarbeitungsfenster können diese Fehler (die es leider regelämssig gibt), bearbeitet werden und gelöste Fälle können mit einem "OK" versehen werden.
 
+# Inbetriebnahme
+
+Für die Inbetriebnahme bzw. einen Datenimport steht ein Tool zur Verfügung, welches die allenfalls vorhandenen Daten aus einem Worksheet (LibreOffice) in die Datenbank hinterlegt. 
+
 ***
 # Glossar
