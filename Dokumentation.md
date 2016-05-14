@@ -72,6 +72,8 @@ Für die Inbetriebnahme bzw. einen Datenimport steht ein Tool zur Verfügung, we
 Schritt-für-Schritt-Anleitung
 
 1. LibreOffice installieren auf dem lokalen PC.
-2. Nummerkreise für die ID-Laufnummern festlegen. Diese werden benötigt für: AbotypID, LieferungenID, ProjektID, KundentypenID (TeilnehmertypenID), KundenID (TeilnehmerID), PersonenID, PendenzenID, TourenID, DepotID, VertriebsartenID, LieferungenID, LieferplanungID, LieferpositionenID, AbosID, AbwesenheitenID.
+2. Nummerkreise für die ID-Laufnummern festlegen. Diese werden benötigt für: AbotypID, LieferungenID, ProjektID, KundentypenID (TeilnehmertypenID), KundenID (TeilnehmerID), PersonenID, PendenzenID, TourenID, DepotID, VertriebsartenID, LieferungenID, LieferplanungID, LieferpositionenID, AbosID, AbwesenheitenID. Beispielumsetzung beim Verein soliTerre: AbotypID = 50000 ff., LieferungenID = XXX, ProjektID = 1 ff., KundentypenID (TeilnehmertypenID) = 100 ff., KundenID (TeilnehmerID) = 1000 ff., PersonenID, PendenzenID, TourenID, DepotID, VertriebsartenID, LieferungenID, LieferplanungID, LieferpositionenID, AbosID, AbwesenheitenID.
+
+
 ***
 # Glossar
