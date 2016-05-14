@@ -67,7 +67,11 @@ Für die Inkassokontrolle werden bei der Bank die sogenannten "ESR-Dateien" heru
 
 # Inbetriebnahme
 
-Für die Inbetriebnahme bzw. einen Datenimport steht ein Tool zur Verfügung, welches die allenfalls vorhandenen Daten aus einem Worksheet (LibreOffice) in die Datenbank hinterlegt. 
+Für die Inbetriebnahme bzw. einen Datenimport steht ein Tool zur Verfügung, welches die allenfalls vorhandenen Daten aus einem Worksheet (LibreOffice) in die Datenbank hinterlegt.
 
+Schritt-für-Schritt-Anleitung
+
+1. LibreOffice installieren auf dem lokalen PC.
+2. Nummerkreise für die ID-Laufnummern festlegen. Diese werden benötigt für: AbotypID, LieferungenID, ProjektID, KundentypenID (TeilnehmertypenID), KundenID (TeilnehmerID), PersonenID, PendenzenID, TourenID, DepotID, VertriebsartenID, LieferungenID, LieferplanungID, LieferpositionenID, AbosID, AbwesenheitenID.
 ***
 # Glossar
