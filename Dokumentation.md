@@ -73,7 +73,7 @@ Schritt-für-Schritt-Anleitung
 
 1. LibreOffice installieren auf dem lokalen PC.
 2. Nummerkreise für die ID-Laufnummern festlegen. Diese werden benötigt für: AbotypID, LieferungenID, ProjektID, KundentypenID (TeilnehmertypenID), KundenID (TeilnehmerID), PersonenID, PendenzenID, TourenID, DepotID, VertriebsartenID, LieferungenID, LieferplanungID, LieferpositionenID, AbosID, AbwesenheitenID.
-3. 
+3. Teilnehmertypen (Kundentypen) definieren. Dies sind Flags, die an die einzelnen Teilnehmer vergeben werden können und die dazu dienen, Serienbriefe und andere Versände zu steuern (über einen Flag-Filter). Folglich müssen alle Typen hinterlegt werden, die später ausgewertet werden sollen. Es geht hier entgegen der derzeitigen Bezeichnung "Kundentypen" (Teilnehmertypen) nicht nur um Abonnenten, sondern um alle Personen, die in einer Initiative aktiv sind und folglich in OpenOlitor zur Administration hinterlegt werden sollen. Flags können aus der internen Organisation der Initiative abgeleitet werden (Vorstand, Mitglied Verein, Genossenschafterin, Arbeitsgruppe X und Arbeitsgruppe Y). Flags können aus konkreten Admin-Bedürfnissen abgeleitet werden: Jahreszahler und Quartalszahler bei den AbonnentInnen beispielsweise.
 
 
 ***
