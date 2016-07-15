@@ -33,7 +33,7 @@ Bei den Projekteinstellungen (unter "Einstellungen" in der Navigation links) wer
 
 ![](http://www.advo-schreiber.ch/OO/Einstellungen.PNG)
 
-In den Stammdaten zur Initiative hinterlegt sind die Koordinaten, das Logo, die verwendete Währung sowie der Start des Geschäftsjahrs der Initiative:
+In den Stammdaten zur Initiative hinterlegt sind die Koordinaten, das Logo, die verwendete Währung sowie der Start des Geschäftsjahrs der Initiative. Bevor Änderungen vorgenommen werden können, muss das Editieren aktiviert werden.
 
 ![](http://www.advo-schreiber.ch/OO/Stammdaten.PNG)
 
