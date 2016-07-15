@@ -3,17 +3,15 @@
 # Inhalt
 
 [Einleitung](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#Einleitung)
+[Einleitung](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#Projekteinstellungen und Stammdaten)
 
 # Einleitung
 
 ### Prägendes Element: Das Abonnement
-man
 OpenOlitor ist eine Administrations-Plattform für Initiativen der "regionalen Vertragslandwirtschaft", RVL, die in der Romandie "agriculture contractuelle de proximité", ACP, genannt wird. OpenOlitor eignet sich auch für weitere Formen der Vermarktung von landwirtschaftlichen Produkten in Abonnements-Form. Das Abonnement für den Bezug von Nahrungsmitteln prägt die Software. OpenOlitor bildet zur Zeit keine Shop-Funktionen ab.
 
 ### Kein Modell-Charakter 
-sta
 OpenOlitor ist nicht auf eine spezifische Form der regionalen Vertragslandwirtschaft oder der Direktvermarktung in Abonnementsform ausgerichtet, sondern hat zum Ziel, eine grosse Diversität von Initiativen administrativ abzubilden:
-r
 * Verein oder andere Organisationform, der/die mit ProduzentInnen (bestehende Betriebe) und KonsumentInnen Verträge abschliesst.
 * Verein oder andere Organisationsform, der /die selbst eine Produktion von Lebensmitteln betreibt und mit KonsumentInnen Verträge über den Bezug von Lebensmitteln in Abonnementsform abschliesst.
 * Betrieb (bspw. Einzelunternehmen), der selbst eine Produktion von Lebensmitteln betreibt und mit KonsumentInnen Verträge über den Bezug von Lebensmitteln in Abonnementsform abschliesst.
