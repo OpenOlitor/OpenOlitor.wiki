@@ -41,7 +41,7 @@ In den Projekteinstellungen auch eine **Konfiguration** enthalten. Dort kann zum
 
 ![](http://www.advo-schreiber.ch/OO/Konfigurationen.PNG)
 
-In der Konfiguration können zusätzlich Eigenschaften (Flags) konfiguriert werden, die den einzelnen TeilnehmerInnen ("Kunden") zugeordnet werden können (einfache oder mehrfache Zuteilung). Hat eine Initiative beispielsweise die Flags "Abonnentin", "Gönnerin", "Interessierte" und "Genossenschafterin" definiert, können diese den einzelnen Teilnehmerinnen zugeordnet werden, was ein späteres Filtern, beispielsweise für die Erstellung von Rechnungen, Serienbriefen oder Serienmails für einzelne der Gruppen, die durch Flags definiert wurden, aus OpenOlitor ermöglicht.
+In der Konfiguration können zusätzlich Eigenschaften (Flags) konfiguriert werden, die den einzelnen TeilnehmerInnen ("Kunden") zugeordnet werden können (einfache oder mehrfache Zuteilung). Hat eine Initiative beispielsweise die Flags "Abonnentin", "Gönnerin", "Interessierte" und "Genossenschafterin" definiert, können diese den einzelnen Teilnehmerinnen zugeordnet werden, was ein späteres Filtern, beispielsweise für die Erstellung von Rechnungen, Serienbriefen oder Serienmails für einzelne der Gruppen, die durch Flags definiert wurden, aus OpenOlitor ermöglicht:
 
 ![](http://www.advo-schreiber.ch/OO/Kundentypen.PNG)
 
@@ -53,13 +53,13 @@ Zusätzlich können in den Projekteinstellungen Produktekategorien erfasst werde
 
 In den Stammdaten werden Depots und Touren, Abotypen, ProduzentInnen und Produkte erfasst. Nicht zu den Stammdaten gehören die TeilnehmerInnen (Kunden).
 
-![](http://www.advo-schreiber.ch/OO/Stammdatenuebersicht.PNG)
-
 In den **Stammdaten Depot** können beliebig viele Depots eingerichtet werden:
 
 ![](http://www.advo-schreiber.ch/OO/Depotuebersicht.PNG)
 
 Die **Basisdaten** der einzelnen Depot enthalten die Anschrift (Bezeichnung, Adresse, PLZ und Ort) sowie ein Kurzzeichen (für Etiketten und andere Anwendungszwecke, bei denen nicht die volle Bezeichnung des Depots sichtbar gemacht werden soll) und die Information, ob das Depot überhaupt aktiv ist. Ein nicht aktives Depot kann bei der Einrichtung von Abotypen (und folglich auch bei der Erstellung von Abonnements) nicht oder nicht mehr angewählt werden. Depots, die nicht mehr verwendet werden, werden nicht gelöscht, sondern auf inaktiv gesetzt. Bei den **Zusatzdaten** der Depots kann festgelegt werden, ob eine Maximalzahl von Körben für das Depot besteht (falls ja, kann in diesem Feld eine Zahl eingegeben werden). Ebenso kann ein Farbcode pro Depot hinterlegt werden. Das bewährt sich bei der Verteilung: Mit Etiketten in unterschiedlichen Depot-Farben kann einfach visuell kontrolliert werden, ob nicht versehentlich ein Korb im falschen Depot ausgeladen wurde. Ebenfalls in den Zusatzinformationen können die Öffnungszeiten des Depots hinterlegt werden. In den **Kontodaten** wird die Bankverbindung des Depots hinterlegt, falls Zahlungen an Depots ausgeführt werden sollen. Weiter ist zu jedem Depot eine **Ansprechperson** erforderlich: Dies ist die Person, die seitens der Depotstelle den Kontakt zur Initiative pflegt. Die **verantwortliche Person** ist die Person, die sich seitens der Initiative um diese Depotstelle kümmert und mit der Ansprechperson der Depotstelle Kontakte pflegt.
+
+![](http://www.advo-schreiber.ch/OO/Depotbeispiel.PNG)
 
 Bei den **Stammdaten Touren** werden die einzelnen Liefertouren festgehalten. Weil bei der Hauslieferung die Wohnadresse und die Lieferadresse abweichen kann, kann bei der Erfassung von AbonnentInnen neben der Wohnadresse auch eine allenfalls abweichende Lieferadresse erfasst werden, siehe Beschreibung zu TeilnehmerInnen (Kunden).
 
