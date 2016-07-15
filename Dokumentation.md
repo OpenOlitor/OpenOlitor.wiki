@@ -3,7 +3,7 @@
 # Einleitung
 
 ### Prägendes Element: Das Abonnement
-
+man
 OpenOlitor ist eine Administrations-Plattform für Initiativen der "regionalen Vertragslandwirtschaft", RVL, die in der Romandie "agriculture contractuelle de proximité", ACP, genannt wird. OpenOlitor eignet sich auch für weitere Formen der Vermarktung von landwirtschaftlichen Produkten in Abonnements-Form. Das Abonnement für den Bezug von Nahrungsmitteln prägt die Software. OpenOlitor bildet zur Zeit keine Shop-Funktionen ab.
 
 ### Kein Modell-Charakter 
@@ -120,9 +120,12 @@ Die Auswahl erfolgt über den Einsatz von Filtern. Gefiltert werden kann nach Ab
 ![](http://www.advo-schreiber.ch/OO/AnzahlLieferungenRechnung.PNG)
 ![](http://www.advo-schreiber.ch/OO/bisGuthabenRechnung.PNG)
 
-Bei der manuellen Erstellung von einzelnen Rechnungen können ausser der Kundennummer, die nach Auswahl des Abonnenten zugewiesen wird, und der ESR- und Referenznummer, die automatisch erstellt wird, alle Felder manuell verändert bzw. editiert werden. Einzelne Rechnungen können über das Menu Rechnungen oder das Menu Kunden erstellt werden.
+Bei der manuellen Erstellung von einzelnen Rechnungen können ausser der Kundennummer, die nach Auswahl des Abonnenten zugewiesen wird, und der ESR- und Referenznummer, die automatisch erstellt wird, alle Felder manuell verändert bzw. editiert werden. Einzelne Rechnungen können über das Menu Abos (Auswahl eines einzigen Abos) oder das Menu Kunden erstellt werden.
 
 ![](http://www.advo-schreiber.ch/OO/Rechnungmanuell.PNG)
+
+Zugang über die Kundenansicht einzeln:
+
 ![](http://www.advo-schreiber.ch/OO/Rechnungmanuell_Kunde.PNG)
 
 Anhand des Rechnungsdatums wird der Status der einzelnen Rechnung automatisch festgelegt: 30 Tage nach Rechnungsdatum wird auf Mahnungsstatus gewechselt. Im Statutsfeld können Rechnungen auch storniert werden.
