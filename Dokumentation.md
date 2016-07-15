@@ -9,7 +9,7 @@ OpenOlitor ist eine Administrations-Plattform für Initiativen der "regionalen V
 ### Kein Modell-Charakter 
 sta
 OpenOlitor ist nicht auf eine spezifische Form der regionalen Vertragslandwirtschaft oder der Direktvermarktung in Abonnementsform ausgerichtet, sondern hat zum Ziel, eine grosse Diversität von Initiativen administrativ abzubilden:
-
+r
 * Verein oder andere Organisationform, der/die mit ProduzentInnen (bestehende Betriebe) und KonsumentInnen Verträge abschliesst.
 * Verein oder andere Organisationsform, der /die selbst eine Produktion von Lebensmitteln betreibt und mit KonsumentInnen Verträge über den Bezug von Lebensmitteln in Abonnementsform abschliesst.
 * Betrieb (bspw. Einzelunternehmen), der selbst eine Produktion von Lebensmitteln betreibt und mit KonsumentInnen Verträge über den Bezug von Lebensmitteln in Abonnementsform abschliesst.
@@ -127,6 +127,8 @@ Bei den Guthaben werden drei Typen unterschieden: Das **Guthaben in Rechnung** u
 Generell wird bei der Erstellung von Rechnungen jeder einzelnen Rechnung eine Referenznummer und eine ESR-Nummer automatisch zugeteilt. So können Einzahlungsscheine erstellt werden, die anschliessend eine automatisierter Verarbeitung den eingegangenen Zahlungen ebenfalls in OpenOlitor ermöglicht. Die Rechnungen können entweder als PDF (oder LibreOffice-Datei) exportiert und per Mail direkt aus OpenOlitor versendet werden oder als PDF oder LibreOffice erstellt und anschliessend ausgedruckt werden.
 
 Bei der manuellen Erstellung von einzelnen Rechnungen können alle Felder ausser der Kundennummer, die nach Auswahl des Abonnenten zugewiesen wird, und der ESR- und Referenznummer, die automatisch erstellt wird, alle Felder manuell verändert bzw. editiert werden. Bei der serienmässigen Erstellung von Rechnungen werden gewisse Daten aus den Abonnementsdaten übernommen.
+
+![](http://www.advo-schreiber.ch/OO/Rechnungmanuell.PNG)
 
 Anhand des Rechnungsdatums wird der Status der einzelnen Rechnung automatisch festgelegt: 30 Tage nach Rechnungsdatum wird auf Mahnungsstatus gewechselt. Im Statutsfeld können Rechnungen auch storniert werden.
 
