@@ -111,6 +111,8 @@ In den **Stammdaten Produkte** kann eine Liste von Produkten erfasst werden, die
 
 ### Rechnungen und Inkasso
 
+Generell wird bei der Erstellung von Rechnungen jeder einzelnen Rechnung eine Referenznummer und eine ESR-Nummer automatisch zugeteilt. So können Einzahlungsscheine erstellt werden, die anschliessend eine automatisierter Verarbeitung den eingegangenen Zahlungen ebenfalls in OpenOlitor ermöglicht. Die Rechnungen können entweder als PDF (oder LibreOffice-Datei) exportiert und per Mail direkt aus OpenOlitor versendet werden oder als PDF oder LibreOffice erstellt und anschliessend ausgedruckt werden.
+
 Rechnungen können derzeit nur für AbonnentInnen erstellt werden. Sind andere TeilnehmerInnen erfasst (bspw. GönnerInnen oder GenossenschafterInnen ohne Abonnement), müssen Serienbriefe mithilfe eines Datenexports ausserhalb des Tools erstellt werden. Alternativ könnte ein "Fake"-Abotyp erstellt werden. Rechnungen an AbonnentInnen können entweder einzeln erfasst werden oder für eine Auswahl von AbonnentInnen. 
 
 ![](http://www.advo-schreiber.ch/OO/Rechnungenerstellen_grob.PNG)
@@ -138,11 +140,9 @@ Bei den Guthaben werden drei Typen unterschieden: Das **Guthaben in Rechnung** u
 
 ![](http://www.advo-schreiber.ch/OO/Guthaben.PNG)
 
-Generell wird bei der Erstellung von Rechnungen jeder einzelnen Rechnung eine Referenznummer und eine ESR-Nummer automatisch zugeteilt. So können Einzahlungsscheine erstellt werden, die anschliessend eine automatisierter Verarbeitung den eingegangenen Zahlungen ebenfalls in OpenOlitor ermöglicht. Die Rechnungen können entweder als PDF (oder LibreOffice-Datei) exportiert und per Mail direkt aus OpenOlitor versendet werden oder als PDF oder LibreOffice erstellt und anschliessend ausgedruckt werden.
-
 # Anleitungen
 
-* Änderungen an einem bestehenden Abo vornehmen: Häufige Änderungen am Abo eines Teilnehmers sind Änderungen des Depotortes oder der Vertriebsart, wobei der Abotyp derselbe bleibt. Diese Änderung wird am schnellsten über das Menu "Abos" erledigt, dort auf das betroffene Abo klicken. (Zum Abo kann man auch via die Kundenansicht gelangen.) Dann öffnet sich die Detailansicht des Abos. Auf den Pfeil neben dem Button "Speichern" klicken und "Vertriebsart ändern" auswählen:
+* **Änderungen an einem bestehenden Abo vornehmen:** Häufige Änderungen am Abo eines Teilnehmers sind Änderungen des Depotortes oder der Vertriebsart, wobei der Abotyp derselbe bleibt. Diese Änderung wird am schnellsten über das Menu "Abos" erledigt, dort auf das betroffene Abo klicken. (Zum Abo kann man auch via die Kundenansicht gelangen.) Dann öffnet sich die Detailansicht des Abos. Auf den Pfeil neben dem Button "Speichern" klicken und "Vertriebsart anpassen" auswählen:
 
 ![](http://www.advo-schreiber.ch/OO/Aboanpassen.PNG)
 
@@ -150,9 +150,13 @@ Sogleich öffnet sich das Fenster "Vertriebsart anpassen", dort die nötigen Anp
 
 ![](http://www.advo-schreiber.ch/OO/Vertriebsartanpassen_Fenster.PNG)
 
-* Korbtyp wechseln, Wechsel Abotyp: Bei jedem Abowechsel wird das alte Abo auf inaktiv gesetzt und das neue Abo gestartet. Hier gibt es zwei Möglichkeiten: Entweder das neue Abo erhält alle Eigenschaften des alten Abos (Startdatum, Anzahl Abwesenheiten, etc.) oder das alte Abo wird abgeschlossen inkl. einer allfälligen Schlussabrechnung und das neue startet mit einem eigenen Startdatum, das dann auch neue Kündigungstermine auslöst. Im ersten Fall kann über die Veränderung des Guthabens den bereits bezogenen Abwesenheiten Rechnung getragen werden. Ein rückwirkende Eintragung von Abwesenheiten für bereits gelieferte Körbe ist nicht möglich.
+* **Abotyptyp wechseln:** Bei jedem Abowechsel wird das alte Abo auf inaktiv gesetzt und das neue Abo gestartet. Hier gibt es zwei Möglichkeiten: Entweder das neue Abo erhält alle Eigenschaften des alten Abos (Startdatum, Anzahl Abwesenheiten, etc.) oder das alte Abo wird abgeschlossen inkl. einer allfälligen Schlussabrechnung und das neue startet mit einem eigenen Startdatum, das dann auch neue Kündigungstermine auslöst. Im ersten Fall kann über die Veränderung des Guthabens den bereits bezogenen Abwesenheiten Rechnung getragen werden. Ein rückwirkende Eintragung von Abwesenheiten für bereits gelieferte Körbe ist nicht möglich.
 
+* **Guthaben anpassen:** Guthaben müssen dann manuell angepasst werden können, wenn beispielsweise Abwesenheiten fehlerhaft eingetragen worden sind. Diese Änderung wird am schnellsten über das Menu "Abos" erledigt, dort auf das betroffene Abo klicken. (Zum Abo kann man auch via die Kundenansicht gelangen.) Dann öffnet sich die Detailansicht des Abos. Auf den Pfeil neben dem Button "Speichern" klicken und "Guthaben anpassen" auswählen. Sogleich öffnet das entsprechende Dialog-Fenster:
 
+![](http://www.advo-schreiber.ch/OO/Guthabenanpassen-Fenster.PNG)
+
+Das Bemerkungsfeld muss ausfüllt werden. Geeignet ist hier der Hinweis darauf, weshalb das Guthaben verändert wurde. Nach dem Speichern wird der Wechsel ohne weiteres Zutun in der Pendenzenliste/History abgespeichert.
 
 # Inbetriebnahme
 
