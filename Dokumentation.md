@@ -1,11 +1,5 @@
 # Status/Version 1: In Erarbeitung
 
-# Inhalt
-
-[Einleitung](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#einleitung)
-
-[Einleitung](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#projekteinstellungen-und-stammdaten)
-
 # Einleitung
 
 ### Prägendes Element: Das Abonnement
