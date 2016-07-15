@@ -2,7 +2,7 @@
 
 # Inhalt
 
-[Einleitung](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation/#Einleitung)
+[Einleitung](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#Einleitung)
 
 # Einleitung
 
