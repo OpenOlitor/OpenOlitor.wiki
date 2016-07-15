@@ -43,6 +43,8 @@ In den Projekteinstellungen auch eine **Konfiguration** enthalten. Dort kann zum
 
 Ebenfalls in den Projekteinstellungen wird festgelegt, ob Email-Adressen von Teilnehmern (Kunden) obligatorische Felder sind oder nicht. In der Konfiguration können zusätzlich Eigenschaften (Flags) konfiguriert werden, die den einzelnen TeilnehmerInnen ("Kunden") zugeordnet werden können (einfache oder mehrfache Zuteilung). Hat eine Initiative beispielsweise die Flags "Abonnentin", "Gönnerin", "Interessierte" und "Genossenschafterin" definiert, können diese den einzelnen Teilnehmerinnen zugeordnet werden, was ein späteres Filtern, beispielsweise für die Erstellung von Rechnungen und anderen Serienbriefen oder Serienmails für einzelne der Gruppen, die durch Flags definiert wurden, aus OpenOlitor ermöglicht.
 
+![](http://www.advo-schreiber.ch/OO/Kundentypen.PNG)
+
 Die **Stammdaten** zur Initiative umfassen Bezeichnung und Adresse ebenso wie Angaben zur verwendeten Währung und zu Start und Ende eines Geschäftsjahres (d.h. Geschäftsjahr des Vereins, der Genossenschaft, des Einzelunternehmens, welche OpenOlitor nutzt). Auf das Geschäftsjahr beziehen sich bspw. die Zielpreis-Berechnungen in der Lieferplanung. Bei den Stammdaten kann auch das Logo der Initiative hochgeladen werden.
 
 ![](http://www.advo-schreiber.ch/OO/Stammdatenuebersicht.PNG)
