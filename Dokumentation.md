@@ -120,9 +120,10 @@ Die Auswahl erfolgt über den Einsatz von Filtern. Gefiltert werden kann nach Ab
 ![](http://www.advo-schreiber.ch/OO/AnzahlLieferungenRechnung.PNG)
 ![](http://www.advo-schreiber.ch/OO/bisGuthabenRechnung.PNG)
 
-Bei der manuellen Erstellung von einzelnen Rechnungen können alle Felder ausser der Kundennummer, die nach Auswahl des Abonnenten zugewiesen wird, und der ESR- und Referenznummer, die automatisch erstellt wird, alle Felder manuell verändert bzw. editiert werden. Bei der serienmässigen Erstellung von Rechnungen werden gewisse Daten aus den Abonnementsdaten übernommen.
+Bei der manuellen Erstellung von einzelnen Rechnungen können ausser der Kundennummer, die nach Auswahl des Abonnenten zugewiesen wird, und der ESR- und Referenznummer, die automatisch erstellt wird, alle Felder manuell verändert bzw. editiert werden. Einzelne Rechnungen können über das Menu Rechnungen oder das Menu Kunden erstellt werden.
 
 ![](http://www.advo-schreiber.ch/OO/Rechnungmanuell.PNG)
+![](http://www.advo-schreiber.ch/OO/Rechnungmanuell_Kunde.PNG)
 
 Anhand des Rechnungsdatums wird der Status der einzelnen Rechnung automatisch festgelegt: 30 Tage nach Rechnungsdatum wird auf Mahnungsstatus gewechselt. Im Statutsfeld können Rechnungen auch storniert werden.
 
