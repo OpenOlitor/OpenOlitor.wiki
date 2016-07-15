@@ -3,9 +3,13 @@
 # Inhaltsverzeichnis
 
 [Einleitung](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#projekteinstellungen-und-stammdaten)
+
 [Projekteinstellungen und Stammdaten](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#einleitung)
+
 [Reports](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#reports)
+
 [Module](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#module)
+
 
 # Einleitung
 
