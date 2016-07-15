@@ -106,6 +106,10 @@ In den **Stammdaten Produkte** kann eine Liste von Produkten erfasst werden, die
 
 # Module
 
+### Lieferplanung (Korbplanung)
+
+Siehe [Lieferplanung]
+
 ### Rechnungen und Inkasso
 
 Generell wird bei der Erstellung von Rechnungen jeder einzelnen Rechnung eine Referenznummer und eine ESR-Nummer automatisch zugeteilt. So können Einzahlungsscheine erstellt werden, die anschliessend eine automatisierter Verarbeitung den eingegangenen Zahlungen ebenfalls in OpenOlitor ermöglicht. Die Rechnungen können entweder als PDF (oder LibreOffice-Datei) exportiert und per Mail direkt aus OpenOlitor versendet werden oder als PDF oder LibreOffice erstellt und anschliessend ausgedruckt werden.
