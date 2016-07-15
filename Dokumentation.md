@@ -111,7 +111,16 @@ In den **Stammdaten Produkte** kann eine Liste von Produkten erfasst werden, die
 
 ### Rechnungen und Inkasso
 
-Rechnungen können derzeit nur für AbonnentInnen erstellt werden. Sind andere TeilnehmerInnen erfasst (bspw. GönnerInnen oder GenossenschafterInnen ohne Abonnement), müssen Serienbriefe mithilfe eines Datenexports ausserhalb des Tools erstellt werden. Alternativ könnte ein "Fake"-Abotyp erstellt werden. Rechnungen an AbonnentInnen können entweder einzeln erfasst werden oder für eine Auswahl von AbonnentInnen. Die Auswahl erfolgt über den Einsatz von Filtern. Gefiltert werden kann nach Abonnement, nach Flags sowie allen weiteren in OpenOlitor hinterlegten Daten. Generell wird bei der Erstellung von Rechnungen jeder einzelnen Rechnung eine Referenznummer und eine ESR-Nummer automatisch zugeteilt. So können Einzahlungsscheine erstellt werden, die anschliessend eine automatisierter Verarbeitung den eingegangenen Zahlungen ebenfalls in OpenOlitor ermöglicht. Die Rechnungen können entweder als PDF (oder LibreOffice-Datei) exportiert und per Mail direkt aus OpenOlitor versendet werden oder als PDF oder LibreOffice erstellt und anschliessend ausgedruckt werden.
+Rechnungen können derzeit nur für AbonnentInnen erstellt werden. Sind andere TeilnehmerInnen erfasst (bspw. GönnerInnen oder GenossenschafterInnen ohne Abonnement), müssen Serienbriefe mithilfe eines Datenexports ausserhalb des Tools erstellt werden. Alternativ könnte ein "Fake"-Abotyp erstellt werden. Rechnungen an AbonnentInnen können entweder einzeln erfasst werden oder für eine Auswahl von AbonnentInnen. 
+
+![](http://www.advo-schreiber.ch/OO/Rechnungerstellenbatch.PNG)
+
+Die Auswahl erfolgt über den Einsatz von Filtern. Gefiltert werden kann nach Abonnement-Nummer und Abonnement-Typ. Es können für eine Anzahl Lieferungen oder bis zu einem gewissen Zielguthaben (für eine Schlussabrechnung über eine bestimmte Anzahl Guthaben) Rechnungen erstellt werden:
+
+![](http://www.advo-schreiber.ch/OO/AnzahlLieferungenRechnung.PNG)
+![](http://www.advo-schreiber.ch/OO/bisGuthabenRechnung.PNG)
+
+Generell wird bei der Erstellung von Rechnungen jeder einzelnen Rechnung eine Referenznummer und eine ESR-Nummer automatisch zugeteilt. So können Einzahlungsscheine erstellt werden, die anschliessend eine automatisierter Verarbeitung den eingegangenen Zahlungen ebenfalls in OpenOlitor ermöglicht. Die Rechnungen können entweder als PDF (oder LibreOffice-Datei) exportiert und per Mail direkt aus OpenOlitor versendet werden oder als PDF oder LibreOffice erstellt und anschliessend ausgedruckt werden.
 
 Bei der manuellen Erstellung von einzelnen Rechnungen können alle Felder ausser der Kundennummer, die nach Auswahl des Abonnenten zugewiesen wird, und der ESR- und Referenznummer, die automatisch erstellt wird, alle Felder manuell verändert bzw. editiert werden. Bei der serienmässigen Erstellung von Rechnungen werden gewisse Daten aus den Abonnementsdaten übernommen.
 
