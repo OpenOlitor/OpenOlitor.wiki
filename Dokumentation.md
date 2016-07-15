@@ -108,7 +108,7 @@ In den **Stammdaten Produkte** kann eine Liste von Produkten erfasst werden, die
 
 ### Lieferplanung (Korbplanung)
 
-Siehe [Lieferplanung]
+Siehe [Zusammenstellen der Lieferungen] (https://github.com/OpenOlitor/OpenOlitor/wiki/Zusammenstellen-der-Lieferungen)
 
 ### Rechnungen und Inkasso
 
