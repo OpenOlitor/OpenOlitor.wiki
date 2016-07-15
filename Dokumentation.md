@@ -45,6 +45,10 @@ In der Konfiguration können zusätzlich Eigenschaften (Flags) konfiguriert werd
 
 ![](http://www.advo-schreiber.ch/OO/Kundentypen.PNG)
 
+Zusätzlich können in den Projekteinstellungen Produktekategorien erfasst werden. Diese Kategorien helfen bei der Eingabe von zusätzlichen Produkten in der Produkteliste, indem nach den erfassten und zugeordneten Kategorien gefiltert werden kann:
+
+![](http://www.advo-schreiber.ch/OO/Produktekategorien.PNG)
+
 Die **Stammdaten** zur Initiative umfassen Bezeichnung und Adresse ebenso wie Angaben zur verwendeten Währung und zu Start und Ende eines Geschäftsjahres (d.h. Geschäftsjahr des Vereins, der Genossenschaft, des Einzelunternehmens, welche OpenOlitor nutzt). Auf das Geschäftsjahr beziehen sich bspw. die Zielpreis-Berechnungen in der Lieferplanung. Bei den Stammdaten kann auch das Logo der Initiative hochgeladen werden.
 
 ![](http://www.advo-schreiber.ch/OO/Stammdatenuebersicht.PNG)
