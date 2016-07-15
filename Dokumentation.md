@@ -120,12 +120,6 @@ Die Auswahl erfolgt über den Einsatz von Filtern. Gefiltert werden kann nach Ab
 ![](http://www.advo-schreiber.ch/OO/AnzahlLieferungenRechnung.PNG)
 ![](http://www.advo-schreiber.ch/OO/bisGuthabenRechnung.PNG)
 
-Bei den Guthaben werden drei Typen unterschieden: Das **Guthaben in Rechnung** umfasst die Anzahl der in Rechnung gestellten Körbe. Das **Guthaben vertraglich** umfasst die Anzahl Körbe, die vertraglich zur Lieferung vereinbart wurden. Das **Guthaben** setzt sich aus diesen beiden Positionen zusammen:
-
-![](http://www.advo-schreiber.ch/OO/Guthaben.PNG)
-
-Generell wird bei der Erstellung von Rechnungen jeder einzelnen Rechnung eine Referenznummer und eine ESR-Nummer automatisch zugeteilt. So können Einzahlungsscheine erstellt werden, die anschliessend eine automatisierter Verarbeitung den eingegangenen Zahlungen ebenfalls in OpenOlitor ermöglicht. Die Rechnungen können entweder als PDF (oder LibreOffice-Datei) exportiert und per Mail direkt aus OpenOlitor versendet werden oder als PDF oder LibreOffice erstellt und anschliessend ausgedruckt werden.
-
 Bei der manuellen Erstellung von einzelnen Rechnungen können alle Felder ausser der Kundennummer, die nach Auswahl des Abonnenten zugewiesen wird, und der ESR- und Referenznummer, die automatisch erstellt wird, alle Felder manuell verändert bzw. editiert werden. Bei der serienmässigen Erstellung von Rechnungen werden gewisse Daten aus den Abonnementsdaten übernommen.
 
 ![](http://www.advo-schreiber.ch/OO/Rechnungmanuell.PNG)
@@ -133,6 +127,12 @@ Bei der manuellen Erstellung von einzelnen Rechnungen können alle Felder ausser
 Anhand des Rechnungsdatums wird der Status der einzelnen Rechnung automatisch festgelegt: 30 Tage nach Rechnungsdatum wird auf Mahnungsstatus gewechselt. Im Statutsfeld können Rechnungen auch storniert werden.
 
 Für die Inkassokontrolle werden bei der Bank die sogenannten "ESR-Dateien" heruntergeladen und in OpenOlitor eingespiesen. Beim Import zeigt ein Inkasso-Verarbeitungsfenster an, ob mit einer Rechnung, die bezahlt wurde, alles in Ordnung ist (Status "OK") oder ob Fehler aufgetreten sind. Wenn der einbezahlte Betrag nicht stimmt, meldet OpenOlitor "Betrag falsch", wenn diese Referenznummer bereits verwendet wurde, heisst es "Bereits verarbeitet", wenn die ESR-Nummer nicht lesbar war, heisst es "ESR nicht erkannt", und so weiter. Im Inkasso-Verarbeitungsfenster können diese Fehler (die es leider regelämssig gibt), bearbeitet werden und gelöste Fälle können mit einem "OK" versehen werden.
+
+Bei den Guthaben werden drei Typen unterschieden: Das **Guthaben in Rechnung** umfasst die Anzahl der in Rechnung gestellten Körbe. Das **Guthaben vertraglich** umfasst die Anzahl Körbe, die vertraglich zur Lieferung vereinbart wurden. Das **Guthaben** setzt sich aus diesen beiden Positionen zusammen:
+
+![](http://www.advo-schreiber.ch/OO/Guthaben.PNG)
+
+Generell wird bei der Erstellung von Rechnungen jeder einzelnen Rechnung eine Referenznummer und eine ESR-Nummer automatisch zugeteilt. So können Einzahlungsscheine erstellt werden, die anschliessend eine automatisierter Verarbeitung den eingegangenen Zahlungen ebenfalls in OpenOlitor ermöglicht. Die Rechnungen können entweder als PDF (oder LibreOffice-Datei) exportiert und per Mail direkt aus OpenOlitor versendet werden oder als PDF oder LibreOffice erstellt und anschliessend ausgedruckt werden.
 
 # Inbetriebnahme
 
