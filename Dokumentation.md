@@ -142,11 +142,17 @@ Generell wird bei der Erstellung von Rechnungen jeder einzelnen Rechnung eine Re
 
 # Anleitungen
 
-* Änderungen an einem bestehenden Abo vornehmen: 
+* Änderungen an einem bestehenden Abo vornehmen: Häufige Änderungen am Abo eines Teilnehmers sind Änderungen des Depotortes oder der Vertriebsart, wobei der Abotyp derselbe bleibt. Diese Änderung wird am schnellsten über das Menu "Abos" erledigt, dort auf das betroffene Abo klicken. (Zum Abo kann man auch via die Kundenansicht gelangen.) Dann öffnet sich die Detailansicht des Abos. Auf den Pfeil neben dem Button "Speichern" klicken und "Vertriebsart ändern" auswählen:
 
-![](http://www.advo-schreiber.ch/OO/Guthaben.PNG)
+![](http://www.advo-schreiber.ch/OO/Aboanpassen.PNG)
 
-* sadsad
+Sogleich öffnet sich das Fenster "Vertriebsart anpassen", dort die nötigen Anpassungen vornehmen. Zur Auswahl stehen alle in den Stammdaten hinterlegten Vertriebsvarianten für dieses Abo. Das Bemerkungsfeld muss ausfüllt werden. Geeignet ist hier der Hinweis bspw. auf das Email, mit dem der Teilnehmer den Wechsel gewünscht hat. Nach dem Speichern wird der Wechsel ohne weiteres Zutun in der Pendenzenliste/History abgespeichert.
+
+![](http://www.advo-schreiber.ch/OO/Vertriebsartanpassen_Fenster.PNG)
+
+* Korbtyp wechseln, Wechsel Abotyp: Bei jedem Abowechsel wird das alte Abo auf inaktiv gesetzt und das neue Abo gestartet. Hier gibt es zwei Möglichkeiten: Entweder das neue Abo erhält alle Eigenschaften des alten Abos (Startdatum, Anzahl Abwesenheiten, etc.) oder das alte Abo wird abgeschlossen inkl. einer allfälligen Schlussabrechnung und das neue startet mit einem eigenen Startdatum, das dann auch neue Kündigungstermine auslöst. Im ersten Fall kann über die Veränderung des Guthabens den bereits bezogenen Abwesenheiten Rechnung getragen werden. Ein rückwirkende Eintragung von Abwesenheiten für bereits gelieferte Körbe ist nicht möglich.
+
+
 
 # Inbetriebnahme
 
