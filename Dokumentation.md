@@ -2,8 +2,9 @@
 
 # Inhalt
 
-[Einleitung](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#Einleitung)
-[Einleitung](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#Projekteinstellungen und Stammdaten)
+[Einleitung](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#einleitung)
+
+[Einleitung](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#projekteinstellungen-und-stammdaten)
 
 # Einleitung
 
