@@ -33,7 +33,7 @@ Bei den Projekteinstellungen (unter "Einstellungen" in der Navigation links) wer
 
 ![](http://www.advo-schreiber.ch/OO/Einstellungen.PNG)
 
-In den Stammdaten zur Initiative hinterlegt sind die Koordinaten, das Logo, die verwendete Währung sowie der Start des Geschäftsjahrs der Initiative. Bevor Änderungen vorgenommen werden können, muss das Editieren aktiviert werden.
+In den Stammdaten zur Initiative hinterlegt sind die Koordinaten, das Logo, die verwendete Währung sowie der Start des Geschäftsjahrs der Initiative. Auf das jeweilige Geschäftsjahr beziehen sich bspw. die Zielpreis-Berechnungen in der Lieferplanung.  Bevor Änderungen vorgenommen werden können, muss das Editieren aktiviert werden.
 
 ![](http://www.advo-schreiber.ch/OO/Stammdaten.PNG)
 
@@ -49,9 +49,9 @@ Zusätzlich können in den Projekteinstellungen Produktekategorien erfasst werde
 
 ![](http://www.advo-schreiber.ch/OO/Produktkategorien.PNG)
 
-Die **Stammdaten** zur Initiative umfassen Bezeichnung und Adresse ebenso wie Angaben zur verwendeten Währung und zu Start und Ende eines Geschäftsjahres (d.h. Geschäftsjahr des Vereins, der Genossenschaft, des Einzelunternehmens, welche OpenOlitor nutzt). Auf das Geschäftsjahr beziehen sich bspw. die Zielpreis-Berechnungen in der Lieferplanung. Bei den Stammdaten kann auch das Logo der Initiative hochgeladen werden.
 
-![](http://www.advo-schreiber.ch/OO/Stammdatenuebersicht.PNG)
+
+
 
 ### Stammdaten
 
