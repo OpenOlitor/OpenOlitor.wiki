@@ -31,6 +31,8 @@ Die AdministratorInnen haben Zugang zum Administratoren-Front-End (zu sehen unte
 
 Bei den Projekteinstellungen (unter "Einstellungen" in der Navigation links) werden einerseits **Stammdaten zur Initiative"" die OpenOlitor benutzt, eingegeben. Andererseits sind **Vorlagen** von Serienbriefen, Etiketten und weitere Templates hinterlegt.
 
+![](http://www.advo-schreiber.ch/OO/Einstellungen.PNG)
+
 Die **Stammdaten** zur Initiative umfassen Bezeichnung und Adresse ebenso wie Angaben zur verwendeten Währung und zu Start und Ende eines Geschäftsjahres (d.h. Geschäftsjahr des Vereins, der Genossenschaft, des Einzelunternehmens, welche OpenOlitor nutzt). Auf das Geschäftsjahr beziehen sich bspw. die Zielpreis-Berechnungen in der Lieferplanung. Bei den Stammdaten kann auch das Logo der Initiative hochgeladen werden.
 
 ![](http://www.advo-schreiber.ch/OO/Stammdatenuebersicht.PNG)
