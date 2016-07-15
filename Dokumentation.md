@@ -73,6 +73,8 @@ Der ebenfalls in den Stammdaten Abotypen festgehaltene **Preis** entspricht dem 
 
 Bei der **Laufzeit** geht es einerseits darum, die Abwesenheiten und andererseits die Erneuerung von Abo steuern zu können. In der Laufzeit unbeschränkte Abotypen erneuern sich automatisch, sofern sie nicht gekündigt werden. Bei den in der Laufzeit begrenzten Abotypen (begrenzt nach Anzahl Monate oder Anzahl Lieferungen) müssen die einzelnen Abonnements für die Vertragserneuerung aktiv erneuert werden (neues Abonnement). Bei der Begrenzung nach Anzahl Lieferungen, besteht die Möglichkeiten, Abwesenheiten einzugeben (also Lieferungen auszusetzen), und zwar so, dass die ausgesetzten Lieferungen das Abonnement jeweils um eine Lieferung verlängern.
 
+Die **Kündigungsfrist** wird hier eingetragen, der nächste Kündigungstermin und die entsprechende Kündigungsfrist von OpenOlitor errechnet und in der Aboverwaltung und im Kundenportal hinterlegt werden kann.
+
 Mit dem **Guthaben-Mindestbestand** kann den in den Stammdaten "Abotypen" festgelegt werden, um wieviel Lieferung der Abonnent im Vergleich zu den Zahlungen im Rückstand ist. Dies erlaubt einerseits eine Inkassokontrolle und automatische Einstellung von Lieferungen, wenn der Saldo-Minestbestand überschritten wird, andererseits können so auch Schlussabrechnungen für zuviel bezogene Körbe erstellt werden (bspw. wenn ein Jahresabo über 52 Kalenderwochen nur 48 Lieferungen enthält, und die vier Körbe abbestellt oder bezogen werden können). 
 
 ![](http://www.advo-schreiber.ch/OO/Abodetails1.PNG)
