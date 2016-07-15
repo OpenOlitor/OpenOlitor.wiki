@@ -140,6 +140,14 @@ Bei den Guthaben werden drei Typen unterschieden: Das **Guthaben in Rechnung** u
 
 Generell wird bei der Erstellung von Rechnungen jeder einzelnen Rechnung eine Referenznummer und eine ESR-Nummer automatisch zugeteilt. So können Einzahlungsscheine erstellt werden, die anschliessend eine automatisierter Verarbeitung den eingegangenen Zahlungen ebenfalls in OpenOlitor ermöglicht. Die Rechnungen können entweder als PDF (oder LibreOffice-Datei) exportiert und per Mail direkt aus OpenOlitor versendet werden oder als PDF oder LibreOffice erstellt und anschliessend ausgedruckt werden.
 
+# Anleitungen
+
+* Änderungen an einem bestehenden Abo vornehmen: 
+
+![](http://www.advo-schreiber.ch/OO/Guthaben.PNG)
+
+* sadsad
+
 # Inbetriebnahme
 
 Für die Inbetriebnahme bzw. einen Datenimport steht ein Tool zur Verfügung, welches die allenfalls vorhandenen Daten aus einem Worksheet (LibreOffice) in die Datenbank hinterlegt.
