@@ -73,11 +73,15 @@ Bei den Zusatzdaten können weitere Einstellungen vorgenommen werden: Wenn "wird
 
 ![](http://www.advo-schreiber.ch/OO/Abodetails2.PNG)
 
-Ebenfalls beim jeweiligen Abotyp wird auch die Art der Lieferung und die Lieferdaten. Bei der **Vertriebsart** stehen die Depotlieferung (an Sammelstellen), die Heimlieferung (einzeln an bestimmte Adressen, wobei die Rechnungs- und die Lieferadresse abweichen können). Die Postlieferung kann als Dritte Variante angewählt werden. 
+Ebenfalls beim jeweiligen Abotyp werden auch die Art der Lieferung und die Lieferdaten festgelegt. Bei der **Vertriebsart** stehen die Depotlieferung (an Sammelstellen), die Heimlieferung (einzeln an bestimmte Adressen, wobei die Rechnungs- und die Lieferadresse abweichen können). Die Postlieferung kann als Dritte Variante angewählt werden. 
 
-Bei der Heimlieferung wird eine Liefertour ausgewählt, bei der Depotlieferung ein Depot (vorher konfiguriert in den Tour- bzw. Depot-Stammdaten). Dann werden pro Abotyp einer oder mehrere Liefertage ausgewählt und pro Liefertag werden die Lieferdaten eingegeben (die Lieferdaten können als Vorschlag errechnet oder ganz manuell eingegeben werden, es können nach der Berechnung auch einzelne Lieferdaten wieder gelöscht werden. Ein Abotyp kann also mehrere Liefertypen und Lieferdaten-Schemen aufweisen. Bei der Zuweisung des Abotyps zum Abonnenten wird unter den hier erstellten Varianten ausgewählt. 
+![](http://www.advo-schreiber.ch/OO/Auslieferungen.PNG)
 
-Wichtig: In der Lieferplanung werden die einzelnen Abotypen jedoch gesamthaft zusammengestellt, also unabhängig vom Vertrieb. Liefert eine Initiative beispielsweise den Abotyp "Klein Vegi" einmal am Mittwoch und einmal am Donnerstag in ein Depot, am Freitag nach Hause und am Samstag per Post, und ist der Inhalt des Korbs für alle Vertriebsarten derselbe, muss nur ein Abotyp erfasst werden. Sind jedoch die Klein Vegi  mit Depotlieferungam Mittwoch und Donnerstag nicht identisch mit den Postlieferungen am Samstag und den Hauslieferungen am Freitag, müssen drei verschiedene Abotypen erfasst werden.
+Bei der Heimlieferung wird eine Liefertour ausgewählt (zuvor konfiguriert in den Tour-Stammdaten), bei der Depotlieferung ein Depot (vorher konfiguriert in den Depot-Stammdaten). Die Postlieferung erfordert keine zusätzliche Konfiguration, da die Aboadresse bzw. Lieferadresse bei den Teilnehmerdaten (Kundendaten) bereits hinterlegt ist.
+
+Dann werden pro Abotyp einer oder mehrere Liefertage ausgewählt und pro Liefertag werden die Lieferdaten eingegeben (die Lieferdaten können als Vorschlag errechnet oder ganz manuell eingegeben werden, es können nach der Berechnung auch einzelne Lieferdaten wieder gelöscht werden). Ein Abotyp kann also mehrere Liefertypen und Lieferdaten-Schemen aufweisen. Bei der Zuweisung des Abotyps zum Abonnenten wird dann unter den hier erstellten Varianten ausgewählt. 
+
+Wichtig: In der Lieferplanung werden die einzelnen Abotypen gesamthaft zusammengestellt, also unabhängig vom Vertrieb. Liefert eine Initiative beispielsweise den Abotyp "Klein Vegi" einmal am Mittwoch und einmal am Donnerstag in ein Depot, am Freitag nach Hause und am Samstag per Post, und ist der Inhalt des Korbs für alle Vertriebsarten derselbe, muss nur ein Abotyp erfasst werden. Sind jedoch die Klein Vegi  mit Depotlieferungam Mittwoch und Donnerstag nicht identisch mit den Postlieferungen am Samstag und den Hauslieferungen am Freitag, müssen drei verschiedene Abotypen erfasst werden.
 
 ![](http://www.advo-schreiber.ch/OO/Vertrieb.PNG)
 
