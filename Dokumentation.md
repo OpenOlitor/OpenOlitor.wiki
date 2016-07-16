@@ -106,7 +106,7 @@ In der ersten Ansicht sich bei mehreren Ansprechpersonen die weiteren Angaben pr
 
 ![](http://www.advo-schreiber.ch/OO/2ansprechausgeklappt.PNG)
 
-Es gibt für den Adressblock und für jede Ansprechperson ein Bemerkungsfeld. Im Bemerkungsfeld der Ansprechperson kann bspw. vermerkt werden, ob diese Person den Abo-Vertrag unterzeichnet hat oder ob sie in anderer Form am Abo beteiligt ist.
+Es gibt für den Adressblock und für jede Ansprechperson ein Bemerkungsfeld. Im Bemerkungsfeld der Ansprechperson kann bspw. vermerkt werden, ob diese Person den Abo-Vertrag unterzeichnet hat oder ob sie in anderer Form am Abo beteiligt ist. DAs Bemerkungsfeld ist nicht zu verwechselnmit der Pendenzen- bzw. History-Funktion.
 
 Die Flags (Kundentypen-Kategorien) werden pro Teilnehmer- oder Teilnehmergruppe, also pro Eintrag als Kunde hinterlegt. Dies bedeutet, dass in gewissen Situationen Personen doppelt erfasst werden müssen. Beispiel: Frau A ist Gönnerin-Mitglied der Initiative, hat aber selbst kein Abo. Sie ist aber als Nicht-Vertragspartnerin im Abo von Frau B beteiligt. Entsprechend wird Frau als Ansprechperson beim Eintrag/Adressblock (Aboanbindung) von Frau B als Ansprechperson hinterlegt. Gleichzeitig erhält sie einen eigenen Adressblock/Eintrag mit dem Flag "Gönnerin".
 
