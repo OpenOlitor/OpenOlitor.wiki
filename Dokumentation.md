@@ -183,6 +183,12 @@ Bei der manuellen Hinterlegung von Pendenzen wird im Menu "Kunden" (Teilnehmer) 
 
 ![](http://www.advo-schreiber.ch/OO/Pendenzerfassen.PNG)
 
+OpenOlitor fügt derzeit in zwei Fällen ohne Zutun des Nutzers Pendenzen ein: Wenn für ein Abo die Vertriebsart oder das Depot verändert wird, und wenn das Guthaben manuell verändert wird.
+
+In der Pendenzenübersicht im Hauptmenu in der Navigation links sind alle Pendenzen ersichtlich und können auch nach Status gefiltert werden, zur Detailansicht gelangt man, indem man auf den Kundenlink klickt:
+
+![](http://www.advo-schreiber.ch/OO/Pendenzenuebersicht.PNG)
+
 # Anleitungen
 
 * **Änderungen an einem bestehenden Abo vornehmen:** Häufige Änderungen am Abo eines Teilnehmers sind Änderungen des Depotortes oder der Vertriebsart, wobei der Abotyp derselbe bleibt. Diese Änderung wird am schnellsten über das Menu "Abos" erledigt, dort auf das betroffene Abo klicken. (Zum Abo kann man auch via die Kundenansicht gelangen.) Dann öffnet sich die Detailansicht des Abos. Auf den Pfeil neben dem Button "Speichern" klicken und "Vertriebsart anpassen" auswählen:
