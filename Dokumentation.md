@@ -180,7 +180,6 @@ Für die folgenden Schritte ist zu Unterscheiden, ob Rechnung gemailt oder ausge
     1. Der Status der Rechnung ist "Verschickt"
     2. Es können ESR-Nummer importiert und verarbeitet werden.
     3. Die Rechnung kann nicht mehr gelöscht werden.
-    4. Die Rechnung kann storniert werden, danach Status "storniert"
 4. VARIANTE MAIL: Die Rechnung kann storniert werden
     1. Die Rechnung hat neu den Status storniert.
 5. VARIANTE MAIL: Es kann eine Mahnung verschickt werden
