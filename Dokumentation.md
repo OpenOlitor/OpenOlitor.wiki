@@ -92,9 +92,13 @@ Das Hauptmenu ist wie folgt aufgebaut:
 
 # Kunden (TeilnehmerInnen)
 
-OpenOlitor erfasst in diesem Menupunkt alle TeilnehmerInnen einer Initiative: Abonnentinnen, Gönnerinnen, Genossenschafterinnen, usw. Kategorisiert werden die Teilnehmerinnen mittels Flags, siehe "Konfiguration, Kundentypen". Es wird unterschieden zwischen einem Adressblock (der Anbindung ist für die Abonnemente) und den einzelnen Ansprechpartnerinnen pro Adressblock (Abonnement). Ziel dieser Struktur ist es, möglichst viele an den Abos beteiligte Personen erfassen zu können.
+OpenOlitor erfasst in diesem Menupunkt alle TeilnehmerInnen einer Initiative: Abonnentinnen, Gönnerinnen, Genossenschafterinnen, usw. Es wird unterschieden zwischen einem Adressblock (der Anbindung ist für die Abonnemente) und den einzelnen Ansprechpartnerinnen pro Adressblock (Abonnement). Ziel dieser Struktur ist es, möglichst viele an den Abos beteiligte Personen erfassen zu können.
 
 ![](http://www.advo-schreiber.ch/OO/Adressblock.PNG)
+
+Kategorisiert werden die Teilnehmerinnen mittels Flags, siehe "Konfiguration, Kundentypen". 
+
+![](http://www.advo-schreiber.ch/OO/Flags.PNG)
 
 In dieser Ansicht hat eine Einzelperson ein oder mehrere Abos gelöst:
 
