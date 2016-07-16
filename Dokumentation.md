@@ -24,6 +24,16 @@
 
 [Stammdaten](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#stammdaten)
 
+* [Stammdaten Depots](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#stammdaten-depot)
+
+* [Stammdaten Touren](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#stammdaten-touren)
+
+* [Stammdaten Abotypen](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#stammdaten-abotypen)
+
+* [Stammdaten Produzenten](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#stammdaten-produzenten)
+
+* [Stammdaten Produkte](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#stammdaten-produkte)
+
 [Reports](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#reports)
 
 [Module](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#module)
