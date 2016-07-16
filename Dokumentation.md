@@ -26,6 +26,8 @@
 
 * [Rechnungen und Inkasso](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#rechnungen-und-inkasso)
 
+* [Pendenzen/History](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#pendenzen-und-history)
+
 [Anleitungen](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#anleitungen)
 
 
@@ -172,6 +174,14 @@ Für die Inkassokontrolle werden bei der Bank die sogenannten "ESR-Dateien" heru
 Bei den Guthaben werden drei Typen unterschieden: Das **Guthaben in Rechnung** umfasst die Anzahl der in Rechnung gestellten Körbe. Das **Guthaben vertraglich** umfasst die Anzahl Körbe, die vertraglich zur Lieferung vereinbart wurden. Das **Guthaben** setzt sich aus diesen beiden Positionen zusammen:
 
 ![](http://www.advo-schreiber.ch/OO/Guthaben.PNG)
+
+### Pendenzen und History
+
+Die Pendenzen/History-Verwaltung wird in der Navigation als Hauptmenupunkt angezeigt. Erfasst werden diese Pendenzen entweder manuell oder durch die Software.
+
+Bei der manuellen Hinterlegung von Pendenzen wird im Menu "Kunden" (Teilnehmer) in die Detailansicht des Teilnehmers navigiert. Dort befindet sich an 2. Stelle die Pendenzen /History-Übersicht. Dort kann mit dem Button "Neue Pendenz" eine neuer Eintrag erstellt werden. Standardmässig wird als Erfassungsdatum das aktuelle Datum eingegeben, das Datum kann jedoch auch manuell eingegeben werden Es gibt derzeit drei Art von Pendenzen: Die "ausstehende", die "erledigt" und die "nicht-erledigt" (d.h. kann nicht erledigt werden derzeit im Gegensatz zur ausstehenden Pendenz).
+
+![](http://www.advo-schreiber.ch/OO/Pendenzerfassen.PNG)
 
 # Anleitungen
 
