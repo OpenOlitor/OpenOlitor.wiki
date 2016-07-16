@@ -16,11 +16,13 @@
 
 [Kunden (TeilnehmerInnen)](
 
-[Projekteinstellungen und Stammdaten](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#einleitung)
+[Einstellungen](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#einstellungen)
 
-* [Projekteinstellungen](https://github.com/OpenOlitor/tOpenOlitor/wiki/Dokumentation#projekteinstellungen)
+* [Projekt](https://github.com/OpenOlitor/tOpenOlitor/wiki/Dokumentation#projekt)
 
-* [Stammdaten](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#stammdaten)
+* [Vorlagen](https://github.com/OpenOlitor/tOpenOlitor/wiki/Dokumentation#vorlagen)
+
+[Stammdaten](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#stammdaten)
 
 [Reports](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#reports)
 
@@ -114,9 +116,9 @@ In der Ansicht oben sind bei mehreren Ansprechpersonen die weiteren Angaben pro 
 
 Es gibt für den Adressblock und für jede Ansprechperson ein Bemerkungsfeld. Im Bemerkungsfeld der Ansprechperson kann bspw. vermerkt werden, ob diese Person den Abo-Vertrag unterzeichnet hat oder ob sie in anderer Form am Abo beteiligt ist. Das Bemerkungsfeld ist nicht zu verwechseln mit der Pendenzen- bzw. History-Funktion.
 
-# Projekteinstellungen und Stammdaten
+# Einstellungen
 
-### Projekteinstellungen
+### Projekt
 
 Bei den Projekteinstellungen (unter "Einstellungen" in der Navigation links) werden einerseits **Stammdaten zur Initiative** die OpenOlitor benutzt, eingegeben. Andererseits sind **Vorlagen** von Serienbriefen, Etiketten und weitere Templates hinterlegt.
 
@@ -138,7 +140,11 @@ Zusätzlich können in den Projekteinstellungen Produktekategorien erfasst werde
 
 ![](http://www.advo-schreiber.ch/OO/Produktkategorien.PNG)
 
-### Stammdaten
+### Vorlagen
+
+In den Einstellungen finden sich auch die projektspezifisch hinterlegten Vorlagen (Templates).
+
+# Stammdaten
 
 In den Stammdaten werden Depots und Touren, Abotypen, ProduzentInnen und Produkte erfasst. Nicht zu den Stammdaten gehören die TeilnehmerInnen (Kunden).
 
