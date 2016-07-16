@@ -167,6 +167,47 @@ Zugang über die Kundenansicht einzeln:
 
 Anhand des Rechnungsdatums wird der Status der einzelnen Rechnung automatisch festgelegt: 30 Tage nach Rechnungsdatum wird auf Mahnungsstatus gewechselt. Im Statutsfeld können Rechnungen auch storniert werden.
 
+Die manuelle Erstellung von Rechnungen und die Inkassokontrolle durchlaufen folgenden Workflow:
+
+1. Eine Rechnung wird manuell erstellt (in der Kunden-Detailansicht): Die Rechnung wird einem Abo zugewiesen. Es wird ein Titel und die Anzahl der in Rechnunge gestellten Lieferungen hinterlegt. Es wird ein Rechnungsbetrag hinterlegt. Das Rechnungsdatum und das Fälligkeitsdatum werden hinterlegt.
+    1. Bis zum Speichern hat die Rechnung den Status "Neu"
+2. Mit "Speichern" wird die Rechnung erstellt.
+    1. Die Rechnung kann nun noch gelöscht werden.
+
+Für die folgenden Schritte ist zu Unterscheiden, ob Rechnung gemailt oder ausgedruckt und versendet wird:
+
+3. VARIANTE MAIL: Die Rechnung wird verschickt per Mail.
+    1. Der Status der Rechnung ist "Verschickt"
+    2. Es können ESR-Nummer importiert und verarbeitet werden.
+    3. Die Rechnung kann nicht mehr gelöscht werden.
+    4. Die Rechnung kann storniert werden, danach Status "
+4. VARIANTE MAIL: Die Rechnung kann storniert werden
+    1. Die Rechnung hat neu den Status storniert.
+5. VARIANTE MAIL: Es kann eine Mahnung verschickt werden
+    1. Status neu "Mahnungverschickt"
+    2. kein Löschen/Stornieren mehr möglich
+6. VARIANTE MAIL: Es kann ein Zahlungsimport erfolgen oder die Rechnung kann manuell auf "Bezahlt" gesetzt werden
+    1. Status neu "Bezahlt"
+    2. kein Löschen/Stornieren mehr möglich
+
+3. VARIANTE DRUCK: Die Rechnung wird gedruckt.
+    1. Der Status der Rechnung ist immer noch "Erstellt"
+    2. Die Rechnung kann noch gelöscht werden.
+
+    5. Die Rechnung kann nicht mehr gelöscht werden.
+    3. Es kann eine Mahnung verschickt werden, danach Status "Mahnungverschickt" und kein Löschen/Stornieren mehr möglich
+    4. Die Rechnung kann storniert werden, danach Status "
+    5. Die Rechnung kann nicht mehr gelöscht werden.
+
+4. Die Lieferplanung wird verfeinert und abgeschlossen ("Planung speichern").
+    1. Es können nun keine Abwesenheiten mehr erfasst werden.
+    2. Die Bestellungen werden an die Produzenten verschickt.
+5. Die Lieferplanung kann weiterhin verändert werden ("Planung editieren").
+    1. Korrigierte Bestellungen werden an die Produzenten verschickt.
+6. Die Korbplanung wird fixiert, sobald die Lieferung ausgeführt wurde ("Planung verrechnen").
+    1. Es können keine Veränderungen mehr eingetragen werden.
+    2. Die Werte können in die Buchhaltung übernommen werden.
+
 Für die Inkassokontrolle werden bei der Bank die sogenannten "ESR-Dateien" heruntergeladen und in OpenOlitor eingespiesen (Zahlungsimports). Beim Import zeigt ein Inkasso-Verarbeitungsfenster an, ob mit einer Rechnung, die bezahlt wurde, alles in Ordnung ist (Status "OK") oder ob Fehler aufgetreten sind. Wenn der einbezahlte Betrag nicht stimmt, meldet OpenOlitor im Fenster "nicht erledigte Zahlungseingänge" unter "Status" "Betrag falsch", wenn diese Referenznummer bereits verwendet wurde, heisst es "Bereits verarbeitet", wenn die ESR-Nummer nicht lesbar war, heisst es "ESR nicht erkannt", und so weiter. Im Inkasso-Verarbeitungsfenster können diese Fehler (die es leider regelämssig gibt), bearbeitet werden und gelöste Fälle können mit einem "OK" und einer Bemerkung versehen werden. Danach werden diese Zahlungseingänge in die "erledigten Zahlungseingänge" verschoben.
 
 ![](http://www.advo-schreiber.ch/OO/ESR_Import.PNG)
