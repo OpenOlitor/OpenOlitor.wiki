@@ -14,7 +14,7 @@
 
 [Projekteinstellungen und Stammdaten](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#einleitung)
 
-* [Projekteinstellungen](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#projekteinstellungen)
+* [Projekteinstellungen](https://github.com/OpenOlitor/tOpenOlitor/wiki/Dokumentation#projekteinstellungen)
 
 * [Stammdaten](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#stammdaten)
 
@@ -203,7 +203,9 @@ Bei den Guthaben werden drei Typen unterschieden: Das **Guthaben in Rechnung** u
 
 ![](http://www.advo-schreiber.ch/OO/Guthaben.PNG)
 
-### Pendenzen und History ![](http://www.advo-schreiber.ch/OO/TitelPendenzen.PNG)
+### Pendenzen und History
+
+![](http://www.advo-schreiber.ch/OO/TitelPendenzen.PNG)
 
 Die Pendenzen/History-Verwaltung wird in der Navigation als Hauptmenupunkt angezeigt. Erfasst werden diese Pendenzen entweder manuell oder durch die Software.
 
