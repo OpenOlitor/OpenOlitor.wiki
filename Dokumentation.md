@@ -66,7 +66,25 @@ Das Hauptmenu ist wie folgt aufgebaut:
 * Menu Pendenzen
 * Menu Lieferanten
     * Submenu Lieferplanung (Korbplanung)
-
+    * Submenu Abrechnung (Produzenten)
+* Menu Auslieferungen
+    * Submenu Depotauslieferungen
+    * Submenu Tourenauslieferungen
+    * Submenu Postauslieferungen
+* Menu Buchhaltung
+    * Submenu Rechnungen
+    * Submenu Zahlungsimports
+    * Submenu Einkauf
+* Menu Stammdaten
+    * Submenu Depots
+    * Submenu Touren
+    * Submenu Abotypen
+    * Submenu Produzenten
+    * Submenu Produkte
+* Menu Reports
+* Menu Einstellungen
+    * Submenu Projekt
+    * Submenu Vorlagen
 
 # Projekteinstellungen und Stammdaten
 
