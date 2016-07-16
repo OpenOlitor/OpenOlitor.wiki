@@ -102,6 +102,10 @@ In dieser Ansicht haben mehrere Personen (oder ein Verein oder eine Firma) ein o
 
 ![](http://www.advo-schreiber.ch/OO/2umehrAnsprechpersonen.PNG)
 
+In der ersten Ansicht sich bei mehreren Ansprechpersonen die weiteren Angaben pro Person versteckt, auf Mausklick können die Daten zur Ansprechperson ausgeklappt werden:
+
+![](http://www.advo-schreiber.ch/OO/2ansprechausgeklappt.PNG)
+
 Ziel dieser Struktur ist es, möglichst viele an den Abos beteiligte Personen erfassen zu können. Die Flags werden pro Teilnehmer- oder Teilnehmergruppe hinterlegt.
 
 # Projekteinstellungen und Stammdaten
