@@ -92,29 +92,27 @@ Das Hauptmenu ist wie folgt aufgebaut:
 
 # Kunden (TeilnehmerInnen)
 
-OpenOlitor erfasst in diesem Menupunkt alle TeilnehmerInnen einer Initiative: Abonnentinnen, Gönnerinnen, Genossenschafterinnen, usw. Es wird unterschieden zwischen einem Adressblock (der Anbindung ist für die Abonnemente) und den einzelnen Ansprechpartnerinnen pro Adressblock (Abonnement). Ziel dieser Struktur ist es, möglichst viele an den Abos beteiligte Personen erfassen zu können.
+OpenOlitor erfasst in diesem Menupunkt alle TeilnehmerInnen einer Initiative: Abonnentinnen, Gönnerinnen, Genossenschafterinnen, usw. Es wird unterschieden zwischen einem Adressblock (der Anbindung ist für die Abonnemente) und den einzelnen Ansprechpartnerinnen pro Adressblock. Ziel dieser Struktur ist es, möglichst viele an den Abos beteiligte Personen erfassen zu können.
 
 ![](http://www.advo-schreiber.ch/OO/Adressblock.PNG)
 
-Kategorisiert werden die Ansprechpersonen via den Adressblock mittels Flags, siehe "Konfiguration, Kundentypen". 
+Kategorisiert werden die Ansprechpersonen via den Adressblock mittels Flags. Die Flags (Kundentypen-Kategorien) werden pro Teilnehmer- oder Teilnehmergruppe, also pro Eintrag als Kunde hinterlegt. Dies bedeutet, dass in gewissen Situationen Personen doppelt erfasst werden müssen. Beispiel: Frau A ist Gönnerin-Mitglied der Initiative, hat aber selbst kein Abo. Sie ist aber als Nicht-Vertragspartnerin im Abo von Frau B beteiligt. Entsprechend wird Frau als Ansprechperson beim Eintrag/Adressblock (Aboanbindung) von Frau B als Ansprechperson hinterlegt. Gleichzeitig erhält sie einen eigenen Adressblock/Eintrag mit dem Flag "Gönnerin". Siehe auch "Konfiguration, Kundentypen". 
 
 ![](http://www.advo-schreiber.ch/OO/Flages.PNG)
 
-In dieser Ansicht hat eine Einzelperson ein oder mehrere Abos gelöst:
+In dieser Ansicht unterhalb hat eine Einzelperson ein oder mehrere Abos gelöst:
 
 ![](http://www.advo-schreiber.ch/OO/1Ansprechpartner.PNG)
 
-In dieser Ansicht haben mehrere Personen (oder ein Verein oder eine Firma) ein oder mehrere Abos gelöst. Sobald eine zweite Ansprechperson angelegt wird, gibt es ein neues Feld im Adressblock namens "Anschrift". Dort wird die gemeinsame Anschrift der Ansprechpersonen hinterlegt, also beispielsweise "Verein XY", "WG AA", Familie BB" oder "Anna Muster & Thomas Beispiel".
+In dieser Ansicht unterhalb haben mehrere Personen (oder ein Verein oder eine Firma) ein oder mehrere Abos gelöst. Sobald eine zweite Ansprechperson angelegt wird, gibt es ein neues Feld im Adressblock namens "Anschrift". Dort wird die gemeinsame Anschrift der Ansprechpersonen hinterlegt, also beispielsweise "Verein XY", "WG AA", Familie BB" oder "Anna Muster & Thomas Beispiel".
 
 ![](http://www.advo-schreiber.ch/OO/2umehrAnsprechpersonen.PNG)
 
-In der ersten Ansicht sich bei mehreren Ansprechpersonen die weiteren Angaben pro Person versteckt, auf Mausklick können die Daten zur Ansprechperson ausgeklappt werden:
+In der Ansicht oben sind bei mehreren Ansprechpersonen die weiteren Angaben pro Person versteckt, auf Mausklick können die Daten zur Ansprechperson ausgeklappt werden:
 
 ![](http://www.advo-schreiber.ch/OO/2ansprechausgeklappt.PNG)
 
-Es gibt für den Adressblock und für jede Ansprechperson ein Bemerkungsfeld. Im Bemerkungsfeld der Ansprechperson kann bspw. vermerkt werden, ob diese Person den Abo-Vertrag unterzeichnet hat oder ob sie in anderer Form am Abo beteiligt ist. DAs Bemerkungsfeld ist nicht zu verwechselnmit der Pendenzen- bzw. History-Funktion.
-
-Die Flags (Kundentypen-Kategorien) werden pro Teilnehmer- oder Teilnehmergruppe, also pro Eintrag als Kunde hinterlegt. Dies bedeutet, dass in gewissen Situationen Personen doppelt erfasst werden müssen. Beispiel: Frau A ist Gönnerin-Mitglied der Initiative, hat aber selbst kein Abo. Sie ist aber als Nicht-Vertragspartnerin im Abo von Frau B beteiligt. Entsprechend wird Frau als Ansprechperson beim Eintrag/Adressblock (Aboanbindung) von Frau B als Ansprechperson hinterlegt. Gleichzeitig erhält sie einen eigenen Adressblock/Eintrag mit dem Flag "Gönnerin".
+Es gibt für den Adressblock und für jede Ansprechperson ein Bemerkungsfeld. Im Bemerkungsfeld der Ansprechperson kann bspw. vermerkt werden, ob diese Person den Abo-Vertrag unterzeichnet hat oder ob sie in anderer Form am Abo beteiligt ist. Das Bemerkungsfeld ist nicht zu verwechseln mit der Pendenzen- bzw. History-Funktion.
 
 # Projekteinstellungen und Stammdaten
 
