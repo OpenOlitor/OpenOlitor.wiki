@@ -180,7 +180,7 @@ Für die folgenden Schritte ist zu Unterscheiden, ob Rechnung gemailt oder ausge
     1. Der Status der Rechnung ist "Verschickt"
     2. Es können ESR-Nummer importiert und verarbeitet werden.
     3. Die Rechnung kann nicht mehr gelöscht werden.
-    4. Die Rechnung kann storniert werden, danach Status "
+    4. Die Rechnung kann storniert werden, danach Status "storniert"
 4. VARIANTE MAIL: Die Rechnung kann storniert werden
     1. Die Rechnung hat neu den Status storniert.
 5. VARIANTE MAIL: Es kann eine Mahnung verschickt werden
@@ -194,19 +194,7 @@ Für die folgenden Schritte ist zu Unterscheiden, ob Rechnung gemailt oder ausge
     1. Der Status der Rechnung ist immer noch "Erstellt"
     2. Die Rechnung kann noch gelöscht werden.
 
-    5. Die Rechnung kann nicht mehr gelöscht werden.
-    3. Es kann eine Mahnung verschickt werden, danach Status "Mahnungverschickt" und kein Löschen/Stornieren mehr möglich
-    4. Die Rechnung kann storniert werden, danach Status "
-    5. Die Rechnung kann nicht mehr gelöscht werden.
-
-4. Die Lieferplanung wird verfeinert und abgeschlossen ("Planung speichern").
-    1. Es können nun keine Abwesenheiten mehr erfasst werden.
-    2. Die Bestellungen werden an die Produzenten verschickt.
-5. Die Lieferplanung kann weiterhin verändert werden ("Planung editieren").
-    1. Korrigierte Bestellungen werden an die Produzenten verschickt.
-6. Die Korbplanung wird fixiert, sobald die Lieferung ausgeführt wurde ("Planung verrechnen").
-    1. Es können keine Veränderungen mehr eingetragen werden.
-    2. Die Werte können in die Buchhaltung übernommen werden.
+[...]
 
 Für die Inkassokontrolle werden bei der Bank die sogenannten "ESR-Dateien" heruntergeladen und in OpenOlitor eingespiesen (Zahlungsimports). Beim Import zeigt ein Inkasso-Verarbeitungsfenster an, ob mit einer Rechnung, die bezahlt wurde, alles in Ordnung ist (Status "OK") oder ob Fehler aufgetreten sind. Wenn der einbezahlte Betrag nicht stimmt, meldet OpenOlitor im Fenster "nicht erledigte Zahlungseingänge" unter "Status" "Betrag falsch", wenn diese Referenznummer bereits verwendet wurde, heisst es "Bereits verarbeitet", wenn die ESR-Nummer nicht lesbar war, heisst es "ESR nicht erkannt", und so weiter. Im Inkasso-Verarbeitungsfenster können diese Fehler (die es leider regelämssig gibt), bearbeitet werden und gelöste Fälle können mit einem "OK" und einer Bemerkung versehen werden. Danach werden diese Zahlungseingänge in die "erledigten Zahlungseingänge" verschoben.
 
