@@ -148,7 +148,9 @@ In den Einstellungen finden sich auch die projektspezifisch hinterlegten Vorlage
 
 In den Stammdaten werden Depots und Touren, Abotypen, ProduzentInnen und Produkte erfasst. Nicht zu den Stammdaten gehören die TeilnehmerInnen (Kunden).
 
-In den **Stammdaten Depot** können beliebig viele Depots eingerichtet werden:
+### Stammdaten Depot
+
+In den Stammdaten Depot können beliebig viele Depots eingerichtet werden:
 
 ![](http://www.advo-schreiber.ch/OO/Depotuebersicht.PNG)
 
@@ -156,11 +158,15 @@ Die **Basisdaten** der einzelnen Depot enthalten die Anschrift (Bezeichnung, Adr
 
 ![](http://www.advo-schreiber.ch/OO/Depotbeispiel.PNG)
 
-Bei den **Stammdaten Touren** werden die einzelnen Liefertouren festgehalten. Weil bei der Hauslieferung die Wohnadresse und die Lieferadresse abweichen kann, kann bei der Erfassung von AbonnentInnen neben der Wohnadresse auch eine allenfalls abweichende Lieferadresse erfasst werden, siehe Beschreibung zu TeilnehmerInnen (Kunden).
+### Stammdaten Touren
+
+Bei den Stammdaten Touren werden die einzelnen Liefertouren festgehalten. Weil bei der Hauslieferung die Wohnadresse und die Lieferadresse abweichen kann, kann bei der Erfassung von AbonnentInnen neben der Wohnadresse auch eine allenfalls abweichende Lieferadresse erfasst werden, siehe Beschreibung zu TeilnehmerInnen (Kunden).
 
 ![](http://www.advo-schreiber.ch/OO/Tourenuebersicht.PNG)
 
-Bei den **Stammdaten Abotypen** werden bei den **Basisdaten** die Bezeichnung des Abotyps festgelegt (bspw. Gross Vegi) und eine Beschreibung des jeweiligen Abotyps. Es wird zudem festgelegt, wann dieser Abotyp **zeitlich aktiv** ist. Ein Abotyp kann über längere Zeit verfügbar sein (bspw. Jahresabo Klein Vegi mit Aktivzeit über mehrere Jahre) oder auch nur kurz (Abonnement für frischen Most, verfügbar während 4 Wochen). Ist ein Abotyp aktiv, kann ein solches Abonnement einem Abonnenten (Teilnehmer, Kunde) zugeordnet werden.
+### Stammdaten Abotypen
+
+Bei den Stammdaten Abotypen werden bei den **Basisdaten** die Bezeichnung des Abotyps festgelegt (bspw. Gross Vegi) und eine Beschreibung des jeweiligen Abotyps. Es wird zudem festgelegt, wann dieser Abotyp **zeitlich aktiv** ist. Ein Abotyp kann über längere Zeit verfügbar sein (bspw. Jahresabo Klein Vegi mit Aktivzeit über mehrere Jahre) oder auch nur kurz (Abonnement für frischen Most, verfügbar während 4 Wochen). Ist ein Abotyp aktiv, kann ein solches Abonnement einem Abonnenten (Teilnehmer, Kunde) zugeordnet werden.
 
 Zusätzlich wird der **Lieferrhythmus** festgelegt: Wöchentlich, monatlich, zweiwöchtentlich oder unregelmässig. Die regelmässigen Lieferrhytmen werden hier festgelegt, damit bei der Erstellung der Lieferdaten automatische Lieferdatenberechnungen vorgeschlagen werden können. Wird unregelmässig gewählt, müssen die Lieferdaten vollständig manuell angelegt werden. 
 
@@ -190,11 +196,15 @@ Wichtig: In der Lieferplanung werden die einzelnen Abotypen gesamthaft zusammeng
 
 ![](http://www.advo-schreiber.ch/OO/Vertrieb.PNG)
 
-Bei den **Stammdaten Produzenten** werden alle Angaben (Adresse, Telefonnummer, Mail, Bankkoordinaten, MWST-Details) derjenigen Betriebe oder Produzentinnen und Produzenten erfasst, die in die Initiative liefern bzw. für die Initiative produzieren. Diese Daten bilden die Grundlage für die automatisierte Rechnungserstellung für die Produzenten. Das heisst, in OpenOlitor werden Rechnungen für Guthaben erstellt, welche die Produzentinnen und Produzenten von der Initiative erhalten. Dabei wird die eine eventuelle MWST-Pflicht der Produzenten berücksichtigt: Sofern ein Produzent MWST-pflichtig ist oder für die MWST optiert hat, kann seine MWST-Nummer und der MWST-Satz erfasst werden. Diese Daten fliessen wiederum in die Rechnungen ein.
+### Stammdaten Produzenten
+
+Bei den Stammdaten Produzenten werden alle Angaben (Adresse, Telefonnummer, Mail, Bankkoordinaten, MWST-Details) derjenigen Betriebe oder Produzentinnen und Produzenten erfasst, die in die Initiative liefern bzw. für die Initiative produzieren. Diese Daten bilden die Grundlage für die automatisierte Rechnungserstellung für die Produzenten. Das heisst, in OpenOlitor werden Rechnungen für Guthaben erstellt, welche die Produzentinnen und Produzenten von der Initiative erhalten. Dabei wird die eine eventuelle MWST-Pflicht der Produzenten berücksichtigt: Sofern ein Produzent MWST-pflichtig ist oder für die MWST optiert hat, kann seine MWST-Nummer und der MWST-Satz erfasst werden. Diese Daten fliessen wiederum in die Rechnungen ein.
 
 ![](http://www.advo-schreiber.ch/OO/Produzentin.PNG)
 
-In den **Stammdaten Produkte** kann eine Liste von Produkten erfasst werden, die dann in der Lieferplanung (Korbplanung) als Auswahlliste zur Verfügung steht. Je nachdem, ob in den Projekt-Voreinstellungen für Preise optiert wurde (Preise sichtbar / relevant) und ob die Preise als editierbar bezeichnet wurden, erscheinen in der Produkteliste die Preise oder nicht. Bei den nicht editierbaren Preisen gelten bei der Lieferplanung (Korbplanung) die in der Produkteliste hinterlegten Preise als fix (Preise nicht editierbar) oder als veränderbar bei der Lieferplanung (Korbplanung). Wenn die Preise als "nicht editierbar" hinterlegt wurden, werden sie in der Produkteliste verändert. Die **Bezeichnung** der Produkte enthält den Namen des Lebensmittels. Diese Bezeichnung wird auch in den Listen "aktueller Korb" und in den Auswertungen verwendet. Entsprechend empfiehlt es sich, eine gewisse Systematik anzuwenden und die Lebensmittel so zu bezeichnen, dass auch Laien verstehen, was gemeint ist. Beim Verein soliTerre werden beispielsweise Bezeichnungen, die nicht allgemein verständlich sind, mit einem Typ-Präfix eingetragen: Statt "Ochsenherz" heisst es dann: "Tomaten, Ochsenherz". Artbezeichnungen werden bei soliTerre tel quel eingetragen: Schwarzer Rettich und Winterrettich. Verschiedene Sorten oder Zubereitungsarten hingegen werden in der Tendenz mit Komma getrennt: "Randen, gekocht" vs. "Randen, Chioggia Pro Specia Rara". Oder "Karotten, rot" und "Karotten, violett". Da nach Buchstabenabfolgen gefiltert werden kann, müssen nicht alle Kohlarten mit "Kohl..." beginnen. Die **Von-Bis-Felder** haben zur Zeit reinen Informationscharakter, sie legen fest, wann ein Lebensmittel zeitlich zur Verfügung stehen kann. Der **Preis** bezieht sich immer auf 1 Einheit der unter **Einheit** festgesetzten Werte: Also 1 Franken pro 1 kg, pro 1 Liter, pro 1 Gramm, pro 1 Stück oder pro 1 Bund. Die **Standardmenge** dient der Lieferplanung (Korbplanung). Wird ein Standardwert von bspw. 300 g bei Produkt "Karotten, rot" eingegeben, erscheint dieser Wert beim den "Karotten, rot" in der Korbplanung automatisch. Wenn dann 350 g geplant werden, kann der Wert korrigiert werden (und muss nicht vollständig neu eingegeben werden). 
+### Stammdaten Produkte
+
+In den Stammdaten Produkte kann eine Liste von Produkten erfasst werden, die dann in der Lieferplanung (Korbplanung) als Auswahlliste zur Verfügung steht. Je nachdem, ob in den Projekt-Voreinstellungen für Preise optiert wurde (Preise sichtbar / relevant) und ob die Preise als editierbar bezeichnet wurden, erscheinen in der Produkteliste die Preise oder nicht. Bei den nicht editierbaren Preisen gelten bei der Lieferplanung (Korbplanung) die in der Produkteliste hinterlegten Preise als fix (Preise nicht editierbar) oder als veränderbar bei der Lieferplanung (Korbplanung). Wenn die Preise als "nicht editierbar" hinterlegt wurden, werden sie in der Produkteliste verändert. Die **Bezeichnung** der Produkte enthält den Namen des Lebensmittels. Diese Bezeichnung wird auch in den Listen "aktueller Korb" und in den Auswertungen verwendet. Entsprechend empfiehlt es sich, eine gewisse Systematik anzuwenden und die Lebensmittel so zu bezeichnen, dass auch Laien verstehen, was gemeint ist. Beim Verein soliTerre werden beispielsweise Bezeichnungen, die nicht allgemein verständlich sind, mit einem Typ-Präfix eingetragen: Statt "Ochsenherz" heisst es dann: "Tomaten, Ochsenherz". Artbezeichnungen werden bei soliTerre tel quel eingetragen: Schwarzer Rettich und Winterrettich. Verschiedene Sorten oder Zubereitungsarten hingegen werden in der Tendenz mit Komma getrennt: "Randen, gekocht" vs. "Randen, Chioggia Pro Specia Rara". Oder "Karotten, rot" und "Karotten, violett". Da nach Buchstabenabfolgen gefiltert werden kann, müssen nicht alle Kohlarten mit "Kohl..." beginnen. Die **Von-Bis-Felder** haben zur Zeit reinen Informationscharakter, sie legen fest, wann ein Lebensmittel zeitlich zur Verfügung stehen kann. Der **Preis** bezieht sich immer auf 1 Einheit der unter **Einheit** festgesetzten Werte: Also 1 Franken pro 1 kg, pro 1 Liter, pro 1 Gramm, pro 1 Stück oder pro 1 Bund. Die **Standardmenge** dient der Lieferplanung (Korbplanung). Wird ein Standardwert von bspw. 300 g bei Produkt "Karotten, rot" eingegeben, erscheint dieser Wert beim den "Karotten, rot" in der Korbplanung automatisch. Wenn dann 350 g geplant werden, kann der Wert korrigiert werden (und muss nicht vollständig neu eingegeben werden). 
 
 ![](http://www.advo-schreiber.ch/OO/Produkte.PNG)
 
