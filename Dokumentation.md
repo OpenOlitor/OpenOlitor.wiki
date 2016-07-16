@@ -203,7 +203,7 @@ Bei den Guthaben werden drei Typen unterschieden: Das **Guthaben in Rechnung** u
 
 ![](http://www.advo-schreiber.ch/OO/Guthaben.PNG)
 
-### Pendenzen und History
+### Pendenzen und History ![](http://www.advo-schreiber.ch/OO/TitelPendenzen.PNG)
 
 Die Pendenzen/History-Verwaltung wird in der Navigation als Hauptmenupunkt angezeigt. Erfasst werden diese Pendenzen entweder manuell oder durch die Software.
 
