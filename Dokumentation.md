@@ -106,7 +106,9 @@ In der ersten Ansicht sich bei mehreren Ansprechpersonen die weiteren Angaben pr
 
 ![](http://www.advo-schreiber.ch/OO/2ansprechausgeklappt.PNG)
 
-Ziel dieser Struktur ist es, möglichst viele an den Abos beteiligte Personen erfassen zu können. Die Flags werden pro Teilnehmer- oder Teilnehmergruppe hinterlegt.
+Es gibt für den Adressblock und für jede Ansprechperson ein Bemerkungsfeld. Im Bemerkungsfeld der Ansprechperson kann bspw. vermerkt werden, ob diese Person den Abo-Vertrag unterzeichnet hat oder ob sie in anderer Form am Abo beteiligt ist.
+
+Ziel dieser Struktur ist es, möglichst viele an den Abos beteiligte Personen erfassen zu können. Die Flags werden pro Teilnehmer- oder Teilnehmergruppe hinterlegt. Dies bedeutet, dass in gewissen Situationen Personen doppelt erfasst werden müssen. Beispiel: Frau A ist Gönnerin der Initiative, hat aber selbst kein Abo. Sie ist aber als Nicht-Vertragspartnerin im Abo von Frau B beteiligt. Entsprechend wird Frau als Ansprechperson beim Adressblock (Aboanbindung) von Frau B als Ansprechperson hinterlegt. Gleichzeitig erhält sie einen eigenen Adressblock/Eintrag mit dem Flag "Gönnerin".
 
 # Projekteinstellungen und Stammdaten
 
