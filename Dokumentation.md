@@ -92,7 +92,7 @@ Das Hauptmenu ist wie folgt aufgebaut:
 
 # Kunden (TeilnehmerInnen)
 
-OpenOlitor erfasst in diesem Menupunkt alle TeilnehmerInnen einer Initiative: Abonnentinnen, Gönnerinnen, Genossenschafterinnen, usw. Kategorisiert werden die Teilnehmerinnen mittels Flags, siehe "Konfiguration, Kundentypen". Es wird unterschieden zwischen einem Adressblock (der Anbindung ist für die Abonnemente) und den einzelnen Ansprechpartnerinnen pro Adressblock (Abonnement).
+OpenOlitor erfasst in diesem Menupunkt alle TeilnehmerInnen einer Initiative: Abonnentinnen, Gönnerinnen, Genossenschafterinnen, usw. Kategorisiert werden die Teilnehmerinnen mittels Flags, siehe "Konfiguration, Kundentypen". Es wird unterschieden zwischen einem Adressblock (der Anbindung ist für die Abonnemente) und den einzelnen Ansprechpartnerinnen pro Adressblock (Abonnement). Ziel dieser Struktur ist es, möglichst viele an den Abos beteiligte Personen erfassen zu können.
 
 In dieser Ansicht hat eine Einzelperson ein oder mehrere Abos gelöst:
 
@@ -108,7 +108,7 @@ In der ersten Ansicht sich bei mehreren Ansprechpersonen die weiteren Angaben pr
 
 Es gibt für den Adressblock und für jede Ansprechperson ein Bemerkungsfeld. Im Bemerkungsfeld der Ansprechperson kann bspw. vermerkt werden, ob diese Person den Abo-Vertrag unterzeichnet hat oder ob sie in anderer Form am Abo beteiligt ist.
 
-Ziel dieser Struktur ist es, möglichst viele an den Abos beteiligte Personen erfassen zu können. Die Flags werden pro Teilnehmer- oder Teilnehmergruppe hinterlegt. Dies bedeutet, dass in gewissen Situationen Personen doppelt erfasst werden müssen. Beispiel: Frau A ist Gönnerin der Initiative, hat aber selbst kein Abo. Sie ist aber als Nicht-Vertragspartnerin im Abo von Frau B beteiligt. Entsprechend wird Frau als Ansprechperson beim Adressblock (Aboanbindung) von Frau B als Ansprechperson hinterlegt. Gleichzeitig erhält sie einen eigenen Adressblock/Eintrag mit dem Flag "Gönnerin".
+Die Flags (Kundentypen-Kategorien) werden pro Teilnehmer- oder Teilnehmergruppe, also pro Eintrag als Kunde hinterlegt. Dies bedeutet, dass in gewissen Situationen Personen doppelt erfasst werden müssen. Beispiel: Frau A ist Gönnerin-Mitglied der Initiative, hat aber selbst kein Abo. Sie ist aber als Nicht-Vertragspartnerin im Abo von Frau B beteiligt. Entsprechend wird Frau als Ansprechperson beim Eintrag/Adressblock (Aboanbindung) von Frau B als Ansprechperson hinterlegt. Gleichzeitig erhält sie einen eigenen Adressblock/Eintrag mit dem Flag "Gönnerin".
 
 # Projekteinstellungen und Stammdaten
 
