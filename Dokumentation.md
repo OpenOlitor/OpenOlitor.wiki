@@ -98,7 +98,7 @@ OpenOlitor erfasst in diesem Menupunkt alle TeilnehmerInnen einer Initiative: Ab
 
 Kategorisiert werden die Teilnehmerinnen mittels Flags, siehe "Konfiguration, Kundentypen". 
 
-![](http://www.advo-schreiber.ch/OO/Flags.PNG)
+![](http://www.advo-schreiber.ch/OO/Flages.PNG)
 
 In dieser Ansicht hat eine Einzelperson ein oder mehrere Abos gelöst:
 
