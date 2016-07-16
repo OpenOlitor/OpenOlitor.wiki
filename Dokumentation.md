@@ -189,6 +189,8 @@ In der Pendenzenübersicht im Hauptmenu in der Navigation links sind alle Penden
 
 ![](http://www.advo-schreiber.ch/OO/Pendenzenuebersicht.PNG)
 
+In künftigen Versionen von OpenOlitor könnte die Pendenzenfunktion zur einer systematischen History ausgebaut werden, sofern entsprechender Bedarf geäussert wird.
+
 # Anleitungen
 
 * **Änderungen an einem bestehenden Abo vornehmen:** Häufige Änderungen am Abo eines Teilnehmers sind Änderungen des Depotortes oder der Vertriebsart, wobei der Abotyp derselbe bleibt. Diese Änderung wird am schnellsten über das Menu "Abos" erledigt, dort auf das betroffene Abo klicken. (Zum Abo kann man auch via die Kundenansicht gelangen.) Dann öffnet sich die Detailansicht des Abos. Auf den Pfeil neben dem Button "Speichern" klicken und "Vertriebsart anpassen" auswählen:
