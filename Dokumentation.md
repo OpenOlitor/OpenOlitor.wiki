@@ -14,7 +14,7 @@
 
 [Hauptmenu (Navigation links)](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#hauptmenu-navigation-links)
 
-[Kunden (TeilnehmerInnen)]
+[Kunden (TeilnehmerInnen)](
 
 [Projekteinstellungen und Stammdaten](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#einleitung)
 
@@ -91,6 +91,16 @@ Das Hauptmenu ist wie folgt aufgebaut:
     * Submenu Vorlagen
 
 # Kunden (TeilnehmerInnen)
+
+OpenOlitor erfasst in diesem Menupunkt alle TeilnehmerInnen einer Initiative: Abonnentinnen, Gönnerinnen, Genossenschafterinnen, usw. Kategorisiert werden die Teilnehmerinnen mittels Flags, siehe "Konfiguration, Kundentypen". Es wird unterschieden zwischen einem Adressblock (der Anbindung ist für die Abonnemente) und den einzelnen Ansprechpartnerinnen pro Adressblock (Abonnement).
+
+In dieser Ansicht hat eine Einzelperson ein oder mehrere Abos gelöst:
+
+![](http://www.advo-schreiber.ch/OO/1Ansprechpartner.PNG)
+
+In dieser Ansicht haben mehrere Personen (oder ein Verein oder eine Firma) ein oder mehrere Abos gelöst, es gibt hier ein neues Feld im Adressblock namens "Anschrift".
+
+![](http://www.advo-schreiber.ch/OO/2umehrAnsprechpersonen.PNG)
 
 # Projekteinstellungen und Stammdaten
 
