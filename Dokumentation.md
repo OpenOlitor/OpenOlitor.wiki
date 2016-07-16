@@ -18,7 +18,7 @@
 
 [Einstellungen](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#einstellungen)
 
-* [Projekt](https://github.com/OpenOlitor/tOpenOlitor/wiki/Dokumentation#projekt)
+* [Projekt](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#projekt)
 
 * [Vorlagen](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#vorlagen)
 
