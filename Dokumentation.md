@@ -12,6 +12,10 @@
 
 * [Benutzeroberflächen](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#benutzeroberfl%C3%A4che-der-abonnentinnen-und-benutzeroberfl%C3%A4che-der-administratoren)
 
+[Hauptmenu (Navigation links)](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#hauptmenu-navigation-links)
+
+[Kunden (TeilnehmerInnen)]
+
 [Projekteinstellungen und Stammdaten](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#einleitung)
 
 * [Projekteinstellungen](https://github.com/OpenOlitor/tOpenOlitor/wiki/Dokumentation#projekteinstellungen)
@@ -85,6 +89,8 @@ Das Hauptmenu ist wie folgt aufgebaut:
 * Menu Einstellungen
     * Submenu Projekt
     * Submenu Vorlagen
+
+# Kunden (TeilnehmerInnen)
 
 # Projekteinstellungen und Stammdaten
 
