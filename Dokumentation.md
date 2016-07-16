@@ -98,9 +98,11 @@ In dieser Ansicht hat eine Einzelperson ein oder mehrere Abos gelöst:
 
 ![](http://www.advo-schreiber.ch/OO/1Ansprechpartner.PNG)
 
-In dieser Ansicht haben mehrere Personen (oder ein Verein oder eine Firma) ein oder mehrere Abos gelöst, es gibt hier ein neues Feld im Adressblock namens "Anschrift".
+In dieser Ansicht haben mehrere Personen (oder ein Verein oder eine Firma) ein oder mehrere Abos gelöst. Sobald eine zweite Ansprechperson angelegt wird, gibt es ein neues Feld im Adressblock namens "Anschrift". Dort wird die gemeinsame Anschrift der Ansprechpersonen hinterlegt, also beispielsweise "Verein XY", "WG AA", Familie BB" oder "Anna Muster & Thomas Beispiel".
 
 ![](http://www.advo-schreiber.ch/OO/2umehrAnsprechpersonen.PNG)
+
+Ziel dieser Struktur ist es, möglichst viele an den Abos beteiligte Personen erfassen zu können. Die Flags werden pro Teilnehmer- oder Teilnehmergruppe hinterlegt.
 
 # Projekteinstellungen und Stammdaten
 
