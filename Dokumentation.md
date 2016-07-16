@@ -14,13 +14,13 @@
 
 [Hauptmenu (Navigation links)](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#hauptmenu-navigation-links)
 
-[Kunden (TeilnehmerInnen)](
+[Kunden (TeilnehmerInnen)](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#kunden-teilnehmerinnen)
 
 [Einstellungen](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#einstellungen)
 
 * [Projekt](https://github.com/OpenOlitor/tOpenOlitor/wiki/Dokumentation#projekt)
 
-* [Vorlagen](https://github.com/OpenOlitor/tOpenOlitor/wiki/Dokumentation#vorlagen)
+* [Vorlagen](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#vorlagen)
 
 [Stammdaten](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#stammdaten)
 
