@@ -321,6 +321,13 @@ Sogleich öffnet sich das Fenster "Vertriebsart anpassen", dort die nötigen Anp
 
 Das Bemerkungsfeld muss ausfüllt werden. Geeignet ist hier der Hinweis darauf, weshalb das Guthaben verändert wurde. Nach dem Speichern wird der Wechsel ohne weiteres Zutun in der Pendenzenliste/History abgespeichert.
 
+* **Neue Kundentypen erfassen:** In das Feld "Kundentyp Name..." die Bezeichnung des neuen Kundentyps eintragen und auf den Button "Erstellen" klicken.
+
+![](http://www.advo-schreiber.ch/OO/vorneuerKundentyp.PNG)
+
+![](http://www.advo-schreiber.ch/OO/NeuerKundentyp.PNG)
+
+
 # Inbetriebnahme
 
 Für die Inbetriebnahme bzw. einen Datenimport steht ein Tool zur Verfügung, welches die allenfalls vorhandenen Daten aus einem Worksheet (LibreOffice) in die Datenbank hinterlegt.
