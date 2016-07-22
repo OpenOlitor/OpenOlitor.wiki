@@ -327,6 +327,7 @@ Das Bemerkungsfeld muss ausfüllt werden. Geeignet ist hier der Hinweis darauf, 
 
 ![](http://www.advo-schreiber.ch/OO/NeuerKundentyp.PNG)
 
+Anschliessend  das Bemerkungsfeld ausfüllen (fakultativ) und auf den Button "Speichern" klicken. Das Bemerkungsfeld kann auch nachträglich bearbeitet werden.
 
 # Inbetriebnahme
 
