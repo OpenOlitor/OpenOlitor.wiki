@@ -337,25 +337,7 @@ Schritt-für-Schritt-Anleitung
 
 1. OpenOlitor auf einem geeigneten Server installieren oder von Tegonal installieren lassen, Datenbank anlegen oder von Tegonal anlegen lassen.
 2. LibreOffice installieren auf dem lokalen PC.
-3. Nummerkreise für die ID-Laufnummern festlegen. Diese werden benötigt für: AbotypID, LieferungenID, ProjektID, KundentypenID (TeilnehmertypenID), KundenID (TeilnehmerID), PersonenID, PendenzenID, TourenID, DepotID, VertriebsartenID, LieferungenID, LieferplanungID, LieferpositionenID, AbosID, AbwesenheitenID. Beispiel:
-				Von 	Bis
-ProjektID 			1	9
-AbotypID 			100	199
-KundentypenID (TeilnehmertypenID) 	200	299
-Produktekategorien		500	599
-DepotID 			300	399
-VertriebsartenID 		400	499
-ProduzentenID			600	699
-VertriebeID			700	700
-KundenID (TeilnehmerID) 	20000	29999
-PersonenID 			30000	39999
-AbosID 				10000	19999
-ProdukteID			40000	49999
-PendenzenID 			100000	199999
-AbwesenheitenID 		200000	299999
-LieferungenID 			1000000	1999999
-LieferplanungID 		2000000	2999999
-LieferpositionenID 		3000000	3999999
+3. Nummerkreise für die ID-Laufnummern festlegen. Diese werden benötigt für: AbotypID, LieferungenID, ProjektID, KundentypenID (TeilnehmertypenID), KundenID (TeilnehmerID), PersonenID, PendenzenID, TourenID, DepotID, VertriebsartenID, LieferungenID, LieferplanungID, LieferpositionenID, AbosID, AbwesenheitenID. Beispiel: ProjektID: 1 bis 9, AbotypID: 100 bis 199, KundentypenID (TeilnehmertypenID): 200 bis 299, Produktekategorien: 500 bis 599, DepotID: 300 bis 399, VertriebsartenID: 400 bis 499, ProduzentenID: 600 bis 699, VertriebeID: 700 bis 700, KundenID (TeilnehmerID): 20000 bis 29999, PersonenID: 30000 bis 39999, AbosID: 10000 bis 19999, ProdukteID: 40000 bis 49999, PendenzenID: 100000 bis 199999, AbwesenheitenID: 200000 bis 299999, LieferungenID: 1000000 bis 1999999, LieferplanungID: 2000000 bis 2999999, LieferpositionenID: 3000000 bis 3999999
 3. Teilnehmertypen (Kundentypen) definieren. Dies sind Flags, die an die einzelnen Teilnehmer vergeben werden können und die dazu dienen, Serienbriefe und andere Versände zu steuern (über einen Flag-Filter). Folglich müssen alle Typen hinterlegt werden, die später ausgewertet werden sollen. Es geht hier entgegen der derzeitigen Bezeichnung "Kundentypen" (Teilnehmertypen) nicht nur um Abonnenten, sondern um alle Personen, die in einer Initiative aktiv sind und folglich in OpenOlitor zur Administration hinterlegt werden sollen. Flags können aus der statutarischen und weiteren internen Organisation der Initiative abgeleitet werden (Vorstand, Mitglied Verein, Genossenschafterin, Arbeitsgruppe X und Arbeitsgruppe Y). Flags können aus konkreten Admin-Bedürfnissen abgeleitet werden: Jahreszahler und Quartalszahler bei den AbonnentInnen beispielsweise. Oder Newsletter-Abonnenten, falls nicht eine andere Kategorie wie Abonnenten automatisch den Newsletter erhält.
 
 
