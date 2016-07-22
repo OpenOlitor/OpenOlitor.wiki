@@ -323,7 +323,7 @@ Das Bemerkungsfeld muss ausfüllt werden. Geeignet ist hier der Hinweis darauf, 
 
 * **Neue Kundentypen erfassen:** In das Feld "Kundentyp Name..." die Bezeichnung des neuen Kundentyps eintragen und auf den Button "Erstellen" klicken.
 
-![](http://www.advo-schreiber.ch/OO/vorneuerKundentyp.PNG)
+![](http://www.advo-schreiber.ch/OO/VorneuerKundentyp.PNG)
 
 ![](http://www.advo-schreiber.ch/OO/NeuerKundentyp.PNG)
 
