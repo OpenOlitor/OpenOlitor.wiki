@@ -12,6 +12,8 @@
 
 * [Benutzeroberflächen](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#benutzeroberfl%C3%A4che-der-abonnentinnen-und-benutzeroberfl%C3%A4che-der-administratoren)
 
+* [Mehrsprachigkeit](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#mehrsprachigkeit)
+
 [Hauptmenu (Navigation links)](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#hauptmenu-navigation-links)
 
 [Kunden (TeilnehmerInnen)](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#kunden-teilnehmerinnen)
