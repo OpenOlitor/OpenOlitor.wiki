@@ -236,7 +236,9 @@ In den Stammdaten Produkte kann eine Liste von Produkten erfasst werden, die dan
 
 ### Lieferplanung (Korbplanung)
 
-Siehe [Zusammenstellung der Lieferungen] (https://github.com/OpenOlitor/OpenOlitor/wiki/Zusammenstellung-der-Lieferungen)
+Zum Workflow siehe [Zusammenstellung der Lieferungen] (https://github.com/OpenOlitor/OpenOlitor/wiki/Zusammenstellung-der-Lieferungen).
+
+Eine Lieferplanung besteht aus einer oder mehreren Korbplanungen. Die Korbplanung erfolgt pro Abotyp und Vertrieb.
 
 ### Rechnungen und Inkasso
 
