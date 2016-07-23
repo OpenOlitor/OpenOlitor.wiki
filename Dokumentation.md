@@ -132,6 +132,10 @@ In der Ansicht oben sind bei mehreren Ansprechpersonen die weiteren Angaben pro 
 
 Es gibt für den Adressblock und für jede Ansprechperson ein Bemerkungsfeld. Im Bemerkungsfeld der Ansprechperson kann bspw. vermerkt werden, ob diese Person den Abo-Vertrag unterzeichnet hat oder ob sie in anderer Form am Abo beteiligt ist. Das Bemerkungsfeld ist nicht zu verwechseln mit der Pendenzen- bzw. History-Funktion.
 
+Zusätzlich kann pro Adressblock eine Zusatzinfo zur Lieferung erfasst werden. Dies ist bei Hauslieferung relevant, wenn bspw. ein Korb an einen bestimmten Ort an der Adressse hinterlegt werden soll (bspw. "Keller, zweite Türe links"). Falls Rechnungsadresse und Lieferadresse abweichen, kann eine Lieferadresse erfasst werden, die dann in der Tourenplanung die Rechnungsadresse ersetzt. Die Lieferadresse ist bei der Depotlieferung nicht relevant, sie betrifft nur die Haus- und Postlieferung.
+
+![](http://www.advo-schreiber.ch/OO/Lieferadresse.PNG)
+
 # Einstellungen
 
 ### Projekt
