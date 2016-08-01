@@ -1,6 +1,6 @@
-OpenOlitor ist 
-
 # Bei OpenOlitor Mitmachen
+
+OpenOlitor ist Open Source Software. Jede und jeder kann OpenOlitor herunterladen, den Code einsehen, OpenOlitor installieren und täglich nutzen. Wie jedes Open Source Projekt ist OpenOlitor aber auch auf motivierte Menschen angewiesen, die mithelfen OpenOlitor besser werden zu lassen.
 
 [Wie kann ich mitwirken?](https://github.com/OpenOlitor/OpenOlitor/wiki/Mitwirken-_-Passer-%C3%A0-l'action)
 
