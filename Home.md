@@ -1,9 +1,31 @@
-Auf dem Wiki von OpenOlitor befinden sich folgende Informationen:
-* [Wie kann ich mitwirken?](https://github.com/OpenOlitor/OpenOlitor/wiki/Mitwirken-_-Passer-%C3%A0-l'action)
+OpenOlitor ist 
+
+# Bei OpenOlitor Mitmachen
+
+[Wie kann ich mitwirken?](https://github.com/OpenOlitor/OpenOlitor/wiki/Mitwirken-_-Passer-%C3%A0-l'action)
+
+# OpenOlitor einsetzen
+
+## Passt OpenOlitor zu unserer RVL?
+
+Was für einen Funktionsumfang bietet OpenOlitor? Passt OpenOlitor auf unser RVL/CSA-Projekt? Sehr viele verschiedene Formen von Vertragslandwirtschaft und Direktvermarktung im Abosystem können durch OpenOlitor abgedeckt werden. Wir haben versucht möglichst viele
+
+Folgende Seiten können zur Entscheidungsfindung behilflich sein und bieten einen umfassenden Einblick.
+
 * [Module / Funktionsumfang](https://github.com/OpenOlitor/OpenOlitor/wiki/Module)
-* Dokumente zur Technologiewahl / GitHub-Diensten / etc. (im Inhaltsverzeichnis)
 * [Dokumentation] (https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation)
 
-Technische Dokumente zur Client- und Serverumsetzung finden sich im Wiki der jeweiligen Projekte:
+Wir stehen bei Fragen aber auch gerne per Mail [zur Verfügung](mailto:info@openolitor.ch).
+
+## OpenOlitor installieren
+
+OpenOlitor ist darauf ausgelegt auf einer CloudFactory-Infrastruktur installiert zu werden, kann aber auf vielen anderen Servern installiert werden.
+
+* [Lokale Test-Installation in wenigen Schritten](https://github.com/OpenOlitor/OpenOlitor/wiki/InstallationKurz)
+
+Ziel des OpenOlitor-Projekts ist es unter Anderem den Aufwand und die Abhängigkeit von technisch versierten Einzelperson für Wartung und Support für RVL-Projekte zu minimieren. Daher sehen wir es als nicht sinnvoll an, wenn jede Initiative einzeln den Betrieb organisiert. Schliesst euch zusammen!
+
+Weitere technische Dokumente zur Web- und Serverkomponenten finden sich in den Wikis der jeweiligen Projekte:
+
 * [Client](https://github.com/OpenOlitor/openolitor-client/wiki) (AngularJS)
 * [Server](https://github.com/OpenOlitor/openolitor-server/wiki) (Scala, MariaDB, ...)
