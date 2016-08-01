@@ -3,11 +3,11 @@ Folgende Module sind zur Umsetzung vorgesehen. Wir publizieren den jeweiligen En
 | Nr | Modul / Module        | Paket / Paquet                                        | Stand / Etat                               |
 |----|----------------------|-----------------------------------------------------|------------------------------------------|
 | 1  | Kernfunktionalität   |                                                     |                                          |
-| 1a |                      | Softwareplattform                                   | Client & Server: ok PDF generieren: TBD  |
+| 1a |                      | Softwareplattform                                   | Client & Server: ok PDF generieren: ok  |
 | 1b |                      | Stammdaten des Vertraglandwirtschaftsprojekts       | ok (wird laufend ausgebaut)                                         |
 | 1c |                      | Internationalisierung                               | ok                                       |
 | 1d |                      | Rollen basierte Berechtigungen                      | Momentan zwei Rollen: Admin und Kunde  |
-| 1e |                      | Dokumenten-Vorlagen                                 | TBD                                      |
+| 1e |                      | Dokumenten-Vorlagen                                 | Vorlagen für Reports herbeiziehen: ok Vorlagenmanagement: TBD  |
 | 2  | Mitgliederverwaltung |                                                     |                                          |
 | 2a |                      | Mitgliederliste                                     | ok                                       |
 | 2b |                      | Rechnungs- & Mahnwesen                              | ok                                      |
