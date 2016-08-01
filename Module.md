@@ -6,7 +6,7 @@ Folgende Module sind zur Umsetzung vorgesehen. Wir publizieren den jeweiligen En
 | 1a |                      | Softwareplattform                                   | Client & Server: ok PDF generieren: TBD  |
 | 1b |                      | Stammdaten des Vertraglandwirtschaftsprojekts       | ok (wird laufend ausgebaut)                                         |
 | 1c |                      | Internationalisierung                               | ok                                       |
-| 1d |                      | Rollen basierte Berechtigungen                      | TBD                                      |
+| 1d |                      | Rollen basierte Berechtigungen                      | Momentan zwei Rollen: Admin und Kunde  |
 | 1e |                      | Dokumenten-Vorlagen                                 | TBD                                      |
 | 2  | Mitgliederverwaltung |                                                     |                                          |
 | 2a |                      | Mitgliederliste                                     | ok                                       |
