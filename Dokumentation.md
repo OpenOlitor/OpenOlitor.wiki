@@ -2,7 +2,7 @@
 
 Diese Dokumentation beschreibt den Funktionsumfang von OpenOlitor. AdministratorInnen von Initiativen sollen hier die nötigen Informationen finden, um OpenOlitor erfolgreich einzusetzen und Fragen zu klären. Die Dokumentation kann aber keine persönliche Beratung ersetzten um OpenOlitor initial optimal auf das Projekt passend zu konfigurieren.
 
-Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status innerhalb von einzelnen Abschnitten genauer sichtbar zu machen, haben wir einig mit Früchten:
+Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status innerhalb von einzelnen Abschnitten genauer sichtbar zu machen, verwenden wir diese Symbole:
 
 * :green_apple: Folgt in einer späteren Version.
 * :apple: Folgt noch in der aktuellen Version.
@@ -369,6 +369,11 @@ Schritt-für-Schritt-Anleitung
 Beispiele aus einem Import-Sheet:
 
 ![](http://www.advo-schreiber.ch/OO/ImportKundentypen1.PNG)
+
+***
+# FAQ
+
+* Ich kann keine Abwesenheiten eintragen, es erscheint kein Datumsfeld: _Abwesenheiten können nur dann eingetragen werden, wenn Lieferdaten zur Verfügung stehen. Es gilt also zu prüfen, ob für den betreffenden Abotyp Lieferdaten vorhanden sind._
 
 ***
 # Glossar
