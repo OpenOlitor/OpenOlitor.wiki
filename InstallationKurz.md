@@ -38,3 +38,11 @@ Diese Anleitung beschriebt wie OpenOlitor auf einer Linux Instanz mittels einige
   * `npm install`
   * `grunt serve`
 6. Jetzt steht OpenOlitor auf [http://localhost:9000](http://localhost:9000) bereit. Fertig!
+
+# Import von Demo-Daten (optional)
+
+7. Nach dem Starten des Systems können optional demo-Daten importiert werden. Dazu steht im Projekt-Ordner der Server-Komponente ein Shell-Scripts zur verfügung:
+```
+$ cd openolitor-server
+$ ./import_data.sh
+```
