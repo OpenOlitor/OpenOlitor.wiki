@@ -3,9 +3,9 @@ Es gibt verschiedenste Möglichkeiten bei OpenOlitor aktiv mitzuwirken. Auf dies
 Il y a des différentes possibilités de passer à l'action et d'activement participer au projet OpenOlitor. Sur cette page ces  possibilités sont décrites et les liens nécessaires sont mis à disposition.
 
 ## Übersetzung / traduction
-Die Übersetzung auf Französisch ist von Anfang an vorgesehen. Die Dateien mit den zu übersetzenden Texten befindet sich [hier](https://github.com/OpenOlitor/openolitor-client/tree/master/i18n). Selbstverständlich können Übersetzungen in weitere Sprachen vorgenommen werden.
+Die Übersetzung auf Französisch ist von Anfang an vorgesehen. Die Übersetzungen können mittels [Crowdin](http://translate.openolitor.org/project/openolitor/invite) vorgenommen werden. Selbstverständlich können Übersetzungen in weitere Sprachen vorgenommen werden. 
 
-La traduction du logiciel an français est prevue des le début. Le fichier avec les textes à traduire se trouvent [ici](https://github.com/OpenOlitor/openolitor-client/tree/master/i18n). Il est possible de proposer des traductions dans d'autres langues.
+La traduction du logiciel an français est prévue des le début. Les traductions peuvent être effectuées sur la plateforme [Crowdin](http://translate.openolitor.org/project/openolitor/invite). Il est possible de proposer des traductions dans d'autres langues.
 
 ## Funktionalität vorschlagen / suggérer des fonctionallitées
 Die gegenwärtig zur Entwicklung vorgesehenen Module sind auf dem Wiki beschrieben. Weitere Vorschläge, Fragen, Anmerkungen und Bug-Meldungen können gerne eingebracht werden. Eröffnen Sie hierzu ein Ticket im [GitHub Issue Management von OpenOlitor](https://github.com/OpenOlitor/OpenOlitor/issues/).
