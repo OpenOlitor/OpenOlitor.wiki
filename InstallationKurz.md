@@ -7,7 +7,7 @@ Diese Anleitung beschriebt wie OpenOlitor auf einer Linux Instanz mittels einige
 * Docker
 * nodejs (npm)
 
-# Server-Komponente 
+# Server-Komponente
 
 [Weitere Infos](https://github.com/OpenOlitor/openolitor-server/wiki/Entwicklungs-Setup) zum Setup der Server-Komponente.
 
@@ -31,13 +31,23 @@ Diese Anleitung beschriebt wie OpenOlitor auf einer Linux Instanz mittels einige
   * `cd <PATH_to_openolitor-server_dir>`
   * `sbt run`
 
-# Web-Komponente
+# Web-Komponenten
 
-5. [Auschecken - `git clone https://github.com/OpenOlitor/openolitor-client-admin.git`](https://github.com/OpenOlitor/openolitor-client-admin.git) 
+## Kundenportal
+
+5. [Auschecken - `git clone https://github.com/OpenOlitor/openolitor-client-kundenportal.git`](https://github.com/OpenOlitor/openolitor-client-kundenportal.git) 
+  * `cd openolitor-client-kundenportal`
+  * `npm install`
+  * `grunt serve`
+6. Jetzt steht das OpenOlitor-Kundenportal auf [http://localhost:9000](http://localhost:9000) bereit. Fertig!
+
+## Admin-Portal
+
+6. [Auschecken - `git clone https://github.com/OpenOlitor/openolitor-client-admin.git`](https://github.com/OpenOlitor/openolitor-client-admin.git) 
   * `cd openolitor-client-admin`
   * `npm install`
   * `grunt serve`
-6. Jetzt steht OpenOlitor auf [http://localhost:9000](http://localhost:9000) bereit. Fertig!
+7. Jetzt steht OpenOlitor-Admin-Portal auf [http://localhost:9000](http://localhost:9000) bereit. Fertig!
 
 # Import von Demo-Daten (optional)
 
