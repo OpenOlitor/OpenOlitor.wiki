@@ -5,14 +5,15 @@ Zudem wollen wir vermitteln, wo die einfachsten Anknüpfpunkte zur aktiven Mitar
 # Ablauf
 Folgender Ablauf ist geplant. Unten stehen einige Details zu den Inhalten der einzelnen Programmpunkte.
 
-1. Begrüssung / Vorstellungsrunde (20 min)
-2. Kurzpräsentation von _sunu_ und _OpenOlitor_: Motivation, was bisher geschah, aktueller Stand, geplante Aktivitäten (30 min)
-3. Einführung zu OpenOlitor: Wie präsentiert sich die Web-Applikation? (Kurzer Einblick auf Demo-Seite) (10 min)
+1. Begrüssung / Vorstellungsrunde
+2. Kurzpräsentation von _sunu_ und _OpenOlitor_: Motivation, was bisher geschah, aktueller Stand, geplante Aktivitäten
+3. Einführung zu OpenOlitor: Wie präsentiert sich die Web-Applikation? (Kurzer Einblick auf Demo-Seite)
 4. Werkzeuge und Komponenten: Was befindet sich wo?
 5. Plattform: PaaS - Cloud Foundry
 6. Web-Technologie: AngularJS und Co.
 7. Backend-Technologie: Scala, Events
 8. 
+9. Projektbeteiligung, Qualitätssicherung
 
 ## 3. Einführung zu OpenOlitor
 
@@ -49,11 +50,21 @@ Grundsätzlich kann OpenOlitor aber auch auf anderen Cloud-Plattformen installie
 | Web-Server | Apache Server, nginx |
 | Java-VM | Laufzeitumgebung für Java von Oracle oder OpenJDK |
 | SQL-Datenbank | MariaDB und MySQL sind unterstützt. Grundsätzlich aber jede SQL-Datenbank mit funktionierendem Java-Treiber möglich |
-| S3-Storage | Swisscom und Andere bieten S3 kompatible Speicher an. Hier müsste noch ein Wrapper geschrieben werden um _normale_ File-Ablagen zu unterstützen. |
+| S3-Storage | Swisscom und Andere bieten S3 kompatible Speicher an. Es gibt verschiedene OpenSource Implementationen, bspw. [/scality/S3](https://github.com/scality/S3) |
 
 ## 6. Web-Technologie
 
 Das Web-Frontend basiert auf dem [AngularJS](https://angularjs.org) Framework (Version 1.5.x). Da im Frontend-Bereich das grösste Bedürfnis nach individuellen Anpassungen liegt, haben wir hier eine Technologie gewählt, welche viele schon kennen und einfach zu erlernen ist.
 
 Die Applikation wird mit grunt gebaut und bower hilft die Abhängigkeiten zu verwalten. 
+
+
+
+## 7. Backend-Technologie
+
+
+## 8. 
+
+
+## 9. Projektbeteiligung, Qualitätssicherung
 
