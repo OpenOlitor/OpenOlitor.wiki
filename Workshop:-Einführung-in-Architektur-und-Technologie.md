@@ -84,16 +84,16 @@ Das Deployment kann mit wenig Aufwand automatisiert werden. Wir haben unsere Jen
 
 ## 7. Backend-Technologie
 
-Für das Backend nutzen wir die Programmiersprache (Scala)[http://scala-lang.org]. Diese resp. die darauf aufbauenden Frameworks sind für reaktive Web-Applikationen optimiert. Da der kompilierte Code auf der Java Virtual Machine ausführbar ist, kann auch diese OpenOlitor-Komponente auf allen gängigen Plattformen betrieben werden. Wir haben also keine Abhängigkeit von einem bestimmten Betriebsystem.
+Für das Backend nutzen wir die Programmiersprache [Scala](http://scala-lang.org). Diese resp. die darauf aufbauenden Frameworks sind für reaktive Web-Applikationen optimiert. Da der kompilierte Code auf der Java Virtual Machine ausführbar ist, kann auch diese OpenOlitor-Komponente auf allen gängigen Plattformen betrieben werden. Wir haben also keine Abhängigkeit von einem bestimmten Betriebsystem.
 
 Hier eine kurze Auflistung der hauptsächlich genutzten Frameworks:
 
 | Framework | Zweck | Link |
 |----|----|----|
-| Akka | Event-Handling | (akka.io)[http://akka.io] |
-| Spray | Anbieten der Rest-API | (spray.io)[http://spray.io/] |
-| scalikejdbc | OR-Mapping | (scalikejdbc.org)[http://scalikejdbc.org] |
-| Apache ODF Toolkit | ODF Manipulation | (incubator.apache.org/odftoolkit)[http://incubator.apache.org/odftoolkit/]
+| Akka | Event-Handling | [akka.io](http://akka.io) |
+| Spray | Anbieten der Rest-API | [spray.io](http://spray.io/) |
+| scalikejdbc | OR-Mapping | [scalikejdbc.org](http://scalikejdbc.org) |
+| Apache ODF Toolkit | ODF Manipulation | [incubator.apache.org/odftoolkit](http://incubator.apache.org/odftoolkit/) |
 
 ### 7.1. Build & Deployment
 
