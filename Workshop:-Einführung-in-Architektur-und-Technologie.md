@@ -66,11 +66,11 @@ Hier eine kurze Auflistung der hauptsächlich genutzten Frameworks:
 
 | Framework | Zweck | Link |
 |----|----|----|
-| grunt | Build-Tool | (akka.io)[http://akka.io] |
-| bower | Abhängigkeiten verwalten | (spray.io)[http://spray.io/] |
+| grunt | Build-Tool | [gruntjs.com](http://gruntjs.com] )
+| bower | Abhängigkeiten verwalten | [bower.io](https://bower.io) |
 | AngularJS | Java-Script Framework | [AngularJS](https://angularjs.org)  | 
-| Bootstrap | CSS Framework | (getbootstrap.com)[http://getbootstrap.com] |
-| GNU gettext | Extraktion von zu übersetzenden Texten | (www.gnu.org/software/gettext/)[https://www.gnu.org/software/gettext/]
+| Bootstrap | CSS Framework | [getbootstrap.com](http://getbootstrap.com) |
+| GNU gettext | Extraktion von zu übersetzenden Texten | [www.gnu.org/software/gettext/](https://www.gnu.org/software/gettext/) |
 
 Die Applikation wird mit  gebaut und  hilft die Abhängigkeiten zu verwalten. 
 
@@ -78,7 +78,7 @@ Die Applikation wird mit  gebaut und  hilft die Abhängigkeiten zu verwalten.
 
 Um den Client **lokal** zu builden und zu starten, sind nur wenige Schritte notwendig. Die Dokumentation dazu befindet sich [hier](https://github.com/OpenOlitor/OpenOlitor/wiki/InstallationKurz#web-komponenten).
 
-Die Installation auf einer **Cloud-Infrastruktur** ist (hier)[https://github.com/OpenOlitor/openolitor-client-admin/wiki/Cloud-Setup] beschrieben (muss noch ausgebaut werden).
+Die Installation auf einer **Cloud-Infrastruktur** ist [hier](https://github.com/OpenOlitor/openolitor-client-admin/wiki/Cloud-Setup) beschrieben (muss noch ausgebaut werden).
 
 Das Deployment kann mit wenig Aufwand automatisiert werden. Wir haben unsere Jenkins-Tasks so eingerichtet, dass nach dem erfolgreichen Build die gewünschten Server-Instanzen neu installiert werden.
 
@@ -120,8 +120,8 @@ Hier müsste nach etwas mehr zur Organisationsstruktur von OpenOlitor stehen und
 
 | Werkzeug | Beschrieb, Ablauf |
 |----|----|
-| Dokumentation | Wir vollumfänglich im diesem (Github-Wiki)[https://github.com/OpenOlitor/OpenOlitor/wiki/] gepflegt, ist aber noch dürftig. Wikis müssen noch zusammengeführt werden (siehe TODOs) |
-| Issue Management | Fachliche aber auch technische Anforderungen können in Github (erfasst und verfolgt)[https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue++user%3AOpenOlitor+] werden. |
+| Dokumentation | Wir vollumfänglich im diesem [Github-Wiki](https://github.com/OpenOlitor/OpenOlitor/wiki/) gepflegt, ist aber noch dürftig. Wikis müssen noch zusammengeführt werden (siehe TODOs) |
+| Issue Management | Fachliche aber auch technische Anforderungen können in Github [erfasst und verfolgt](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue++user%3AOpenOlitor+) werden. |
 | Code Review | Wir speisen neuen Code mittels Pull-Requests ein. Das heisst, jede Änderungen wir von mind. einer zusätzlichen Person validiert. Externe Commiter können die OpenOlitor-Repositories klonen, Code einfügen und dann ebenfalls Pull-Request machen. |
 | (Unit) Tests | Core Komponenten verfügen über Unit-Tests. Diese werden beim Build ausgeführt, auch bspw. auf Jenkins. Schlägt ein Test fehl, wird nicht installiert. Nie. |
 
@@ -134,7 +134,7 @@ Wie in jeden Projekt gibt es einige Dinge, welche wir aus verschiedenen Gründen
 | Naming der Entitäten auf Englisch | Wir hatten nicht erwartet, dass sich so rasch eine internationale Community für OpenOlitor interessiert |
 | Englisch als Basissprache für Übersetzungen (UI)? | Dito oben |
 | Trennen von Batch Processing von Rest-API | So könnte der Server-Komponente durch Vervielfachung der Nodes effizient skaliert werden. Ist erst bei vielen >10 Mandanten notwendig. |
-| Migration von (Spray zu akka-http)[https://github.com/OpenOlitor/openolitor-server/issues/27] | Die Welt dreht sich weiter und Frameworks verändern sich... |
+| Migration von [Spray zu akka-http](https://github.com/OpenOlitor/openolitor-server/issues/27) | Die Welt dreht sich weiter und Frameworks verändern sich... |
 | Migration auf nur ein Wiki | Zurzeit haben wir verschiedene Wikisa aktiviert in den Repos der unterschiedlichen Komponenten. Diese sollten in einem Wiki zusammengefasst werden. |
 
-Es gibt sicher noch weitere TODOs. Neue Wünsche oder Anfroderungen können gerne ins Github (Issue Management)[https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue++user%3AOpenOlitor+] eingetragen werden.
+Es gibt sicher noch weitere TODOs. Neue Wünsche oder Anfroderungen können gerne ins Github [Issue Management](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue++user%3AOpenOlitor+) eingetragen werden.
