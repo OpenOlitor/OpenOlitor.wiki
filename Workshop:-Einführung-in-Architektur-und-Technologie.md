@@ -7,14 +7,16 @@ Folgender Ablauf ist geplant. Unten stehen einige Details zu den Inhalten der ei
 
 1. Begrüssung / Vorstellungsrunde
 2. Kurzpräsentation von _sunu_ und _OpenOlitor_: Motivation, was bisher geschah, aktueller Stand, geplante Aktivitäten
-3. Einführung zu OpenOlitor: Wie präsentiert sich die Web-Applikation? (Kurzer Einblick auf Demo-Seite)
-4. Werkzeuge und Komponenten: Was befindet sich wo?
+3. [Einführung zu OpenOlitor](#3-einführung-zu-openolitor): Wie präsentiert sich die Web-Applikation? (Kurzer Einblick auf Demo-Seite)
+4. [Werkzeuge und Komponenten](#werkzeuge-und-komponenten): Was befindet sich wo?
 5. Plattform: PaaS - Cloud Foundry
 6. Web-Technologie: AngularJS und Co.
 7. Backend-Technologie: Scala, Events
 8. Einige Kernfragen/Konzepte
 9. Projektbeteiligung, Qualitätssicherung
 10. TODOs auf technischer Ebene
+
+# Infos & Links zu den Programmpunkten
 
 ## 3. Einführung zu OpenOlitor
 
@@ -53,7 +55,7 @@ Grundsätzlich kann OpenOlitor aber auch auf anderen Cloud-Plattformen installie
 |----|----|
 | Web-Server | Apache Server, nginx |
 | Java-VM | Laufzeitumgebung für Java von Oracle oder OpenJDK |
-| SQL-Datenbank | MariaDB und MySQL sind unterstützt. Grundsätzlich aber jede SQL-Datenbank mit funktionierendem Java-Treiber möglich |
+| SQL-Datenbank | MariaDB / MySQL und PostgreSQL sind unterstützt. Grundsätzlich aber jede SQL-Datenbank mit funktionierendem Java-Treiber möglich. Allerdings nicht ohne Code-Anpassungen. |
 | S3-Storage | Swisscom und Andere bieten S3 kompatible Speicher an. Es gibt verschiedene OpenSource Implementationen, bspw. [/scality/S3](https://github.com/scality/S3) |
 
 ## 6. Web-Technologie
