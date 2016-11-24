@@ -99,7 +99,7 @@ Hier eine kurze Auflistung der hauptsächlich genutzten Frameworks:
 
 Um den Server **lokal** zu builden und zu starten, ist leicht komplizierter, da auch Abhängigkeiten wir DB und S3-Storage bereit gestellt werden mssen. Die Dokumentation dazu befindet sich [hier](https://github.com/OpenOlitor/OpenOlitor/wiki/InstallationKurz#server-komponente).
 
-Die Installation auf einer **Cloud-Infrastruktur** ist (hier)[https://github.com/OpenOlitor/openolitor-server/wiki/Cloud-Setup] beschrieben (muss noch ausgebaut werden).
+Die Installation auf einer **Cloud-Infrastruktur** ist [hier](https://github.com/OpenOlitor/openolitor-server/wiki/Cloud-Setup] beschrieben (muss noch ausgebaut werden).
 
 Das in 6.1 beschriebene automatische Deployment mittels Jenkins funktioniert natürlich genauso für die Server-Komponente.
 
