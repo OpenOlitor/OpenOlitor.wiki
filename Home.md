@@ -4,6 +4,8 @@ OpenOlitor ist Open Source Software. Jede und jeder kann OpenOlitor herunterlade
 
 [Wie kann ich mitwirken?](https://github.com/OpenOlitor/OpenOlitor/wiki/Mitwirken-_-Passer-%C3%A0-l'action)
 
+[Einführung Workshop](https://github.com/OpenOlitor/OpenOlitor/wiki/Workshop:-Einf%C3%BChrung-in-Architektur-und-Technologie)
+
 # OpenOlitor einsetzen
 
 ## Passt OpenOlitor zu unserer RVL?
