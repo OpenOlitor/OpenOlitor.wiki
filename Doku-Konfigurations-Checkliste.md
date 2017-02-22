@@ -1,6 +1,6 @@
 ## Abwesenheiten, ja oder nein?
 
-### Fragestellungen:
+#### Fragestellungen:
 * Benötigt unsere Initiative die Funktion der Abwesenheiten?
 
 ### Beschreibung:
