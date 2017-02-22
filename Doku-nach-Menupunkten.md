@@ -10,16 +10,6 @@ Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status in
 
 # Inhaltsverzeichnis
 
-[Einleitung](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#projekteinstellungen-und-stammdaten)
-
-* [Prägendes Element: Das Abonnement](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#pr%C3%A4gendes-element-das-abonnement)
-
-* [Kein Modellcharakter](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#kein-modell-charakter)
-
-* [Soziales Leben rund um die Initiative abbilden](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#soziales-leben-rund-um-eine-initiative-abbilden)
-
-* [Benutzeroberflächen](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#benutzeroberfl%C3%A4che-der-abonnentinnen-und-benutzeroberfl%C3%A4che-der-administratoren)
-
 [Hauptmenu (Navigation links)](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#hauptmenu-navigation-links)
 
 [Kunden (TeilnehmerInnen)](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#kunden-teilnehmerinnen)
@@ -56,23 +46,6 @@ Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status in
 
 
 ***
-
-# Einleitung
-
-
-
-
-
-OpenOlitor kann für die verschiedenen Formen von Initiativen der regionalen Vertragslandwirtschaft (oder Direktvermarktung im Abonnementssystem) konfiguriert werden: Es kann mit oder ohne Abwesenheiten-Funktion gearbeitet werden, die Abotypen können frei gestaltet werden (Jahresabos, Abos pro Saison, etc.). Es kann zwischen Depotsystem und Liefertouren (Hauslieferungen) ausgewählt werden, diese beiden Lieferungsvarianten können auch kombiniert werden (bis auf Stufe Abotyp). Eine Initiative kann von OpenOlitor neben den Stammdaten auch nur einzelne Module verwenden.
-
-### Soziales Leben rund um eine Initiative abbilden
-
-Obwohl das Abonnement im Zentrum steht, kann mit OpenOlitor das ganze soziale Umfeld einer Initiative abgebildet werden (also nicht nur AbonnentInnen, sondern auch GönnerInnen, Genossenschaftsmitglieder, etc.).
-
-### Benutzeroberfläche der AbonnentInnen und Benutzeroberfläche der Administratoren
-
-Die AdministratorInnen haben Zugang zum Administratoren-Front-End (zu sehen unter http://wwwtest.openolitor.ch). Dieser Zugang ist mit einer 2-Faktor-Authentifizierung versehen (nicht aber auf dem Test-System). Die AbonnentInnen haben Zugang (Username, Passwort) zum AbonnentInnen-Front-End, auf dem die Daten des/der Teilnehmerin (KundIn) zu sehen sind und gewisse Daten (Adresse, Telefonnummer, Lieferadresse) verändert werden können. Ebenfalls verändert werden können allfällige Abwesenheiten, sofern die Initiative Abwesenheiten vorsieht. Neue Abonnements und Kündigungen können nur von den AdministratorInnen eingetragen werden.
-
 # Hauptmenu (Navigation links)
 
 ![](http://www.advo-schreiber.ch/OO/Navilinks.PNG)
