@@ -4,7 +4,7 @@
 
 [Doku nach Abläufen](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Abl%C3%A4ufen-und-Funktionen)
 
-[Doku globale Bedienungselemente](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-globale-Bedienungselemente
+[Doku globale Bedienungselemente](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-globale-Bedienungselemente)
 
 [Doku Konfigurations-Checkliste](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Konfigurations-Checkliste)
 
