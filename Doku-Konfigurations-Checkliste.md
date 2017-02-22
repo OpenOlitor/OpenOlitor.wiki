@@ -14,4 +14,4 @@ AbonnentInnen können im Mitgliederportal diejenigen Lieferdaten auf "abwesend" 
 
 #### Fazit:
 
-Die Abwesenheiten können einerseits dazu dienen, auf Basis einzelner Körbe individuelle Abwesenheiten zu erfassen und zu verarbeiten. Andererseits können der Mengensteuerung dienen, auch wenn nicht einzelne Körbe ausgeliefert werden, sondern Gemüse in grösseren Gebinden in Depots gebracht werden.
+Die Abwesenheiten können einerseits dazu dienen, auf Basis einzelner Körbe individuelle Abwesenheiten zu erfassen und zu verarbeiten. Andererseits können sie der Mengensteuerung dienen, auch wenn nicht einzelne Körbe ausgeliefert werden, sondern Gemüse in grösseren Gebinden in Depots gebracht werden.
