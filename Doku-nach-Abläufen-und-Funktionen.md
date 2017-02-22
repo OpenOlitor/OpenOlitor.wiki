@@ -17,7 +17,7 @@ Die Eingabe von Kundendaten ist möglich, sobald die Instanz aufgesetzt wurde. D
 * Sobald mehr als 1 Ansprechpartner erfasst wurde, wird das zusätzliche Feld Bezeichnung aufgeführt, dieses dann auch ausfüllen. Das Feld Bezeichnung wird in Serienbriefen als Anschrift verwendet, also muss es so formuliert sein, dass die Post an diese Anschrift zustellen kann (falls Briefe per Post verschickt werden).
 * Lieferadresse nur ausfüllen, wenn Hauslieferung oder Postlieferung stattfindet.
 * Kundentyp-Kategorie(n) auswählen
-* Auf Feld "Kunde" klicken
+* Auf Feld "Kunde erstellen" klicken
 
 #### Wirkung
 * Kunde ist erstellt
@@ -28,4 +28,4 @@ Die Eingabe von Kundendaten ist möglich, sobald die Instanz aufgesetzt wurde. D
 * Abonnement zuordnen
 
 #### Tipps und Tricks
-* Bei Aufsetzen von OpenOlitor lohnt es sich, das LibreOffice-Worksheet zu verwenden und die Datenbereinigung vorher zu erledigen. Mehr dazu unter info@openolitor.ch
+* Bei Aufsetzen von OpenOlitor lohnt es sich, das LibreOffice-Worksheet zu verwenden und die Datenbereinigung vorher zu erledigen. Derzeit gibt es noch keine automatisierte Upload/Importfunktion. Mehr Infos dazu deshalb per Mail an info@openolitor.ch erfragen.
