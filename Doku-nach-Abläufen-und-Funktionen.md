@@ -2,7 +2,7 @@ Status: In Erarbeitung
 
 Inhaltsverzeichnis: folgt
 
-## neuer "Kunde" anlegen
+## Ablauf "neuer Kunde anlegen"
 
 ### Welche Konfigurationen wirken sich hier wie aus?
 XXX
