@@ -5,16 +5,27 @@ Inhaltsverzeichnis: folgt
 ## Ablauf "neuer Kunde anlegen"
 
 #### Welche Konfigurationen wirken sich hier wie aus?
-XXX
+* Wurde die Eingabe einer Emailadresse in den "Einstellungen Projekt" als obligatorisch erklärt?
+* Wurde die Kundentypen in den "Einstellungen Projekt"bereits festgelegt und können sie zugeordnet werden?
 
 #### Welche Daten müssen vorhanden sein, damit dieser Ablauf funktioniert?
-XXX
+Die Eingabe von Kundendaten ist möglich, sobald die Instanz aufgesetzt wurde. Die Zuordnung von Abonnements zu Kunden ist jedoch erst möglich, wenn Abotypen definiert wurden.
 
 #### Beschreibung Ablauf
-XXX
+* Auf Feld "Kunde erstellen" klicken.
+* Eingabe der Daten
+* Sobald mehr als 1 Ansprechpartner erfasst wurde, wird das zusätzliche Feld Bezeichnung aufgeführt, dieses dann auch ausfüllen. Das Feld Bezeichnung wird in Serienbriefen als Anschrift verwendet, also muss es so formuliert sein, dass die Post an diese Anschrift zustellen kann (falls Briefe per Post verschickt werden).
+* Lieferadresse nur ausfüllen, wenn Hauslieferung oder Postlieferung stattfindet.
+* Kundentyp-Kategorie(n) auswählen
+* Auf Feld "Kunde" klicken
 
 #### Wirkung
-XXX
+* Kunde ist erstellt
+* Es können Abonnements diesem Kunden zugeordnet werden
+* Für diesen Kunden können Pendenzen erfasst werden 
 
 #### nächster Schritt
-XXX
+* Abonnement zuordnen
+
+#### Tipps und Tricks
+* Bei Aufsetzen von OpenOlitor lohnt es sich, das LibreOffice-Worksheet zu verwenden und die Datenbereinigung vorher zu erledigen. Mehr dazu unter info@openolitor.ch
