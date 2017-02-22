@@ -1,6 +1,6 @@
 # Status/Version 1: In Erarbeitung
 
-Diese Dokumentation beschreibt den Funktionsumfang von OpenOlitor. AdministratorInnen von Initiativen sollen hier die nötigen Informationen finden, um OpenOlitor erfolgreich einzusetzen und Fragen zu klären. Die Dokumentation kann aber keine persönliche Beratung ersetzten um OpenOlitor initial optimal auf das Projekt passend zu konfigurieren.
+Diese Dokumentation beschreibt die einzelnen Menu-Punkte von OpenOlitor. AdministratorInnen von Initiativen sollen hier die nötigen Informationen finden, um OpenOlitor erfolgreich einzusetzen und Fragen zu klären. Die Dokumentation kann aber keine persönliche Beratung ersetzten um OpenOlitor initial optimal auf das Projekt passend zu konfigurieren.
 
 Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status innerhalb von einzelnen Abschnitten genauer sichtbar zu machen, verwenden wir diese Symbole:
 
@@ -59,15 +59,9 @@ Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status in
 
 # Einleitung
 
-### Prägendes Element: Das Abonnement
-OpenOlitor ist eine Administrations-Plattform für Initiativen der "regionalen Vertragslandwirtschaft", RVL, die in der Romandie "agriculture contractuelle de proximité", ACP, genannt wird. OpenOlitor eignet sich auch für weitere Formen der Vermarktung von landwirtschaftlichen Produkten in Abonnements-Form. Das Abonnement für den Bezug von Nahrungsmitteln prägt die Software. OpenOlitor bildet zur Zeit keine Shop-Funktionen ab.
 
-### Kein Modell-Charakter 
-OpenOlitor ist nicht auf eine spezifische Form der regionalen Vertragslandwirtschaft oder der Direktvermarktung in Abonnementsform ausgerichtet, sondern hat zum Ziel, eine grosse Diversität von Initiativen administrativ abzubilden:
-* Verein oder andere Organisationform, der/die mit ProduzentInnen (bestehende Betriebe) und KonsumentInnen Verträge abschliesst.
-* Verein oder andere Organisationsform, der /die selbst eine Produktion von Lebensmitteln betreibt und mit KonsumentInnen Verträge über den Bezug von Lebensmitteln in Abonnementsform abschliesst.
-* Betrieb (bspw. Einzelunternehmen), der selbst eine Produktion von Lebensmitteln betreibt und mit KonsumentInnen Verträge über den Bezug von Lebensmitteln in Abonnementsform abschliesst.
-* usw.
+
+
 
 OpenOlitor kann für die verschiedenen Formen von Initiativen der regionalen Vertragslandwirtschaft (oder Direktvermarktung im Abonnementssystem) konfiguriert werden: Es kann mit oder ohne Abwesenheiten-Funktion gearbeitet werden, die Abotypen können frei gestaltet werden (Jahresabos, Abos pro Saison, etc.). Es kann zwischen Depotsystem und Liefertouren (Hauslieferungen) ausgewählt werden, diese beiden Lieferungsvarianten können auch kombiniert werden (bis auf Stufe Abotyp). Eine Initiative kann von OpenOlitor neben den Stammdaten auch nur einzelne Module verwenden.
 
