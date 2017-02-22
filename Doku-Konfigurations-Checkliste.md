@@ -12,4 +12,6 @@ AbonnentInnen können im Mitgliederportal diejenigen Lieferdaten auf "abwesend" 
 * Eine Initiative liefert nicht einzelne Körbe, sondern Gemüse in Gebinden in den Depots, die AbonnentInnen nehmen die vorgesehenen Mengen selbst. Die Initiative kennt zwar keine vertraglich geregelten Abwesenheiten (d.h. jeder Abonnent organisiert sich selbst, wenn er den Korb nicht abholen kann). Damit aber nicht zu viel Gemüse in die Depots geliefert wird, können die AbonnentInnen Abwesenheiten eingeben, wenn sie niemanden gefunden haben, der das Gemüse an ihrer Stelle holt. OpenOlitor berücksichtigt diese Abwesenheiten beim Zusammenstellen der Liefermengen pro Depot und bei der Lieferliste (AbonnentInnen pro Depot pro Liefertag).
 * Eine Gemüseabonnement wird nicht als Jahresvertrag ausgestaltet, sondern als Abonnement über eine gewisse Anzahl von Lieferungen. Wird ein Liefertag auf "abwesend" gesetzt vom Mitglied, wird ein zusätzlicher Liefertag am Ende des Abozeitraums angehängt.
 
-### Fazit: Die Abwesenheiten können dazu dienen, auf Basis einzelner Körbe individuelle Abwesenheiten zu erfassen und zu verarbeiten oder sie können der Mengensteuerung dienen, wenn nicht einzelne Körbe ausgeliefert werden, sondern Gemüse in grösseren Gebinden ins Depot gebracht wird.
+### Fazit:
+
+Die Abwesenheiten können einerseits dazu dienen, auf Basis einzelner Körbe individuelle Abwesenheiten zu erfassen und zu verarbeiten. Andererseits können der Mengensteuerung dienen, auch wenn nicht einzelne Körbe ausgeliefert werden, sondern Gemüse in grösseren Gebinden in Depots gebracht werden.
