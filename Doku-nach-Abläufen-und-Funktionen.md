@@ -4,17 +4,17 @@ Inhaltsverzeichnis: folgt
 
 ## Ablauf "neuer Kunde anlegen"
 
-### Welche Konfigurationen wirken sich hier wie aus?
+#### Welche Konfigurationen wirken sich hier wie aus?
 XXX
 
-### Welche Daten müssen vorhanden sein, damit dieser Ablauf funktioniert?
+#### Welche Daten müssen vorhanden sein, damit dieser Ablauf funktioniert?
 XXX
 
-### Beschreibung Ablauf
+#### Beschreibung Ablauf
 XXX
 
-### Wirkung
+#### Wirkung
 XXX
 
-### Resultat
+#### nächster Schritt
 XXX
