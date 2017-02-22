@@ -3,7 +3,9 @@
 ### Fragestellungen:
 * Benötigt unsere Initiative die Funktion der Abwesenheiten?
 
-### Beschreibung: AbonnentInnen können im Mitgliederportal diejenigen Lieferdaten auf "abwesend" setzen, an denen sie keinen Korb wünschen. OpenOlitor berücksichtigt diese Abwesenheiten bei der Zusammenstellung der Bestellungen und der Lieferdaten.
+### Beschreibung:
+
+AbonnentInnen können im Mitgliederportal diejenigen Lieferdaten auf "abwesend" setzen, an denen sie keinen Korb wünschen. OpenOlitor berücksichtigt diese Abwesenheiten bei der Zusammenstellung der Bestellungen und der Lieferdaten.
 
 ### Praxisbeispiele:
 * Der Verein soliTerre schliesst Jahresverträge über 48 Lieferungen ab. Die AbonnentInnen können zwischen 48 und 52 Lieferungen beziehen. Wenn sie pro Geschäfsjahr 4 Lieferdaten auf "abwesend" setzen, ist der Saldo gleich Null. Wenn sie einen bis vier Körbe mehr beziehen als vertraglich vereinbart, dann erhalten sie für die mehr bezogenen Körbe eine Schlussabrechung.
