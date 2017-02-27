@@ -1,3 +1,5 @@
+### Status: In Erarbeitung
+
 ### Inhaltsverzeichnis:
 
 [Einleitung](https://github.com/OpenOlitor/OpenOlitor/wiki/Einleitung)
