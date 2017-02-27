@@ -1,3 +1,9 @@
+### Inhaltsverzeichnis:
+
+[Einleitung](https://github.com/OpenOlitor/OpenOlitor/wiki/Einleitung)
+
+[Abwesenheiten ja oder nein?](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Konfigurations-Checkliste#abwesenheiten-ja-oder-nein)
+
 ### Einleitung
  
 OpenOlitor ist nicht auf eine spezifische Form der regionalen Vertragslandwirtschaft oder der Direktvermarktung in Abonnementsform ausgerichtet, sondern hat zum Ziel, eine grosse Diversität von Initiativen administrativ abzubilden:
@@ -6,9 +12,7 @@ OpenOlitor ist nicht auf eine spezifische Form der regionalen Vertragslandwirtsc
 * Betrieb (bspw. Einzelunternehmen), der selbst eine Produktion von Lebensmitteln betreibt und mit KonsumentInnen Verträge über den Bezug von Lebensmitteln in Abonnementsform abschliesst.
 * usw.
 
-### Inhaltsverzeichnis:
 
-[Abwesenheiten ja oder nein?](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Konfigurations-Checkliste#abwesenheiten-ja-oder-nein)
 
 ## Abwesenheiten, ja oder nein?
 
