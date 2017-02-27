@@ -3,6 +3,7 @@ Status: In Erarbeitung
 Inhaltsverzeichnis:
 
 [Mehrsprachigkeit](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-globale-Bedienungselemente#mehrsprachigkeit)
+[Frontend und Mitgliederportal](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-globale-Bedienungselemente#benutzeroberfl%C3%A4che-der-abonnentinnen-und-benutzeroberfl%C3%A4che-der-administratoren)
 
 #### Mehrsprachigkeit
 
