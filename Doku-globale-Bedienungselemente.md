@@ -1,3 +1,9 @@
+Status: In Erarbeitung
+
+Inhaltsverzeichnis:
+
+
+
 #### Mehrsprachigkeit
 
 Für OpenOlitor gibt es derzeit ein deutsches, zwei französische und ein englisches Sprachfile. Die Nutzerinnen können OpenOlitor weiter sprachlich konfigurieren (Anpassung an sozialen Kontext, bspw. "TeilnehmerIn" statt "Kunde"). Dazu werden die im Code bereits markierten Begriffe oder Forumlierungen manuell angepasst (mittels neuem PO-File, Übersetzung mittels [Poedit](https://poedit.net)). Übersetzungen können auch auf der Crowdin-Plattform erstellt werden: https://crowdin.com/project/openolitor
