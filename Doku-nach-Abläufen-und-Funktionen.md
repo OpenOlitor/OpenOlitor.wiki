@@ -2,7 +2,7 @@ Status: In Erarbeitung
 
 Inhaltsverzeichnis:
 
-
+[Ablauf "neue Teilnehmerin/Kunde anlegen"](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Abl%C3%A4ufen-und-Funktionen#ablauf-neuer-kunde-anlegen)
 
 ## Ablauf "neuer Kunde anlegen"
 
