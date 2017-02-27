@@ -7,7 +7,8 @@ OpenOlitor ist nicht auf eine spezifische Form der regionalen Vertragslandwirtsc
 * usw.
 
 ### Inhaltsverzeichnis:
-Folgt
+
+[Abwesenheiten ja oder nein?](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Konfigurations-Checkliste#abwesenheiten-ja-oder-nein)
 
 ## Abwesenheiten, ja oder nein?
 
