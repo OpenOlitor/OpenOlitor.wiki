@@ -1,6 +1,8 @@
 Status: In Erarbeitung
 
-Inhaltsverzeichnis: folgt
+Inhaltsverzeichnis:
+
+
 
 ## Ablauf "neuer Kunde anlegen"
 
