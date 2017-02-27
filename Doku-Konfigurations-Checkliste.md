@@ -32,7 +32,7 @@ AbonnentInnen können im Mitgliederportal diejenigen Lieferdaten auf "abwesend" 
 
 Die Abwesenheiten können einerseits dazu dienen, auf Basis einzelner Körbe individuelle Abwesenheiten zu erfassen und zu verarbeiten. Andererseits können sie der Mengensteuerung dienen, auch wenn nicht einzelne Körbe ausgeliefert werden, sondern Gemüse in grösseren Gebinden in Depots gebracht werden.
 
-## Preise sichtbar / relevant?
+## Preise sichtbar / relevant? (Produktepreise)
 
 #### Fragestellungen:
 * Benötigt unsere Initiative Produktepreise?
@@ -50,3 +50,19 @@ Initiativen können OpenOlitor mit oder ohne Produktepreise verwenden. Werden di
 #### Fazit:
 
 Die Produktepreise sind dann nötig, wenn Bestellungen von Gemüse für die Abonnements entweder für den eigenen Betrieb oder für Produzenten in Franken oder Euro quantifiziert werden sollen. Das Feld lässt sich auch für andere Zwecke nutzen.
+
+## Preise editierbar (Produktepreise)?
+
+#### Fragestellungen:
+* XXX
+
+#### Beschreibung:
+
+XXXX
+
+#### Praxisbeispiele:
+* XXXX
+
+#### Fazit:
+
+XXX
