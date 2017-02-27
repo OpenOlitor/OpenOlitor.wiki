@@ -6,7 +6,7 @@ Inhaltsverzeichnis: folgt
 
 #### Welche Konfigurationen wirken sich hier wie aus?
 * Wurde die Eingabe einer Emailadresse in den "Einstellungen Projekt" als obligatorisch erklärt?
-* Wurde die Kundentypen in den "Einstellungen Projekt"bereits festgelegt und können sie zugeordnet werden?
+* Wurde die Kundentypen in den "Einstellungen Projekt" bereits festgelegt?
 
 #### Welche Daten müssen vorhanden sein, damit dieser Ablauf funktioniert?
 Die Eingabe von Kundendaten ist möglich, sobald die Instanz aufgesetzt wurde. Die Zuordnung von Abonnements zu Kunden ist jedoch erst möglich, wenn Abotypen definiert wurden.
@@ -24,7 +24,7 @@ Die Eingabe von Kundendaten ist möglich, sobald die Instanz aufgesetzt wurde. D
 * Es können Abonnements diesem Kunden zugeordnet werden
 * Für diesen Kunden können Pendenzen erfasst werden 
 
-#### nächster Schritt
+#### nächste Schritte
 * Abonnement zuordnen
 
 #### Tipps und Tricks
