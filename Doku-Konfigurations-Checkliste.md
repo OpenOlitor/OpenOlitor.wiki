@@ -12,8 +12,6 @@ OpenOlitor ist nicht auf eine spezifische Form der regionalen Vertragslandwirtsc
 * Betrieb (bspw. Einzelunternehmen), der selbst eine Produktion von Lebensmitteln betreibt und mit KonsumentInnen Verträge über den Bezug von Lebensmitteln in Abonnementsform abschliesst.
 * usw.
 
-
-
 ## Abwesenheiten, ja oder nein?
 
 #### Fragestellungen:
@@ -31,3 +29,22 @@ AbonnentInnen können im Mitgliederportal diejenigen Lieferdaten auf "abwesend" 
 #### Fazit:
 
 Die Abwesenheiten können einerseits dazu dienen, auf Basis einzelner Körbe individuelle Abwesenheiten zu erfassen und zu verarbeiten. Andererseits können sie der Mengensteuerung dienen, auch wenn nicht einzelne Körbe ausgeliefert werden, sondern Gemüse in grösseren Gebinden in Depots gebracht werden.
+
+## Preise sichtbar / relevant?
+
+#### Fragestellungen:
+* Benötigt unsere Initiative Produktepreise?
+
+#### Beschreibung:
+
+Initiativen können OpenOlitor mit oder ohne Produktepreise verwenden. Werden die Preise in der Konfiguration (Einstellungen, Projekt) deaktiviert, findet die Planung der Lieferungen ohne Preise statt. Die Produkte werden dann nur mengenmässig quantifiziert. Diese Einstellung erfolgt auf Ebene "Initiative" bzw. "Projekt".
+
+#### Praxisbeispiel:
+* Eine Initiative ordnet den Produkten keine Preise zu, weil die gesamte Ernte an die AbonnentInnen verteilt wird. Gleichwohl soll eine Lieferplanung stattfinden, damit die Mengen für die Verteilorte in Abhängigkeit der Anzahl Abonnemente pro Verteilort gesteuert werden können.
+* Eine Initiative ordnet den eigenen Produkten zwar keine Preise zu, möchte aber die "Türe" für Zukäufe von Gemüse von befreundeten Betrieben offen halten. Entsprechend werden die Produktepreise nicht deaktiviert. Aber den eigenen Produkten wird der Preis 0.00 zugewiesen. Erst wenn Zukäufe von Dritten stattfinden, werden diesen Produkten Preise zugeordnet. In diesem Fall wird ein Produkte zweimal aufgeführt, einmal mit Preis 0.00 und einmal mit dem verhandelten Preis Zukauf.
+* Der Verein soliTerre in Bern arbeitet einerseits mit Produktepreisen und andererseits mit Flächen- und Tierpauschalen. Gewisse Produkte werden pro Fläche (Produktionskosten) eingekauft, unabhängig vom Ertrag. Der ganze Ertrag der Pauschale wird dann an den Verein geliefert. Die Flächen- und Tierpauschalen-Produkte haben den Preis 0.00. Die Ausgaben für die Flächen- und Tierpauschalen werden bei der Berechung des Korb-Zielpreises für jeden Abotyp separat berücksichtigt. Die Berechnungsgrundlagen sind beim Verein soliterre einsehbar (info@soliterre.ch).
+* Der Produktepreis kann auch zweckentfremdet werden, bspw. indem statt eines Produktepreises bspw. ein Aquivalent für anderen Wert von Produkten eingegeben wird (bspw. Arbeitskraftstunden pro Kilo Kartoffeln).
+
+#### Fazit:
+
+Die Produktepreise sind dann nötig, wenn Bestellungen von Gemüse für die Abonnements entweder für den eigenen Betrieb oder für Produzenten in Franken oder Euro quantifiziert werden sollen. Das Feld lässt sich auch für andere Zwecke nutzen.
