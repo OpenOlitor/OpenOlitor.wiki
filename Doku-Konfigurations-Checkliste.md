@@ -4,6 +4,8 @@
 
 [Abwesenheiten ja oder nein?](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Konfigurations-Checkliste#abwesenheiten-ja-oder-nein)
 
+[Preise sichtbar/relevant?][https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Konfigurations-Checkliste#preise-sichtbar--relevant]
+
 ### Einleitung
  
 OpenOlitor ist nicht auf eine spezifische Form der regionalen Vertragslandwirtschaft oder der Direktvermarktung in Abonnementsform ausgerichtet, sondern hat zum Ziel, eine grosse Diversität von Initiativen administrativ abzubilden:
