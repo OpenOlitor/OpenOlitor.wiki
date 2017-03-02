@@ -79,14 +79,21 @@ Diese Einstellung bezieht sich auf Produktepreise und konkret auf die Editierbar
 ## Preis pro Lieferung, Zielpreis. Admin-Anteil
 
 #### Fragestellungen:
-* XXX
+* Wie hoch ist unser Preis pro Lieferung bei einem bestimmten Abotyp?
+* Wie hoch ist unser Zielpreis pro Lieferung bei einem bestimmten Abotyp?
+* Wie hoch ist der Admin-Anteil (der Produzenten) bei einem bestimmten Abotyp?
+* Wie hängen diese drei Parameter zusammen?
 
 #### Beschreibung:
 
-XXXX
+OpenOlitor kann den Abzug von Adminstrationsanteilen von Mitgliedern (AbonnentInnen) und ProduzentInnen abbilden. Unter dem Preis pro Lieferung wird der Preis verstanden, der den AbonnentInnen in Rechnung gestellt wird. Diese Zahl dient dazu, bei der batchweisen, abonnementstyp-übergreifenden Erstellung von Rechnungen den Rechnungsbetrag durch OpenOlitor berechnen zu lassen. Wenn die Abotypen keinen festen Preis haben, können Rechnungen auch mit leerem Betragsfeld erstellt werden.
+
+Die Kosten der Administration werden von den AbonnentInnen und/oder von den ProduzentInnen getragen. Der Anteil der AbonnentInnen wird über den Zielpreis festgelegt: Der Zielpreis ist der Preis, der im Durchschnitt pro Geschäftsjahr pro Abotyp erreicht werden soll. OpenOlitor errechnet mit jeder Lieferplanung diesen Durchschnittspreis mit. So kann sichergestellt werden, dass in Initiativen mit Einkauf von Produkten nicht mehr Wert in die Körbe gelangt als über die Abonnentsbeiträge eingenommen wird. Entsprechend ist der Zielpreis um den Wert des Admin-Anteils der AbonnetInnen tiefer als der Preis pro Lieferung.
+
+Der Administrationsanteil der Produzenten wird über den Wert "Admin-Anteil" in Prozent festgelegt. Er errechnet sich vom Zielpreis. Der Admin-Anteil wird bei der Erstellung der Abrechnung für die Produzenten von OpenOlitor abgezogen (vor allfälligem Zuschlag für Mehrwertsteuer bzw. WUST.
 
 #### Praxisbeispiele:
-* XXXX
+* Der kleine Korb Vegi hat einen Preis pro Lieferung von 20 Franken. Die AbonnentInnnen bezahlen 10% davon an die Administrationskosten der Initiative. Der Zielpreis liegt folglich für dieses Abonnement bei 18 Franken. Bezahlen die Produzenten davon nochmals 10 Prozent, liegt ihr Erlös pro Korb bei
 
 #### Fazit:
 
