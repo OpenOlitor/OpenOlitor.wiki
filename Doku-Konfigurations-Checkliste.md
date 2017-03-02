@@ -96,14 +96,16 @@ XXX
 ## Abotypen und Vertriebstypen
 
 #### Fragestellungen:
-* XXX
+* Welche und wieviel Abonnements-Typen benötigt unsere Initiative?
 
 #### Beschreibung:
 
-XXXX
+Ein Abotyp in OpenOlitor zeichnet sich dadurch aus, dass alle Körbe denselben Preis pro Lieferung aufweisen, denselben Namen tragen (klein Vegi beispielsweise), denselben Lieferrhythmus, dieselbe Laufzeit, Kündigungsfrist und denselben Guthaben Mindestbestand aufweisen. Auch Anzahl Soll-Abwesenheiten, Farbcode, Zielpreis und Admin-Anteil der Produzenten sind bei einem Abotyp identisch. 
+
+Innerhalb eines Abotyps können aber verschiedenen Vertriebe festgelegt werden. Da die Lieferplanungen pro Vertrieb pro Abotyp durchgeführt werden, müssen Liefertag, Liefertermine, Depotorte, Arten der Auslieferung (Postlieferung, Hauslieferung, Depotlieferung) nicht pro Abotyp, sondern nur pro Vertrieb innerhalb eines Abotyps übereinstimmen.
 
 #### Praxisbeispiele:
-* XXXX
+* Eine Initiative hat einen grosses Abo und zwei kleine Abos. Das grosse Abo wird wöchtentlich am Mittwoch ausgeliefert in 2 Depots. Die beiden kleinen Abos heissen fast gleich: "Abo klein Dienstag" und "Abo klein Freitag". Die Hälfte der kleinen Abos wird am Dienstag der ungeraden Wochen, die andere Hälfte der kleinen Abos am Freitag der geraden Wochen ausgeliefert. Am Dienstag werden nur 3 Depots beliefert, am Freitag 6 Depots. Da die Ernte am Montag der ungeraden Wochen und Donnerstag der geraden Wochen unterschiedlich ausfällt, müssen die beiden kleinen Abos je separat geplant werden. Die Umsetzung in OpenOlitor sieht so aus: Es werden zwei Abotypen erstellt. Das grosse Abo erhält einen Vertrieb: Mittwoch, ZUordnung der beiden Depots. Das kleine Abo erhält zwei Vertriebe, damit die zeitversetzte Lieferung je an einem anderen Tag in verschiedene Depots umgesetzt werden kann.
 
 #### Fazit:
 
