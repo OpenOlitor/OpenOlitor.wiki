@@ -10,6 +10,8 @@ Inhaltsverzeichnis:
 
 [Preise editierbar oder nicht? (Produktepreise)](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Konfigurations-Checkliste#preise-editierbar-produktepreise)
 
+[Preis pro Lieferung, Zielpreis und Admin-Anteil](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Konfigurations-Checkliste#preis-pro-lieferung-zielpreis-admin-anteil)
+
 ### Einleitung
  
 OpenOlitor ist nicht auf eine spezifische Form der regionalen Vertragslandwirtschaft oder der Direktvermarktung in Abonnementsform ausgerichtet, sondern hat zum Ziel, eine grosse Diversität von Initiativen administrativ abzubilden:
