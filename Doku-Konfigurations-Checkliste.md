@@ -8,7 +8,7 @@ Inhaltsverzeichnis:
 
 [Preise sichtbar/relevant? (Produktepreise)](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Konfigurations-Checkliste#preise-sichtbar--relevant)
 
-[Preise editierbar oder nicht?](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Konfigurations-Checkliste#preise-editierbar-produktepreise)
+[Preise editierbar oder nicht? (Produktepreise)](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Konfigurations-Checkliste#preise-editierbar-produktepreise)
 
 ### Einleitung
  
