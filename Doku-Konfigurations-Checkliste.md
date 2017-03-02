@@ -68,3 +68,36 @@ XXXX
 #### Fazit:
 
 XXX
+
+## Preis pro Lieferung, Zielpreis. Admin-Anteil
+
+#### Fragestellungen:
+* XXX
+
+#### Beschreibung:
+
+XXXX
+
+#### Praxisbeispiele:
+* XXXX
+
+#### Fazit:
+
+XXX
+
+
+## Abotypen und Vertriebstypen
+
+#### Fragestellungen:
+* XXX
+
+#### Beschreibung:
+
+XXXX
+
+#### Praxisbeispiele:
+* XXXX
+
+#### Fazit:
+
+XXX
