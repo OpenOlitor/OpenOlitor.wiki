@@ -106,7 +106,8 @@ Innerhalb eines Abotyps können aber verschiedenen Vertriebe festgelegt werden. 
 
 #### Praxisbeispiele:
 * Eine Initiative hat einen grosses Abo und zwei kleine Abos. Das grosse Abo wird wöchtentlich am Mittwoch ausgeliefert in 2 Depots. Die beiden kleinen Abos heissen fast gleich: "Abo klein Dienstag" und "Abo klein Freitag". Die Hälfte der kleinen Abos wird am Dienstag der ungeraden Wochen, die andere Hälfte der kleinen Abos am Freitag der geraden Wochen ausgeliefert. Am Dienstag werden nur 3 Depots beliefert, am Freitag 6 Depots. Da die Ernte am Montag der ungeraden Wochen und Donnerstag der geraden Wochen unterschiedlich ausfällt, müssen die beiden kleinen Abos je separat geplant werden. Die Umsetzung in OpenOlitor sieht so aus: Es werden zwei Abotypen erstellt. Das grosse Abo erhält einen Vertrieb: Mittwoch, ZUordnung der beiden Depots. Das kleine Abo erhält zwei Vertriebe, damit die zeitversetzte Lieferung je an einem anderen Tag in verschiedene Depots umgesetzt werden kann.
+* Eine Initiative hat ein grosses und ein kleines Abonnement mit identischen Vertrieben, also gleicher Tag, gleiche Depots, etc.). Allerdings sind die Erntemengen manchmal zu klein und können nicht in vernünftigen Mengen auf alle kleinen Körbe oder alle grosse Körbe verteilt werden. Es muss innerhalb der Abotypen eine weitere Unterteilung stattfinden, damit auch Kleinstmengen in die Körbe zugeteilt werden können. Die Körbe desselben Abotyps sind dann nicht immer identisch bezüglich Inhalt. Umsetzung in OpenOlitor: Pro Abotyp werden mittels Anlegen von mehreren (identischen) Vertrieben "Korbgruppen" angelegt, die separat geplant werden können. Wenn sie gleichen Inhalt haben, kann in der Lieferplanung der ganze Korb mittels Drag und Drop kopiert werden. Es entsteht also kaum zusätzlicher Aufwand.
 
 #### Fazit:
 
-XXX
+OpenOlitor weist eine ausgeklügelte Struktur auf was Abotypen und Vertriebe angeht.
