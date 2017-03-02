@@ -8,6 +8,8 @@ Inhaltsverzeichnis:
 
 [Preise sichtbar/relevant? (Produktepreise)](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Konfigurations-Checkliste#preise-sichtbar--relevant)
 
+[Preise editierbar oder nicht?](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Konfigurations-Checkliste#preise-editierbar-produktepreise)
+
 ### Einleitung
  
 OpenOlitor ist nicht auf eine spezifische Form der regionalen Vertragslandwirtschaft oder der Direktvermarktung in Abonnementsform ausgerichtet, sondern hat zum Ziel, eine grosse Diversität von Initiativen administrativ abzubilden:
