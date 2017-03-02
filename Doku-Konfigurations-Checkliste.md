@@ -92,12 +92,12 @@ Die Kosten der Administration werden von den AbonnentInnen und/oder von den Prod
 
 Der Administrationsanteil der Produzenten wird über den Wert "Admin-Anteil" in Prozent festgelegt. Er errechnet sich vom Zielpreis. Der Admin-Anteil wird bei der Erstellung der Abrechnung für die Produzenten von OpenOlitor abgezogen (vor allfälligem Zuschlag für Mehrwertsteuer bzw. WUST.
 
-#### Praxisbeispiele:
-* Der kleine Korb Vegi hat einen Preis pro Lieferung von 20 Franken. Die AbonnentInnnen bezahlen 10% davon an die Administrationskosten der Initiative. Der Zielpreis liegt folglich für dieses Abonnement bei 18 Franken. Bezahlen die Produzenten davon nochmals 10 Prozent, liegt ihr Erlös pro Korb bei 16.20 Franken. Insgesamt gehen hier 
+#### Praxisbeispiel:
+* Der kleine Korb Vegi hat einen Preis pro Lieferung von 20 Franken. Die AbonnentInnnen bezahlen 10% davon an die Administrationskosten der Initiative. Der Zielpreis liegt folglich für dieses Abonnement bei 18 Franken. Bezahlen die Produzenten davon nochmals 10 Prozent, liegt ihr Erlös pro Korb bei 16.20 Franken. Insgesamt weist der Admin-Anteil der Produzenten und AbonnentInnen 19% auf.
 
 #### Fazit:
 
-XXX
+OpenOlitor kann die Admin-Anteile von Produzenten und AbonnentInnen pro Abotyp separat ausweisen.
 
 
 ## Abotypen und Vertriebstypen
