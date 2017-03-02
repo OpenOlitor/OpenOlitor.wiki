@@ -56,18 +56,19 @@ Die Produktepreise sind dann nötig, wenn Bestellungen von Gemüse für die Abon
 ## Preise editierbar (Produktepreise)?
 
 #### Fragestellungen:
-* XXX
+* Soll bei der einzelnen Lieferplanung der Preis von Produkten modifizierbar sein oder nicht?
 
 #### Beschreibung:
 
-XXXX
+In OpenOlitor gibt es potentiell zwei Orte, an denen die Preise von Produkten verändert werden können. Einerseits in den Stammdaten im Untermenu "Produkte". Andererseits in der konkreten Lieferplanung von Körben. Wenn in der Konfiguration (Ebene Projekt) die Preise auf "nicht editierbar" eingestellt sind, kann in der Lieferplanung der Preis nicht abgeändert werden. Wenn die Preise auf editierbar eingestellt sind, hingegen schon.
 
 #### Praxisbeispiele:
-* XXXX
+* Der Verein soliTerre arbeitet mit Jahrespreisen. In der OpenOlitor-Konfiguration wurden die Preise auf nicht-editierbar gesetzt, damit in der Lieferplanung keine Fehler passieren. Produktepreise werden verhandelt und nach Genehmigung durch die Mitgliederversammlung im den Stammdaten, im Untermenu Produkte, geändert. Wenn, was selten vorkommt, ein Preise eines Produktes in einer bestimmten Lieferplanung geändert werden muss, ohne dass der Preis des Produktes ändert, wird ein "Sonderprodukt" eingesetzt (Rettungsreifen-Symbol neben der Produkteliste in der Lieferplanung).
+* Andere Initiativen übernehmen wöchtentlich oder zweiwöchentlich publizierten Produkte-Preise, das heisst, der Preis der Produkte ändert sich laufend. In solchen Situationen muss der Preis in der Konfiguration auf "editierbar" gestellt werden.
 
 #### Fazit:
 
-XXX
+Diese Einstellung bezieht sich auf Produktepreise und konkret auf die Editierbarkeit der Produkte in der konkreten Lieferplanung. In den Stammdaten können die Produktepreise jederzeit und unabhängig von dieser Einstellung geändert werden.
 
 ## Preis pro Lieferung, Zielpreis. Admin-Anteil
 
