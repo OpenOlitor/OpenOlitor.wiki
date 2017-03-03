@@ -39,13 +39,22 @@ Die Eingabe von Kundendaten ist möglich, sobald die Instanz aufgesetzt wurde. D
 * ---
 
 #### Welche Daten müssen vorhanden sein, damit dieser Ablauf funktioniert?
-XXX
+* Aktive Abotypen inkl. Vertriebe
+* Kundendaten
 
 #### Beschreibung Ablauf
-* XXX
+* Kundendetail-Ansicht öffnen
+* Unter Abschnitt "Abos" den Knopf "Neues Abo" anklicken.
+* Abotyp unter den vorhandenen Abotypen auswählen
+* Vertrieb unter den für diesen Abotypen vorhanden Vetrieben auswählen
+* Vertriebsart unter den für diesen Vertrieb vorhandenen Vertriebsarten auswählen
+* Startdatum eingeben (Startdatum eines Abos = 1. Liefertag)
+* Speichern-Knopf drücken
+* Wenn das Datum in der Zukunft liegt, wird das Abo bis zur Starttag als inaktiv angezeigt, es wird aber auf dieses Startdatum hin in der Lieferplanung geplant.
 
 #### Wirkung
-* XXX
+* Das Abo wurde dem Kunden zugeordnet.
+* Falls für dieses Datum eine Lieferplanung erstellt wird, das Mindestguthaben_Saldo erreicht wird, wird dieser Korb in die entsprechende Lieferplanung integriert.
 
 #### nächste Schritte
 * XXX
