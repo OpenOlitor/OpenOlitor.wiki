@@ -42,7 +42,7 @@ Die Eingabe von Kundendaten ist möglich, sobald die Instanz aufgesetzt wurde. D
 * ---
 
 #### Welche Daten müssen vorhanden sein, damit dieser Ablauf funktioniert?
-* Aktive Abotypen inkl. Vertriebe
+* Aktive Abotypen inkl. Vertriebe und Vertriebsarten
 * Kundendaten
 
 #### Beschreibung Ablauf
