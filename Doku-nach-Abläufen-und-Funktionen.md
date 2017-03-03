@@ -54,13 +54,20 @@ Die Eingabe von Kundendaten ist möglich, sobald die Instanz aufgesetzt wurde. D
 
 #### Wirkung
 * Das Abo wurde dem Kunden zugeordnet.
-* Falls für dieses Datum eine Lieferplanung erstellt wird, das Mindestguthaben_Saldo erreicht wird, wird dieser Korb in die entsprechende Lieferplanung integriert.
+* Falls für dieses Datum eine Lieferplanung erstellt wird und auch das Mindestguthaben-Saldo für diesen Kunden erreicht wird, wird dieser Korb in die entsprechende Lieferplanung integriert.
 
 #### nächste Schritte
-* XXX
+* Lieferplanung erstellen
+* manuelle Rechnung für das Abonnement erstellen
+* batchweise Rechnungen für mehrere Abonnemente erstellen
+* Abonnenent beenden
+* Vertrieb ändern
+* Abwesenheit eintragen
+* Guthaben anpassen
 
 #### Tipps und Tricks
-* XXX
+* Abos können nur gelöscht werden, solange sie inaktiv sind. Ist ein Abonnement einmal gestartet, kann es nur noch beendet werden.
+* Bestehende Abos können nicht in eine anderen Abotyp "mutiert" werden. Bei Abowechsel muss immer das alte Abo abgeschlossen und das neue Abo neu eröffnet werden.
 
 ## Ablauf "Muster"
 
