@@ -30,6 +30,7 @@ Die Eingabe von Kundendaten ist möglich, sobald die Instanz aufgesetzt wurde. D
 
 #### nächste Schritte
 * Abonnement zuordnen
+* Email an diesen Teilnehmer/Kunden senden
 
 #### Tipps und Tricks
 * Bei Aufsetzen von OpenOlitor lohnt es sich, das LibreOffice-Worksheet zu verwenden und die Datenbereinigung vorher zu erledigen. Derzeit gibt es noch keine automatisierte Upload/Importfunktion. Mehr Infos dazu deshalb per Mail an info@openolitor.ch erfragen.
