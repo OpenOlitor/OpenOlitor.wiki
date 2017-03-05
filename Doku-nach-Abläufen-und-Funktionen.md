@@ -6,6 +6,8 @@ Inhaltsverzeichnis:
 
 [Abotyp einem Teilnehmer/Kunden zuordnen](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Abl%C3%A4ufen-und-Funktionen#ablauf-abotyp-einem-kunden-zuordnen)
 
+[Rechnung manuell erstellen](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Abl%C3%A4ufen-und-Funktionen#eine-rechnung-manuell-erstellen)
+
 ## Ablauf "neuer Kunde anlegen"
 
 #### Welche Konfigurationen wirken sich hier wie aus?
