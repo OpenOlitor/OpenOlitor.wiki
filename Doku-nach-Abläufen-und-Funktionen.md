@@ -72,6 +72,33 @@ Die Eingabe von Kundendaten ist möglich, sobald die Instanz aufgesetzt wurde. D
 * Abos können nur gelöscht werden, solange sie inaktiv sind. Ist ein Abonnement einmal gestartet, kann es nur noch beendet werden.
 * Bestehende Abos können nicht in eine anderen Abotyp "mutiert" werden. Bei Abowechsel muss immer das alte Abo abgeschlossen und das neue Abo neu eröffnet werden.
 
+
+## Eine Rechnung manuell erstellen
+
+#### Welche Konfigurationen wirken sich hier wie aus?
+* Im Abotyp hinterlegter Preis pro Lieferung wirkt sich hier nicht aus
+
+#### Welche Daten müssen vorhanden sein, damit dieser Ablauf funktioniert?
+* Kunde/Teilnehmer
+* Dem Kunde/Teilnehmer zugeordnetes Abonnement
+* D.h. keine Rechnungserstellung möglich, wenn keine Abonnement vorhanden
+
+#### Beschreibung Ablauf
+* Im Menu Kunden den entsprechenden Kunden/Teilnehmer aufrufen
+* In der Detailansicht scrollen nach unten und unter Rechnungen auf den Knopf "Eine manuelle Rechnung erstellen für XXX" drücken.
+* Im neuen Fenster im Block "Adresse" das Abonnement auswählen, für das eine Rechnung erstellt werden soll.
+* Im neuen Fenster im Block "Rechnungsdaten" folgende Felder ausfüllen: Rechnungsnummer, Titel, Anzahl Lieferungen (keine Wirkung auf den Betrag) und Betrag.
+* Rechnung erstellen drücken
+
+#### Wirkung
+* Es wird eine Rechnung erstellt mit ESR-Nummer und Codierzeile (Schweizer System der Zahlungsübermittlung)
+
+#### nächste Schritte
+* Rechnung auf Status "verschickt" setzen, damit Zahlungseingänge abgebucht werden können
+
+#### Tipps und Tricks
+* Wer Rechnungen für Gönner etc. erstellen möchte, die kein Abo haben, kreiert ein "Fake-Abo", das keine Auswirkungen auf die Lieferplanung hat. So können dann dennoch Rechnungen erstellt werden.
+
 ## Ablauf "Muster"
 
 #### Welche Konfigurationen wirken sich hier wie aus?
