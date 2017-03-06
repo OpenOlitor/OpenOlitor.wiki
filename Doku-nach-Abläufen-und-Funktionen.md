@@ -21,7 +21,8 @@ Die Eingabe von Kundendaten ist möglich, sobald die Instanz aufgesetzt wurde. D
 * Auf Feld "Kunde erstellen" klicken.
 * Eingabe der Daten
 * Sobald mehr als 1 Ansprechpartner erfasst wurde, wird das zusätzliche Feld Bezeichnung aufgeführt, dieses dann auch ausfüllen. Das Feld Bezeichnung wird in Serienbriefen als Anschrift verwendet, also muss es so formuliert sein, dass die Post an diese Anschrift zustellen kann (falls Briefe per Post verschickt werden).
-* Lieferadresse nur ausfüllen, wenn Hauslieferung oder Postlieferung stattfindet.
+* Mehrere Ansprechpersonen pro "Kunde" dürfen nicht dieselbe Emailadresse in OpenOlitor hinterlegen.
+* Lieferadresse nur ausfüllen, wenn Hauslieferung oder Postlieferung stattfindet und wenn die Liefer- oder Postadresse von der Rechnungsadresse abweicht.
 * Kundentyp-Kategorie(n) auswählen
 * Auf Feld "Kunde erstellen" klicken
 
