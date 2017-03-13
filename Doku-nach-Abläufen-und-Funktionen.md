@@ -8,6 +8,8 @@ Inhaltsverzeichnis:
 
 [Rechnung manuell erstellen](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Abl%C3%A4ufen-und-Funktionen#eine-rechnung-manuell-erstellen)
 
+[Mailadresse Teilnehmer/in bzw. Kunde ändern](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Abl%C3%A4ufen-und-Funktionen#ablauf-emailadresse-%C3%A4ndern-von-kundeteilnehmerin)
+
 ## Ablauf "neuer Kunde anlegen"
 
 #### Welche Konfigurationen wirken sich hier wie aus?
