@@ -104,7 +104,7 @@ Die Eingabe von Kundendaten ist möglich, sobald die Instanz aufgesetzt wurde. D
 #### Tipps und Tricks
 * Wer Rechnungen für Gönner etc. erstellen möchte, die kein Abo haben, kreiert ein "Fake-Abo", das keine Auswirkungen auf die Lieferplanung hat. So können dann dennoch Rechnungen erstellt werden.
 
-## Ablauf "Emailadresse ändern von Kunde/Teilnehmer/in"
+## Ablauf "Emailadresse ändern von Kunde bzw. Teilnehmerin"
 
 #### Welche Konfigurationen wirken sich hier wie aus?
 * Wird das Mitgliederportal genutzt von Mitgliedern oder nicht?
