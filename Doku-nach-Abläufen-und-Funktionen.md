@@ -102,6 +102,30 @@ Die Eingabe von Kundendaten ist möglich, sobald die Instanz aufgesetzt wurde. D
 #### Tipps und Tricks
 * Wer Rechnungen für Gönner etc. erstellen möchte, die kein Abo haben, kreiert ein "Fake-Abo", das keine Auswirkungen auf die Lieferplanung hat. So können dann dennoch Rechnungen erstellt werden.
 
+## Ablauf "Emailadresse ändern von Kunde/Teilnehmer/in"
+
+#### Welche Konfigurationen wirken sich hier wie aus?
+* Wird das Mitgliederportal genutzt von Mitgliedern oder nicht?
+
+#### Welche Daten müssen vorhanden sein, damit dieser Ablauf funktioniert?
+Kunden/Teilnehmer/in
+
+#### Beschreibung Ablauf
+* Mailadresse ändern
+* Speichern Kunde/Teilnehmer/in
+* Mail an Kunde/Teilnehmer/in, dass Mailadresse geändert wurde und dass für das Login ins Mitgliederportal nun die neue Mailadresse mit dem bisherigen Passwort verwendet werden kann.
+
+#### Wirkung
+* Login nur noch mit neuer Mailadresse und bisherigem Passwort möglich für Kunde/Teilnehmer/in
+
+#### nächste Schritte
+*---
+
+#### Tipps und Tricks
+* Standardmail vorbereiten und einsetzen
+* Ablauf in die Bedienungsanleitung für Mitglieder integrieren.
+
+
 ## Ablauf "Muster"
 
 #### Welche Konfigurationen wirken sich hier wie aus?
