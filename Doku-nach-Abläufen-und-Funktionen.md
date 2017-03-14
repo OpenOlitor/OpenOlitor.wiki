@@ -128,6 +128,34 @@ Kunden/Teilnehmer/in
 * Ablauf in die Bedienungsanleitung für Mitglieder integrieren.
 
 
+## Ablauf "Abonnements-Wechsel eintragen"
+
+#### Welche Konfigurationen wirken sich hier wie aus?
+* Abwesenheiten erfassen durch Mitglieder vorgesehen oder nicht?
+
+#### Welche Daten müssen vorhanden sein, damit dieser Ablauf funktioniert?
+* Kundendaten
+* Abotypen-Daten
+
+#### Beschreibung Ablauf
+* Bisheriges Abonnement öffnen
+* Prüfen, ob Abwesenheiten eingetragen sind, die nach dem Wechseldatum liegen
+* Falls ja, Abwesenheiten notieren und im "alten" Abonnement löschen
+* "altes" Abonnement auf letztes Lieferdatum beenden
+* neues Abonnement auf das darauffolgende Lieferdatum starten
+* notierte Abwesenheiten in das neue Abonnement übertragen
+* Speichern
+
+#### Wirkung
+* Das "alte" Abonnement wird beendet
+* Das neue Abonnement wird aktiviert
+
+#### nächste Schritte
+* Information an den Kunden / TeilnehmerIn
+
+#### Tipps und Tricks
+* Wechsel, die finanziell relevant sind (bspw. Wechsel von Abotyp mit Preis X auf Abotyp mit Preis Y nur zu bestimmten Zeitpunkten erlauben, dies erleichtert Abrechnungen.
+
 ## Ablauf "Muster"
 
 #### Welche Konfigurationen wirken sich hier wie aus?
