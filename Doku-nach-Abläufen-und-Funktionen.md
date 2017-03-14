@@ -10,6 +10,8 @@ Inhaltsverzeichnis:
 
 [Mailadresse Teilnehmer/in bzw. Kunde ändern](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Abl%C3%A4ufen-und-Funktionen#ablauf-emailadresse-%C3%A4ndern-von-kunde-bzw-teilnehmerin)
 
+[Abonnements-Wechsel eintragen](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Abl%C3%A4ufen-und-Funktionen#ablauf-abonnements-wechsel-eintragen)
+
 ## Ablauf "neuer Kunde anlegen"
 
 #### Welche Konfigurationen wirken sich hier wie aus?
