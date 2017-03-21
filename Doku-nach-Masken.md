@@ -10,7 +10,7 @@ Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status in
 
 # Inhaltsverzeichnis
 
-[Hauptmenu (Navigation links)](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#hauptmenu-navigation-links)
+[Hauptmenu (Navigation links)](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#hauptmenu-navigation-links)
 
 [Kunden (TeilnehmerInnen)](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#kunden-teilnehmerinnen)
 
