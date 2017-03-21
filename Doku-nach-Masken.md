@@ -12,19 +12,19 @@ Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status in
 
 [Hauptmenu (Navigation links)](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#hauptmenu-navigation-links)
 
-[Kunden (TeilnehmerInnen)](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#kunden-teilnehmerinnen)
+[Kunden (TeilnehmerInnen)](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#kunden-teilnehmerinnen)
 
-[Einstellungen](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#einstellungen)
+[Einstellungen](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#einstellungen)
 
-* [Projekt](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#projekt)
+* [Projekt](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#projekt)
 
-* [Vorlagen](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#vorlagen)
+* [Vorlagen](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#vorlagen)
 
-[Stammdaten](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#stammdaten)
+[Stammdaten](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#stammdaten)
 
-* [Stammdaten Depots](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#stammdaten-depot)
+* [Stammdaten Depots](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#stammdaten-depot)
 
-* [Stammdaten Touren](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#stammdaten-touren)
+* [Stammdaten Touren](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#stammdaten-touren)
 
 * [Stammdaten Abotypen](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#stammdaten-abotypen)
 
