@@ -2,11 +2,11 @@
 # Bienvenue sur le site Github de OpenOlitor
 # Welcome
 
-[Deutsch](https://github.com/OpenOlitor/OpenOlitor/wiki#Willkommen-bei-OpenOlitor)
+[Deutsch](https://github.com/OpenOlitor/OpenOlitor/wiki##Willkommen-bei-OpenOlitor)
 
-[Français](https://github.com/OpenOlitor/OpenOlitor/wiki#Bienvenue-sur-le-site-Github-de-OpenOlitor)
+[Français](https://github.com/OpenOlitor/OpenOlitor/wiki##Bienvenue-sur-le-site-Github-de-OpenOlitor)
 
-[English](https://github.com/OpenOlitor/OpenOlitor/wiki#Welcome)
+[English](https://github.com/OpenOlitor/OpenOlitor/wiki##Welcome)
 
 
 ## Willkommen bei OpenOlitor
