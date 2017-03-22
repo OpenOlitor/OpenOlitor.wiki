@@ -11,11 +11,28 @@ Mögliche Arbeitsabläufe:
 * für ausgewählte Kunden/Teilnehmerinnen einen Serienbrief oder andere Report erstellen
 * Ausgabe aller Daten als LibrOffice-Tabelle
 
-* Vorhandene Daten Standardansicht
+Vorhandene Daten Standardansicht
 
-* Vorhandene Daten erweiterte Ansicht
+* Kunde/Teilnehmerin-Nummer
+* Bezeichnung (= Bezeichnungsfeld oder Vorname, Name, wenn nur eine Ansprechperson)
+* Strasse
+* PLZ und Ort
+* Anzahl aktive Abos
+* Flags Kundentyp
 
-* Vorhandenen Daten Json (Serienbrief, Reports)
+Vorhandene Daten erweiterte Ansicht
+
+* Kunde/Teilnehmerin-Nummer
+* Bezeichnung (= Bezeichnungsfeld oder Vorname, Name, wenn nur eine Ansprechperson)
+* Strasse
+* PLZ und Ort
+* Anzahl aktive Abos
+* Flags Kundentyp
+* Ansprechpartner einzeln
+
+Vorhandenen Daten Json (Serienbrief, Reports)
+
+
 
 * Vorhandene Daten Exportfile
 
