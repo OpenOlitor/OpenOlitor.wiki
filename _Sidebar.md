@@ -16,4 +16,4 @@
 
 ### Documentation (fr)
 
-[Docu par menu](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Menupunkten)
+[Docu par menu](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Menupunkten_fr)
