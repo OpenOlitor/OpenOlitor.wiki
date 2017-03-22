@@ -6,7 +6,7 @@
 
 [Français](https://github.com/OpenOlitor/OpenOlitor/wiki#Bienvenue-sur-le-site-Github-de-OpenOlitor)
 
-[English](https://github.com/OpenOlitor/OpenOlitor/wiki#english-version)
+[English](https://github.com/OpenOlitor/OpenOlitor/wiki#Welcome)
 
 
 ## Willkommen bei OpenOlitor
@@ -25,7 +25,7 @@ Zu OpenOlitor sind die folgenden Online-Informationen verfügbar:
 XXX
 
 
-## English version
+## Welcome
 XXX
 
 
