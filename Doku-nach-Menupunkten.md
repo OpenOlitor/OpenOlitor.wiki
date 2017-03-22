@@ -4,6 +4,12 @@ Status: In Erarbeitung.
 
 * Maske Übersicht
 
+Vorhandene Daten Standardansicht
+
+Vorhandene Daten erweiterte Ansicht
+
+Mögliche Arbeitsabläufe
+
 * Maske Detail
 
 ** Submenu Personen
