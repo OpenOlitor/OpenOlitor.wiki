@@ -4,7 +4,12 @@ Status: In Erarbeitung.
 
 ### Maske "Kunde/Teilnehmer Übersicht"
 
-* Mögliche Arbeitsabläufe: 
+Mögliche Arbeitsabläufe: 
+
+* Kunde/Teilnehmerin erstellen
+* an ausgewählte Kunden/Teilnehmerinnen eine Mail versenden
+* für ausgewählte Kunden/Teilnehmerinnen einen Serienbrief oder andere Report erstellen
+* Ausgabe aller Daten als LibrOffice-Tabelle
 
 * Vorhandene Daten Standardansicht
 
