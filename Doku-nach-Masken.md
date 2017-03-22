@@ -7,7 +7,6 @@ Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status in
 * :green_apple: Folgt in einer späteren Version.
 * :apple: Folgt noch in der aktuellen Version.
 * :lemon: Ist umgesetzt, muss aber noch (besser) dokumentiert werden.
-:green_salad: 
 
 # Inhaltsverzeichnis
 
