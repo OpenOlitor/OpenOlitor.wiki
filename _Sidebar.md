@@ -1,4 +1,4 @@
-### Dokumentation, documentation
+### Dokumentation
 
 
 
@@ -17,3 +17,5 @@
 [Doku zur Server-Komponente](https://github.com/OpenOlitor/openolitor-server)
 
 [Doku zur Web-Komponente](https://github.com/OpenOlitor/openolitor-client)
+
+### documentation
