@@ -2,11 +2,11 @@
 # Bienvenue sur le site Github de OpenOlitor
 # Welcome
 
-[Deutsche Version]
+[Deutsche Version](https://github.com/OpenOlitor/OpenOlitor/wiki#deutsche-version)
 
-[Version française]
+[Version française](https://github.com/OpenOlitor/OpenOlitor/wiki#version-fr)
 
-[English version]
+[English version](https://github.com/OpenOlitor/OpenOlitor/wiki#deutsche-version)
 
 
 ## Deutsche Version
