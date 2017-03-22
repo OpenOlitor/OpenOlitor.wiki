@@ -8,6 +8,8 @@ Vorhandene Daten Standardansicht
 
 Vorhandene Daten erweiterte Ansicht
 
+Vorhandenen Daten Json (Serienbrief, Reports)
+
 Vorhandene Daten Exportfile
 
 Mögliche Arbeitsabläufe
