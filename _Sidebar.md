@@ -1,10 +1,6 @@
 ### Dokumentation
 
-
-
 [Doku nach Menupunkten](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Menupunkten)
-
-[Docu par menu](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Menupunkten)
 
 [Doku nach Masken](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken)
 
@@ -18,4 +14,6 @@
 
 [Doku zur Web-Komponente](https://github.com/OpenOlitor/openolitor-client)
 
-### documentation
+### Documentation
+
+[Docu par menu](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Menupunkten)
