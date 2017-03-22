@@ -1,6 +1,6 @@
 Status: In Erarbeitung.
 
-*Menu Kunden
+* Menu Kunden
 
 ** Submenu Personen
 
