@@ -4,43 +4,43 @@ Status: In Erarbeitung.
 
 ** Submenu Personen
 
-*Menu Abos
+* Menu Abos
 
-*Menu Pendenzen
+* Menu Pendenzen
 
-*Menu Lieferanten
+* Menu Lieferanten
 
-**Submenu Lieferplanung (Korbplanung)
+** Submenu Lieferplanung (Korbplanung)
 
-**Submenu Abrechnung (Produzenten)
+** Submenu Abrechnung (Produzenten)
 
-*Menu Auslieferungen
+* Menu Auslieferungen
 
-**Submenu Depotauslieferungen
+** Submenu Depotauslieferungen
 
-**Submenu Tourenauslieferungen
+** Submenu Tourenauslieferungen
 
-**Submenu Postauslieferungen
+** Submenu Postauslieferungen
 
-*Menu Buchhaltung
+* Menu Buchhaltung
 
-**Submenu Rechnungen
+** Submenu Rechnungen
 
-**Submenu Zahlungsimports
+** Submenu Zahlungsimports
 
-**Submenu Einkauf
+** Submenu Einkauf
 
-*Menu Stammdaten
+* Menu Stammdaten
 
-**Submenu Depots
+** Submenu Depots
 
-**Submenu Touren
+** Submenu Touren
 
-**Submenu Abotypen
+** Submenu Abotypen
 
-**Submenu Produzenten
+** Submenu Produzenten
 
-**Submenu Produkte
+** Submenu Produkte
 
 Menu Reports
 Menu Einstellungen
