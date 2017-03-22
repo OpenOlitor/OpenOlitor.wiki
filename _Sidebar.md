@@ -4,6 +4,8 @@
 
 [Doku nach Menupunkten](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Menupunkten)
 
+[Docu par menu](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Menupunkten)
+
 [Doku nach Masken](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken)
 
 [Doku nach Abläufen](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Abl%C3%A4ufen-und-Funktionen)
