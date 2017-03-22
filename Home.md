@@ -13,7 +13,11 @@
 
 Zu OpenOlitor sind die folgenden Online-Informationen verfügbar:
 
-* http://www.openolitor.org: Die Webseite von OpenOlitor enthält Information zur Software, zur Organisation und zur Finanzierung sowie aktuelle Informationen und die Anmeldung für den Newsletter (http://openolitor.livinglines.at/newsletter/)
+* http://www.openolitor.org: Die Webseite von OpenOlitor enthält Information zur Software, zur Organisation und zur Finanzierung sowie aktuelle Informationen und die Anmeldung für den Newsletter.
+
+* Die Dokumentation zu OpenOlitor befindet sich auf Github, siehe Navigation auf der rechten Seite.
+
+* Das Wiki des OpenOlitor-Teams (Zugriff beschränkt für das Team von OpenOlitor) dokumentiert die Arbeiten des Teams (Besprechungen, Erarbeitung von Texten) und dient als Job-Verwaltung.
 
 
 ## Bienvenue sur le site Github de OpenOlitor
