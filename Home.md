@@ -6,7 +6,7 @@
 
 [Version française](https://github.com/OpenOlitor/OpenOlitor/wiki#version-fran%C3%A7aise)
 
-[English version](https://github.com/OpenOlitor/OpenOlitor/wiki#deutsche-version)
+[English version](https://github.com/OpenOlitor/OpenOlitor/wiki#english-version)
 
 
 ## Deutsche Version
