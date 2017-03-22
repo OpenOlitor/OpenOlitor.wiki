@@ -14,6 +14,6 @@
 
 [Doku zur Web-Komponente](https://github.com/OpenOlitor/openolitor-client)
 
-### Documentation
+### Documentation (fr)
 
 [Docu par menu](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Menupunkten)
