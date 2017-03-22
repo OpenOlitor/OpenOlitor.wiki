@@ -2,9 +2,9 @@ Status: In Erarbeitung.
 
 ## Menu Kunden
 
-### Maske Übersicht
+### Maske "Kunde/Teilnehmer Übersicht"
 
-* Mögliche Arbeitsabläufe
+* Mögliche Arbeitsabläufe: 
 
 * Vorhandene Daten Standardansicht
 
