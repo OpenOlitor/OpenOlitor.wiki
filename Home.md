@@ -2,21 +2,21 @@
 # Bienvenue sur le site Github de OpenOlitor
 # Welcome
 
-[Deutsche Version](https://github.com/OpenOlitor/OpenOlitor/wiki#deutsche-version)
+[Deutsch](https://github.com/OpenOlitor/OpenOlitor/wiki#Willkommen-bei-OpenOlitor)
 
-[Version française](https://github.com/OpenOlitor/OpenOlitor/wiki#version-fran%C3%A7aise)
+[Français](https://github.com/OpenOlitor/OpenOlitor/wiki#Bienvenue-sur-le-site-Github-de-OpenOlitor)
 
-[English version](https://github.com/OpenOlitor/OpenOlitor/wiki#english-version)
+[English](https://github.com/OpenOlitor/OpenOlitor/wiki#english-version)
 
 
-## Deutsche Version
+## Willkommen bei OpenOlitor
 
 Zu OpenOlitor sind die folgenden Online-Informationen verfügbar:
 
 * http://www.openolitor.org: Die Webseite von OpenOlitor enthält Information zur Software, zur Organisation und zur Finanzierung sowie aktuelle Informationen und die Anmeldung für den Newsletter (http://openolitor.livinglines.at/newsletter/)
 
 
-## Version française
+## Bienvenue sur le site Github de OpenOlitor
 
 XXX
 
