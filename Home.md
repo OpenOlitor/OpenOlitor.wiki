@@ -11,7 +11,9 @@
 
 ## Deutsche Version
 
-XXX
+Zu OpenOlitor sind die folgenden Online-Informationen verfügbar:
+
+* http://www.openolitor.org: Die Webseite von OpenOlitor enthält Information zur Software, zur Organisation und zur Finanzierung sowie aktuelle Informationen und die Anmeldung für den Newsletter (http://openolitor.livinglines.at/newsletter/)
 
 
 ## Version française
