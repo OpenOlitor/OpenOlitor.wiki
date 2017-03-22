@@ -1,6 +1,6 @@
 # Status/Version 1: In Erarbeitung
 
-Diese Dokumentation beschreibt die einzelnen Menu-Punkte von OpenOlitor. AdministratorInnen von Initiativen sollen hier die nötigen Informationen finden, um OpenOlitor erfolgreich einzusetzen und Fragen zu klären. Die Dokumentation kann aber keine persönliche Beratung ersetzten um OpenOlitor initial optimal auf das Projekt passend zu konfigurieren.
+Diese Dokumentation beschreibt die einzelnen Masken von OpenOlitor.
 
 Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status innerhalb von einzelnen Abschnitten genauer sichtbar zu machen, verwenden wir diese Symbole:
 
