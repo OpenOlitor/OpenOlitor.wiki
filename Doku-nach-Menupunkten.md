@@ -9,7 +9,7 @@ Mögliche Arbeitsabläufe:
 * Kunde/Teilnehmerin erstellen
 * an ausgewählte Kunden/Teilnehmerinnen eine Mail versenden
 * für ausgewählte Kunden/Teilnehmerinnen einen Serienbrief oder andere Report erstellen
-* Ausgabe aller Daten als LibrOffice-Tabelle
+* Ausgabe von Daten als LibrOffice-Tabelle
 
 Vorhandene Daten Standardansicht
 
