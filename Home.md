@@ -1,3 +1,26 @@
+# Willkommen bei OpenOlitor
+# Bienvenue sur le site Github de OpenOlitor
+# Welcome
+
+Deutsche Version
+Version français
+English version
+
+## Deutsche Version
+
+XXX
+
+
+## Version français
+
+XXX
+
+
+## English version
+XXX
+
+
+
 # Bei OpenOlitor mitmachen
 
 OpenOlitor ist Open Source Software. Jede und jeder kann OpenOlitor herunterladen, den Code einsehen, OpenOlitor installieren und täglich nutzen. Wie jedes Open Source Projekt ist OpenOlitor aber auch auf motivierte Menschen angewiesen, die mithelfen OpenOlitor besser werden zu lassen.
