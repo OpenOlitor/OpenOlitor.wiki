@@ -14,7 +14,7 @@
 XXX
 
 
-## Version français
+## Version française
 
 XXX
 
