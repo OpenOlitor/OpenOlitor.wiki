@@ -2,6 +2,10 @@ Status: In Erarbeitung.
 
 * Menu Kunden
 
+* Maske Übersicht
+
+* Maske Detail
+
 ** Submenu Personen
 
 * Menu Abos
