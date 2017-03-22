@@ -4,7 +4,7 @@
 
 [Deutsch](https://github.com/OpenOlitor/OpenOlitor/wiki##Willkommen-bei-OpenOlitor)
 
-[Français](https://github.com/OpenOlitor/OpenOlitor/wiki##Bienvenue-sur-le-site-Github-de-OpenOlitor)
+[Français](https://github.com/OpenOlitor/OpenOlitor/wiki#bienvenue-sur-le-site-github-de-openolitor-1)
 
 [English](https://github.com/OpenOlitor/OpenOlitor/wiki##Welcome)
 
