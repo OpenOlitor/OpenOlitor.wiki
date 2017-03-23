@@ -12,25 +12,25 @@ Das Hauptmenu ist wie folgt aufgebaut:
 
 * Menu **Kunden**: 
 
-    _Niveau 1_: Maske Übersicht Kunden (Spalten erweiterbar) 
+    _Niveau 1_: Maske Übersicht Kunden, Spalten erweiterbar (kundenoverview.html) 
 
-    _Niveau 2_: Maske Kunde erstellen
+    _Niveau 2_: Maske Kunde erstellen (kundendetail.html)
 
-    _Niveau 2_: Maske Detailansicht Kunde
+    _Niveau 2_: Maske Detailansicht Kunde (kundendetail.html)
 
 * Menu **Kunden, Submenu Personen**:
 
-    _Niveau 1_: Maske Übersicht Personen (Spalten erweiterbar)
+    _Niveau 1_: Maske Übersicht Personen, Spalten erweiterbar (personenoverview.html)
 
 * Menu **Abos**: 
 
-    _Niveau 1_: Maske Übersicht Abonnements (Spalten erweiterbar)
+    _Niveau 1_: Maske Übersicht Abonnements, Spalten erweiterbar (abosoverview.html)
 
-    _Niveau 2_: Maske Detailansicht Abonnement (Pfeil)
+    _Niveau 2_: Maske Detailansicht Abonnement via Pfeil (abosdetail.html)
 
-    _Niveau 3_: Maske Guthaben anpassen
+    _Niveau 3_: Maske Guthaben anpassen (abosdetail-guthaben-anpassen.html)
 
-    _Niveau 3_: Maske Vertriebsart anpassen
+    _Niveau 3_: Maske Vertriebsart anpassen (abosdetail-vertriebsart-anpassen.html)
 
     _Niveau 3_: Maske Manuelle Rechnung erstellen
 
