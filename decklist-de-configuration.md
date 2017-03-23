@@ -18,6 +18,4 @@ OpenOlitor peut créer des données de facture (montant, données d'adresse, n°
 
 #### Exemples:
 
-#### Fazit:
-
-Die Abwesenheiten können einerseits dazu dienen, auf Basis einzelner Körbe individuelle Abwesenheiten zu erfassen und zu verarbeiten. Andererseits können sie der Mengensteuerung dienen, auch wenn nicht einzelne Körbe ausgeliefert werden, sondern Gemüse in grösseren Gebinden in Depots gebracht werden.
+#### Bilan:
