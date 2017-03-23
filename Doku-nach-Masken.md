@@ -12,7 +12,7 @@ Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status in
 
 Das Hauptmenu ist wie folgt aufgebaut:
 
-*** Menu Kunden:** 
+* ** Menu Kunden:** 
 
     Niveau 1: Maske Übersicht Kunden (Spalten erweiterbar) 
 
