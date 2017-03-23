@@ -20,4 +20,4 @@
 
 [Docu checklist de configuration](https://github.com/OpenOlitor/OpenOlitor/wiki/checklist-de-configuration)
 
-[Docu séquences de travail](https://github.com/OpenOlitor/OpenOlitor/wiki/checklist-de-configuration)
+[Docu séquences de travail](https://github.com/OpenOlitor/OpenOlitor/wiki/Docu-s%C3%A9quences-de-travail)
