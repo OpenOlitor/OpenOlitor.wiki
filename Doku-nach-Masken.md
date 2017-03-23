@@ -24,11 +24,18 @@ Das Hauptmenu ist wie folgt aufgebaut:
 
     Niveau 1: Maske Übersicht Personen (Spalten erweiterbar)
 
-    --> Niveau 2: Maske Kunde erstellen
-
 * Menu Abos: 
 
     Niveau 1: Maske Übersicht Abonnements (Spalten erweiterbar)
+
+    --> Niveau 2: Maske Detailansicht Abonnement (Pfeil)
+
+        --> Niveau 3: Maske Guthaben anpassen
+
+        --> Niveau 3: Maske Vertriebsart anpassen
+
+        --> Niveau 3: Maske Manuelle Rechnung erstellen
+
 
 * Menu Pendenzen
 * Menu Lieferanten
