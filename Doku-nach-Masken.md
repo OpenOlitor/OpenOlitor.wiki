@@ -20,8 +20,16 @@ Das Hauptmenu ist wie folgt aufgebaut:
 
     --> Niveau 2: Maske Detailansicht Kunde
 
-* Submenu Personen: Maske Übersicht Personen (Spalten erweiterbar)
-* Menu Abos: Maske Übersicht Abonnements (Spalten erweiterbar)
+* Menu Kunden, Submenu Personen:
+
+    Niveau 1: Maske Übersicht Personen (Spalten erweiterbar)
+
+    --> Niveau 2: Maske Kunde erstellen
+
+* Menu Abos: 
+
+    Niveau 1: Maske Übersicht Abonnements (Spalten erweiterbar)
+
 * Menu Pendenzen
 * Menu Lieferanten
     * Submenu Lieferplanung (Korbplanung)
