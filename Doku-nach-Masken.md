@@ -32,11 +32,11 @@ Das Hauptmenu ist wie folgt aufgebaut:
 
     _Niveau 3_: Maske Vertriebsart anpassen (abosdetail-vertriebsart-anpassen.html)
 
-    _Niveau 3_: Maske Manuelle Rechnung erstellen
+    _Niveau 3_: Maske Manuelle Rechnung erstellen (rechnungendetail.html)
 
 * Menu **Pendenzen**
 
-    _Niveau 1_: Maske Übersicht Pendenzen
+    _Niveau 1_: Maske Übersicht Pendenzen (pendenzenoverview.html)
 
 * Menu **Lieferanten**
 
@@ -44,13 +44,13 @@ Das Hauptmenu ist wie folgt aufgebaut:
 
 * Menu **Lieferanten: Submenu Lieferplanung (Korbplanung)**
 
-    _Niveau 1_: Maske Übersicht Lieferplanungen
+    _Niveau 1_: Maske Übersicht Lieferplanungen (lieferplanungoverview.html)
 
 * Submenu **Abrechnung (Produzenten)**
 
-    _Niveau 1_: Maske Übersicht Lieferantenabrechnungen
+    _Niveau 1_: Maske Übersicht Lieferantenabrechnungen (lieferantenabrechnungenoverview.html)
 
-    _Niveau 2_: Maske Detailansicht Lieferung (Pfeil)
+    _Niveau 2_: Maske Detailansicht Lieferung via Pfeil (lieferungen.html)
 
 * Menu **Auslieferungen**
 
@@ -58,15 +58,15 @@ Das Hauptmenu ist wie folgt aufgebaut:
 
 * Menu **Auslieferungen, Submenu Depotauslieferungen**
 
-    _Niveau 1_: Maske Übersicht Depotauslieferungen
+    _Niveau 1_: Maske Übersicht Depotauslieferungen (depotauslieferungenoverview.html)
 
 * Menu **Auslieferungen, Submenu Tourenauslieferungen**
 
-    _Niveau 1_: Maske Übersicht Tourenauslieferungen
+    _Niveau 1_: Maske Übersicht Tourenauslieferungen (tourenauslieferungenoverview.html)
 
 * Menu **Auslieferungen, Submenu Postauslieferungen**
 
-    _Niveau 1_: Maske Übersicht Tourenauslieferungen
+    _Niveau 1_: Maske Übersicht Postauslieferungen (postauslieferungenoverview.html)
 
 * Menu **Buchhaltung**
 
@@ -74,15 +74,15 @@ Das Hauptmenu ist wie folgt aufgebaut:
 
 * Menu **Buchhaltung, Submenu Rechnungen**
 
-    _Niveau 1_: Maske Übersicht Rechnungen
+    _Niveau 1_: Maske Übersicht Rechnungen (rechnungenoverview.html)
 
-    _Niveau 2_: Maske Detailansicht Manuelle Rechnung erstellen
+    _Niveau 2_: Maske Detailansicht Manuelle Rechnung erstellen (rechnungendetail.html)
 
 * Menu **Buchhaltung, Submenu Zahlungsimports**
 
-    _Niveau 1_: Maske Übersicht Rechnungen
+    _Niveau 1_: Maske Übersicht Zahlungsimports (zahlungsimportsoverview.html)
 
-    _Niveau 2_: Maske Detailansicht Zahlungsimport
+    _Niveau 2_: Maske Detailansicht Zahlungsimport (zahlungsimports.html)
 
 * Menu **Buchhaltung, Submenu Einkauf**: existiert noch nicht
 
