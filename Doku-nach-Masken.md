@@ -8,52 +8,11 @@ Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status in
 * :apple: Folgt noch in der aktuellen Version.
 * :lemon: Ist umgesetzt, muss aber noch (besser) dokumentiert werden.
 
-# Inhaltsverzeichnis
-
-[Hauptmenu (Navigation links)](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#hauptmenu-navigation-links)
-
-[Kunden (TeilnehmerInnen)](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#kunden-teilnehmerinnen)
-
-[Einstellungen](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#einstellungen)
-
-* [Projekt](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#projekt)
-
-* [Vorlagen](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#vorlagen)
-
-[Stammdaten](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#stammdaten)
-
-* [Stammdaten Depots](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#stammdaten-depot)
-
-* [Stammdaten Touren](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#stammdaten-touren)
-
-* [Stammdaten Abotypen](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#stammdaten-abotypen)
-
-* [Stammdaten Produzenten](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#stammdaten-produzenten)
-
-* [Stammdaten Produkte](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#stammdaten-produkte)
-
-[Reports](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#reports)
-
-[Module](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#module)
-
-* [Lieferplanung](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#lieferplanung-korbplanung)
-
-* [Rechnungen und Inkasso](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#rechnungen-und-inkasso)
-
-* [Pendenzen/History](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#pendenzen-und-history)
-
-[Anleitungen](https://github.com/OpenOlitor/OpenOlitor/wiki/Dokumentation#anleitungen)
-
-
-***
-# Hauptmenu (Navigation links)
-
-![](http://www.advo-schreiber.ch/OO/Navilinks.PNG)
-
 Das Hauptmenu ist wie folgt aufgebaut:
 
-* Menu Kunden
-* Menu Abos
+* Menu Kunden: Maske Übersicht Kunden (Spalten erweiterbar)
+    * Submenu Personen: Maske Übersicht Personen (Spalten erweiterbar)
+* Menu Abos: Maske Übersicht Abonnements (Spalten erweiterbar)
 * Menu Pendenzen
 * Menu Lieferanten
     * Submenu Lieferplanung (Korbplanung)
