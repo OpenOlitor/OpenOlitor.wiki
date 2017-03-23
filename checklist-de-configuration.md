@@ -15,7 +15,7 @@ OpenOlitor peut créer des données de facture (montant, données d'adresse, n°
 * Si par courriel: il n'est pas possible d'envoyer des bulletins de versement utilisable au guichet postal ou pour des ordres physiques de paiement.
 * Si par courrier ou par courriel: bulletins de versement rouges (paiements en faveur de comptes postaux ou bancaires suisses) ou oranges (paiements en faveur de comptes postaux ou bancaires, à l'aide d'un numéro de référence, BVR)?
 * Si bulletins de versement rouges: neutre ou pré-imprimé?
-* Si bulletins de versement oranges: bulletin "réel" ou faksimile (faksimile permet de ne pas imprimer la ligne de codage, les membres ne peuvent pas utiliser le bulletin que dans e-banking et non pas comme bulletin de versement "réel".)
+* Si bulletins de versement oranges: bulletin "réel" ou faksimile (si par courrier: faksimile permet de ne pas imprimer la ligne de codage, les membres ne peuvent pas utiliser le bulletin que dans e-banking et non pas comme bulletin de versement "réel".)
 
 #### Exemples:
 
