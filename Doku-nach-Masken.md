@@ -14,11 +14,11 @@ Das Hauptmenu ist wie folgt aufgebaut:
 
 * Menu Kunden: 
 
-    Niveau 1: Maske Übersicht Kunden (Spalten erweiterbar) 
+    _Niveau 1_: Maske Übersicht Kunden (Spalten erweiterbar) 
 
-    --> Niveau 2: Maske Kunde erstellen
+    --> _Niveau 2_: Maske Kunde erstellen
 
-    --> Niveau 2: Maske Detailansicht Kunde
+    --> _Niveau 2_: Maske Detailansicht Kunde
 
 * Menu Kunden, Submenu Personen:
 
