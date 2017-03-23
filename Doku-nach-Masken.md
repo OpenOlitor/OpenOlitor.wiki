@@ -16,59 +16,59 @@ Das Hauptmenu ist wie folgt aufgebaut:
 
     _Niveau 1_: Maske Übersicht Kunden (Spalten erweiterbar) 
 
-    --> _Niveau 2_: Maske Kunde erstellen
+    _Niveau 2_: Maske Kunde erstellen
 
-    --> _Niveau 2_: Maske Detailansicht Kunde
+    _Niveau 2_: Maske Detailansicht Kunde
 
 * Menu Kunden, Submenu Personen:
 
-    Niveau 1: Maske Übersicht Personen (Spalten erweiterbar)
+    _Niveau 1_: Maske Übersicht Personen (Spalten erweiterbar)
 
 * Menu Abos: 
 
-    Niveau 1: Maske Übersicht Abonnements (Spalten erweiterbar)
+    _Niveau 1_: Maske Übersicht Abonnements (Spalten erweiterbar)
 
-    --> Niveau 2: Maske Detailansicht Abonnement (Pfeil)
+    _Niveau 2_: Maske Detailansicht Abonnement (Pfeil)
 
-      --> Niveau 3: Maske Guthaben anpassen
+    _Niveau 3_: Maske Guthaben anpassen
 
-      --> Niveau 3: Maske Vertriebsart anpassen
+    _Niveau 3_: Maske Vertriebsart anpassen
 
-      --> Niveau 3: Maske Manuelle Rechnung erstellen
+    _Niveau 3_: Maske Manuelle Rechnung erstellen
 
 * Menu Pendenzen
 
-    Niveau 1: Maske Übersicht Pendenzen
+    _Niveau 1_: Maske Übersicht Pendenzen
 
 * Menu Lieferanten
 
-    Niveau 1: keine Maske
+    _Niveau 1_: keine Maske
 
 * Menu Lieferanten: Submenu Lieferplanung (Korbplanung)
 
-    Niveau 1: Maske Übersicht Lieferplanungen
+    _Niveau 1_: Maske Übersicht Lieferplanungen
 
 * Submenu Abrechnung (Produzenten)
 
-    Niveau 1: Maske Übersicht Lieferantenabrechnungen
+    _Niveau 1_: Maske Übersicht Lieferantenabrechnungen
 
-    --> Niveau 2: Maske Detailansicht Lieferung (Pfeil)
+    _Niveau 2_: Maske Detailansicht Lieferung (Pfeil)
 
 * Menu Auslieferungen
 
-    Niveau 1: keine Maske
+    _Niveau 1_: keine Maske
 
 * Menu Auslieferungen, Submenu Depotauslieferungen
 
-    Niveau 1: Maske Übersicht Depotauslieferungen
+    _Niveau 1_: Maske Übersicht Depotauslieferungen
 
 * Menu Auslieferungen, Submenu Tourenauslieferungen
 
-    Niveau 1: Maske Übersicht Tourenauslieferungen
+    _Niveau 1_: Maske Übersicht Tourenauslieferungen
 
 * Menu Auslieferungen, Submenu Postauslieferungen
 
-    Niveau 1: Maske Übersicht Tourenauslieferungen
+    _Niveau 1_: Maske Übersicht Tourenauslieferungen
 
 * Menu Buchhaltung
 
