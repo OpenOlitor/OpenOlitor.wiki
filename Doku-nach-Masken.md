@@ -8,7 +8,7 @@ Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status in
 * :apple: Folgt noch in der aktuellen Version.
 * :lemon: Ist umgesetzt, muss aber noch (besser) dokumentiert werden.
 
-## Übersicht
+## Übersicht zu Menus, Submenus und Masken
 
 Das Hauptmenu ist wie folgt aufgebaut:
 
