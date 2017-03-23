@@ -1,12 +1,8 @@
 # Status/Version 1: In Erarbeitung
 
+# Inhaltsverzeichnis:
+
 Diese Dokumentation beschreibt die einzelnen Masken von OpenOlitor.
-
-Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status innerhalb von einzelnen Abschnitten genauer sichtbar zu machen, verwenden wir diese Symbole:
-
-* :green_apple: Folgt in einer späteren Version.
-* :apple: Folgt noch in der aktuellen Version.
-* :lemon: Ist umgesetzt, muss aber noch (besser) dokumentiert werden.
 
 ## Übersicht zu Menus, Submenus und Masken
 
@@ -113,7 +109,11 @@ Das Hauptmenu ist wie folgt aufgebaut:
 * Menu **Sysadmin, Submenu Logs**
 
 
+Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status innerhalb von einzelnen Abschnitten genauer sichtbar zu machen, verwenden wir diese Symbole:
 
+* :green_apple: Folgt in einer späteren Version.
+* :apple: Folgt noch in der aktuellen Version.
+* :lemon: Ist umgesetzt, muss aber noch (besser) dokumentiert werden.
 
 # Kunden (TeilnehmerInnen)
 
