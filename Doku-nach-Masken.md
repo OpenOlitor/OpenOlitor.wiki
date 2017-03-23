@@ -1,6 +1,6 @@
-# Status/Version 1: In Erarbeitung
+## Status/Version 1: In Erarbeitung
 
-# Inhaltsverzeichnis:
+## Inhaltsverzeichnis:
 
 Diese Dokumentation beschreibt die einzelnen Masken von OpenOlitor.
 
