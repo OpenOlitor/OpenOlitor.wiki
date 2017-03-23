@@ -36,15 +36,34 @@ Das Hauptmenu ist wie folgt aufgebaut:
 
         --> Niveau 3: Maske Manuelle Rechnung erstellen
 
-
 * Menu Pendenzen
+
+    Niveau 1: Maske Übersicht Pendenzen
+
 * Menu Lieferanten
-    * Submenu Lieferplanung (Korbplanung)
-    * Submenu Abrechnung (Produzenten)
+
+    Niveau 1: keine Maske
+
+* Menu Lieferanten: Submenu Lieferplanung (Korbplanung)
+
+    Niveau 1: Maske Übersicht Lieferplanungen
+
+* Submenu Abrechnung (Produzenten)
+
+    Niveau 1: Maske Übersicht Lieferantenabrechnungen
+
+    --> Niveau 2: Maske Detailansicht Lieferung (Pfeil)
+
 * Menu Auslieferungen
-    * Submenu Depotauslieferungen
-    * Submenu Tourenauslieferungen
-    * Submenu Postauslieferungen
+
+    Niveau 1: keine Maske
+
+* Menu Auslieferungen, Submenu Depotauslieferungen
+
+* Menu Auslieferungen, Submenu Tourenauslieferungen
+
+* Menu Auslieferungen, Submenu Postauslieferungen
+
 * Menu Buchhaltung
     * Submenu Rechnungen
     * Submenu Zahlungsimports
