@@ -12,7 +12,7 @@ Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status in
 
 Das Hauptmenu ist wie folgt aufgebaut:
 
-* Menu Kunden: 
+* Menu **Kunden**: 
 
     _Niveau 1_: Maske Übersicht Kunden (Spalten erweiterbar) 
 
@@ -20,7 +20,7 @@ Das Hauptmenu ist wie folgt aufgebaut:
 
     _Niveau 2_: Maske Detailansicht Kunde
 
-* Menu Kunden, Submenu Personen:
+* Menu **Kunden, Submenu Personen**:
 
     _Niveau 1_: Maske Übersicht Personen (Spalten erweiterbar)
 
