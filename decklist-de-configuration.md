@@ -7,7 +7,7 @@ Cette documentation est en cours de traitement.
 
 #### Description:
 
-OpenOlitor peut créer des données de facture (montant, données d'adresse, n° BVR, ligne de codage pour BVR). Ces données de facture peuvent être imprimés sous forme de facture et bulletin de versement. Si un bulletin de versement BVR est choisi, OpenOlitor peut importer des fichiers ESR et procède au traitement sémi-automatique des paiements.
+OpenOlitor peut créer des données de facture (montant, données d'adresse, n° BVR, ligne de codage pour BVR, etc.). Ces données de facture peuvent être imprimés sous forme de facture et bulletin de versement. Si un bulletin de versement BVR est choisi, OpenOlitor peut importer des fichiers ESR et procède au traitement sémi-automatique des paiements.
 
 #### Evaluation:
 * Envoyer des factures oui ou non?
