@@ -18,4 +18,4 @@
 
 [Docu par menu]
 
-[Docu checklist de configuration](https://github.com/OpenOlitor/OpenOlitor/wiki/decklist-de-configuration)
+[Docu checklist de configuration](https://github.com/OpenOlitor/OpenOlitor/wiki/checklist-de-configuration)
