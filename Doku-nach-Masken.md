@@ -4,7 +4,7 @@ Status/Version 1: In Erarbeitung
 
 Diese Dokumentation beschreibt die einzelnen Masken von OpenOlitor:
 
-[Übersicht zu Menus, Submenus und deren Masken]()
+[Übersicht zu Menus, Submenus und deren Masken](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken#%C3%9Cbersicht-zu-menus-submenus-und-masken)
 
 ## Übersicht zu Menus, Submenus und Masken
 
