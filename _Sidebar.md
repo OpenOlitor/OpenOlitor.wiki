@@ -16,8 +16,16 @@
 
 ### Documentation (fr)
 
-[Docu par menu]
+[Docu selon rubriques de menu]
 
-[Docu checklist de configuration](https://github.com/OpenOlitor/OpenOlitor/wiki/checklist-de-configuration)
+[Docu selon masques]
 
-[Docu séquences de travail](https://github.com/OpenOlitor/OpenOlitor/wiki/Docu-s%C3%A9quences-de-travail)
+[Docu des éléments globaux d'utilisation]
+
+[Docu check-list de configuration](https://github.com/OpenOlitor/OpenOlitor/wiki/checklist-de-configuration)
+
+[Docu en fonction des processus de travail](https://github.com/OpenOlitor/OpenOlitor/wiki/Docu-s%C3%A9quences-de-travail)
+
+[Docu des composantes du serveur]
+
+[Docu des composantes Web]
