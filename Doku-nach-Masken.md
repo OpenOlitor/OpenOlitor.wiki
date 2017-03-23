@@ -12,8 +12,10 @@ Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status in
 
 Das Hauptmenu ist wie folgt aufgebaut:
 
-* Menu Kunden: Maske Übersicht Kunden (Spalten erweiterbar)
-    * Submenu Personen: Maske Übersicht Personen (Spalten erweiterbar)
+* Menu Kunden: Maske Übersicht Kunden (Spalten erweiterbar) 
+    --> Maske Kunde erstellen
+    --> Maske Detailansicht Kunde
+* Submenu Personen: Maske Übersicht Personen (Spalten erweiterbar)
 * Menu Abos: Maske Übersicht Abonnements (Spalten erweiterbar)
 * Menu Pendenzen
 * Menu Lieferanten
