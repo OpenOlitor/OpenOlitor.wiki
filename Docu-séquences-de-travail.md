@@ -11,7 +11,11 @@ Cette page est en cours de traitement
 * abonnement pour le participant en cause
 
 #### Descrition de la séquence
-* XXX
+* Rechercher le participant dans le menu "participants"
+* Dans la visualisation détaillée de ce participant: défiler vers le bas jusqu'à la fenêtre "Factures", cliquer sur le champ bleu à droite "créer manuellement une facture pour ...". La visualisation détaillée de la facture à créer s'ouvre.
+* Dans la visualisation détaillée de la facture: choisir l'abonnement pour lequel une facture doit être créé
+* Dans la visualisation détaillée de la facture: remplir, dans le champ "données de facturation", les cases suivantes: n° de facture, titre, nombre de livraisons (sans effet par rapport au montant) et montant
+* Cliquer sur "créer la facture"
 
 #### Effets
 * XXX
