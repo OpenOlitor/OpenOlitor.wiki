@@ -72,11 +72,21 @@ Das Hauptmenu ist wie folgt aufgebaut:
 
 * Menu Buchhaltung
 
+    _Niveau 1_: keine Maske
+
 * Menu Buchhaltung, Submenu Rechnungen
+
+    _Niveau 1_: Maske Übersicht Rechnungen
+
+    _Niveau 2_: Maske Detailansicht Manuelle Rechnung erstellen
 
 * Menu Buchhaltung, Submenu Zahlungsimports
 
-* Menu Buchhaltung, Submenu Einkauf
+    _Niveau 1_: Maske Übersicht Rechnungen
+
+    _Niveau 2_: Maske Detailansicht Zahlungsimport
+
+* Menu Buchhaltung, Submenu Einkauf: existiert noch nicht
 
 * Menu Stammdaten
 
