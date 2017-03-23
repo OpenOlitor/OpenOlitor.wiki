@@ -22,7 +22,7 @@ Cette page est en cours de traitement
 #### Trucks et astuces
 * XXX
 
-## Séquence "créer une facture par lots"
+## Séquence "créer des factures par lots"
 
 #### Effets de la configuration de base
 * XXX
