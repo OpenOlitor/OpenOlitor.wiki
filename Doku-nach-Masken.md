@@ -12,7 +12,7 @@ Dieses Dokument wird ständig ergänzt und erweitert. Um den aktuellen Status in
 
 Das Hauptmenu ist wie folgt aufgebaut:
 
-* ** Menu Kunden:** 
+* Menu Kunden: 
 
     Niveau 1: Maske Übersicht Kunden (Spalten erweiterbar) 
 
@@ -60,24 +60,50 @@ Das Hauptmenu ist wie folgt aufgebaut:
 
 * Menu Auslieferungen, Submenu Depotauslieferungen
 
+    Niveau 1: Maske Übersicht Depotauslieferungen
+
 * Menu Auslieferungen, Submenu Tourenauslieferungen
+
+    Niveau 1: Maske Übersicht Tourenauslieferungen
 
 * Menu Auslieferungen, Submenu Postauslieferungen
 
+    Niveau 1: Maske Übersicht Tourenauslieferungen
+
 * Menu Buchhaltung
-    * Submenu Rechnungen
-    * Submenu Zahlungsimports
-    * Submenu Einkauf
+
+* Menu Buchhaltung, Submenu Rechnungen
+
+* Menu Buchhaltung, Submenu Zahlungsimports
+
+* Menu Buchhaltung, Submenu Einkauf
+
 * Menu Stammdaten
-    * Submenu Depots
-    * Submenu Touren
-    * Submenu Abotypen
-    * Submenu Produzenten
-    * Submenu Produkte
+
+* Menu Stammdaten, Submenu Depots
+
+* Menu Stammdaten, Submenu Touren
+
+* Menu Stammdaten, Submenu Abotypen
+
+* Menu Stammdaten, Submenu Produzenten
+
+* Menu Stammdaten, Submenu Produkte
+
 * Menu Reports
+
 * Menu Einstellungen
-    * Submenu Projekt
-    * Submenu Vorlagen
+
+* Menu Einstellungen, Submenu Projekt
+
+* Menu Einstellungen, Submenu Vorlagen
+
+* Menu Sysadmin
+
+* Menu Einstellungen, Submenu Logs
+
+
+
 
 # Kunden (TeilnehmerInnen)
 
