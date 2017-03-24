@@ -182,10 +182,6 @@ Für die Inbetriebnahme bzw. einen Datenimport steht eine Import-Schnittstelle z
 * Die Daten in die Datenbank importieren, hier ein [Beispiel-Script](https://github.com/OpenOlitor/openolitor-server/blob/master/import_data.sh).
 * Spreadsheet an die Entwickler senden (info@openolitor.ch) zur Kontrolle und zum späteren Import
 
-Beispiele aus einem Import-Sheet:
-
-![](http://www.advo-schreiber.ch/OO/ImportKundentypen1.PNG)
-
 ## Ablauf "Muster"
 
 #### Welche Konfigurationen wirken sich hier wie aus?
