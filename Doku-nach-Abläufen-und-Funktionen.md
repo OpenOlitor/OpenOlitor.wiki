@@ -12,6 +12,8 @@ Inhaltsverzeichnis:
 
 [Abonnements-Wechsel eintragen](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Abl%C3%A4ufen-und-Funktionen#ablauf-abonnements-wechsel-eintragen)
 
+
+
 ## Ablauf "neuer Kunde anlegen"
 
 #### Welche Konfigurationen wirken sich hier wie aus?
@@ -157,6 +159,30 @@ Kunden/Teilnehmer/in
 
 #### Tipps und Tricks
 * Wechsel, die finanziell relevant sind (bspw. Wechsel von Abotyp mit Preis X auf Abotyp mit Preis Y nur zu bestimmten Zeitpunkten erlauben, dies erleichtert Abrechnungen.
+
+## Inbetriebnahme, Datenimport mittels LibrOffice-Spreadsheet
+
+#### Welche Konfigurationen wirken sich hier wie aus?
+* Voraussetzung ist eine auf einem Server installierte Version von OpenOlitor
+
+#### Welche Daten müssen vorhanden sein, damit dieser Ablauf funktioniert?
+* mindestens Kundendaten, vozugsweise auch Abodaten und Produktedaten
+
+#### Beschreibung Ablauf
+
+Für die Inbetriebnahme bzw. einen Datenimport steht eine Import-Schnittstelle zur Verfügung, welches die allenfalls vorhandenen Daten aus einem Libreffice-Spreadsheet in die Datenbank hinterlegt.
+
+* LibreOffice installieren auf dem lokalen PC.
+3. Das LibreOffice-Spreadsheet wie folgt mit den bestehenden Daten befüllen. [Beispiel-Datei mit Demo-Daten](https://github.com/OpenOlitor/openolitor-server/blob/master/src/main/resources/import_data_dev.ods)
+  1. Nummerkreise für die ID-Laufnummern festlegen. Diese werden benötigt für: AbotypID, LieferungenID, ProjektID, KundentypenID (TeilnehmertypenID), KundenID (TeilnehmerID), PersonenID, PendenzenID, TourenID, DepotID, VertriebsartenID, LieferungenID, LieferplanungID, LieferpositionenID, AbosID, AbwesenheitenID. Beispiel: ProjektID: 1 bis 9, AbotypID: 100 bis 199, KundentypenID (TeilnehmertypenID): 200 bis 299, Produktekategorien: 500 bis 599, DepotID: 300 bis 399, VertriebsartenID: 400 bis 499, ProduzentenID: 600 bis 699, VertriebeID: 700 bis 700, KundenID (TeilnehmerID): 20000 bis 29999, PersonenID: 30000 bis 39999, AbosID: 10000 bis 19999, ProdukteID: 40000 bis 49999, PendenzenID: 100000 bis 199999, AbwesenheitenID: 200000 bis 299999, LieferungenID: 1000000 bis 1999999, LieferplanungID: 2000000 bis 2999999, LieferpositionenID: 3000000 bis 3999999
+  2. Teilnehmertypen (Kundentypen) definieren. Dies sind Flags, die an die einzelnen Teilnehmer vergeben werden können und die dazu dienen, Serienbriefe und andere Versände zu steuern (über einen Flag-Filter). Folglich müssen alle Typen hinterlegt werden, die später ausgewertet werden sollen. Es geht hier entgegen der derzeitigen Bezeichnung "Kundentypen" (Teilnehmertypen) nicht nur um Abonnenten, sondern um alle Personen, die in einer Initiative aktiv sind und folglich in OpenOlitor zur Administration hinterlegt werden sollen. Flags können aus der statutarischen und weiteren internen Organisation der Initiative abgeleitet werden (Vorstand, Mitglied Verein, Genossenschafterin, Arbeitsgruppe X und Arbeitsgruppe Y). Flags können aus konkreten Admin-Bedürfnissen abgeleitet werden: Jahreszahler und Quartalszahler bei den AbonnentInnen beispielsweise. Oder Newsletter-Abonnenten, falls nicht eine andere Kategorie wie Abonnenten automatisch den Newsletter erhält.
+  3. :lemon: Weitere Typen folgen.
+4. Die Daten in die Datenbank importieren, hier ein [Beispiel-Script](https://github.com/OpenOlitor/openolitor-server/blob/master/import_data.sh).
+
+Beispiele aus einem Import-Sheet:
+
+![](http://www.advo-schreiber.ch/OO/ImportKundentypen1.PNG)
+
 
 ## Ablauf "Muster"
 
