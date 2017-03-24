@@ -49,7 +49,7 @@ Die Eingabe von Kundendaten ist möglich, sobald die Instanz aufgesetzt wurde. D
 ## Ablauf "Abotyp einem Kunden zuordnen"
 
 #### Welche Konfigurationen wirken sich hier wie aus?
-* ---
+* ...
 
 #### Welche Daten müssen vorhanden sein, damit dieser Ablauf funktioniert?
 * Aktive Abotypen inkl. Vertriebe und Vertriebsarten
