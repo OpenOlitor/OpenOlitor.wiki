@@ -12,6 +12,7 @@ Inhaltsverzeichnis:
 
 [Abonnements-Wechsel eintragen](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Abl%C3%A4ufen-und-Funktionen#ablauf-abonnements-wechsel-eintragen)
 
+[Inbetriebnahme, Datenimport mittels LibrOffice-Spreadsheet](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Abl%C3%A4ufen-und-Funktionen#inbetriebnahme-datenimport-mittels-libroffice-spreadsheet)
 
 
 ## Ablauf "neuer Kunde anlegen"
