@@ -50,4 +50,6 @@ Au sein d'un type d'abonnement, plusiers distributions peuvent ête crées. Par 
 | Grand végi  | vendredi | chaque semaine | dépot 8 |
 | Petit végi  | lundi | chaque semaine | dépot 1, dépot 2, depot 4, depot 11, depot 12 |
 
-* Traduire le tableau dans la logique d'OpenOlitor, en l'occurence: créer 3 types d'abonnement (Grand végi hebdomadaire, Grand végi quinzomadaire et Petit végi). Créer pour Grand végi hebdomadaire une distribution (lundi) et 1 dépot, créer pour Grand végi quinzomadaire deux distributions ("lundi impaire" et "lundi paire") et  attribuer les types de distribution à chaque distribution. Créer pour Petit végi une distribution et attribuer les types de distribution à cette distribution.
+* Traduire le tableau dans la logique d'OpenOlitor, en l'occurence: créer 3 types d'abonnement (Grand végi hebdomadaire, Grand végi quinzomadaire et Petit végi). Créer pour Grand végi hebdomadaire une distribution (lundi) et 1 dépot, créer pour Grand végi quinzomadaire deux distributions ("lundi impaire" et "lundi paire") et  attribuer les dates de livraison et ls types de distribution à chaque distribution. Créer pour Petit végi une distribution et attribuer les dates de distribution et les types de distribution à cette distribution.
+
+* Dans ce cas il faut planifier 4 paniers: Petit végi, Grand végi quinzomadaire lundi impaire, Grand végi quinzomadaire lundi paire et Grand végi hebdomadaire
