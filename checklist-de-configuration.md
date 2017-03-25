@@ -21,8 +21,12 @@ OpenOlitor peut créer des données de facture (montant, données d'adresse, n°
 
 #### Bilan:
 
+## Types d'abonnement, distributions et types de distribution
 
-| Types d'abonnement        | Jours de distribution et dates de distribution           | Lieux de distribution  |
+#### Question:
+* Comment configurer les types d'abonnement et les distributions dans OpenOlitor?
+
+| Types d'abonnement        | Jours de distribution et dates de distribution           | Lieux de distribution  | Types de distribution
 | ------------- |:-------------:| -----:|
 | Les types d'abonnement ont les paramètres suivants en commun:      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
