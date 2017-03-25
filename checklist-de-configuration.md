@@ -28,3 +28,4 @@ OpenOlitor peut créer des données de facture (montant, données d'adresse, n°
 
 | Types d'abonnement        | Jours de distribution et dates de distribution           | Lieux de distribution  | Types de distribution
 | ------------- |:-------------:| -----:| -----:|
+| Un type d'abonnement réunit les abonnements qui ont les paramètres suivants en commun:      | right-aligned | $1600 | dasdasd |
