@@ -35,7 +35,7 @@ Au sein d'un type d'abonnement, plusiers distributions peuvent ête crées. Par 
 
 #### Evaluation:
 
-* Créer un tableau qui énumère les types d'abonnement, les jours de distribution et les dates de distribution:
+* Créer un tableau qui énumère les types d'abonnement, les jours de distribution et les dates de distribution ainsi que les types de distribution:
 
 | Types d'abonnement        | Jours de distribution et dates de distribution           | Lieux de distribution  | Types de distribution
 | ------------- |:-------------:| -----:| -----:|
