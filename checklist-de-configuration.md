@@ -34,7 +34,7 @@ OpenOlitor peut créer des données de facture (montant, données d'adresse, n°
 
 #### Description:
 
-Un type d'abonnement est caractérisé par le fait que tous les paniers de ce type d'abonnement partagent les paramüetres suivants: nom du type d'abonnement, cadence de livraison, durée de contrat, délai de résiliation, solde minimu requis, nombre d'absence requis, code couleur, prix cible, prix par panier, pourcentage d'administration des producteurs.
+Un type d'abonnement est caractérisé par le fait que tous les paniers de ce type d'abonnement partagent les paramètres suivants: nom du type d'abonnement, cadence de livraison, durée de contrat, délai de résiliation, solde minimu requis, nombre d'absence requis, code couleur, prix cible, prix par panier, pourcentage d'administration des producteurs.
 
 Au sein d'un type d'abonnement, plusiers distributions peuvent ête crées. Par distribution, les paniers doivent avoir le même jour de livraison et les mêmes dates de livraison. Au sein de chaque distribution, on peut ensuite créer différents types de distribution: divers dépots, divers tours de livraison et/ou livraison par poste.
 
@@ -43,7 +43,7 @@ Au sein d'un type d'abonnement, plusiers distributions peuvent ête crées. Par 
 
 * Créer un tableau qui énumère les types d'abonnement, les jours de distribution et les dates de distribution ainsi que les types de distribution:
 
-| Types d'abonnement        | Jours de distribution | Cadence et dates de distribution  | Types de distribution (dépots, tours, livraison par poste)
+| Types d'abonnement        | Jour de distribution | Cadence et dates de distribution  | Types de distribution (dépots, tours, livraison par poste)
 | ------------- |:-------------:| -----:| -----:|
 | Grand végi  | lundi | tous les deux semaines, semaines impaires à partir du 13 mars 2017 | dépot 1, dépot 2, depot 4, livraison par poste |
 | Grand végi  | lundi | tous les deux semaines, semaines paires à partir du 6 mars 2017 | dépot 5 |
