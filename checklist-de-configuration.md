@@ -4,7 +4,7 @@ Contenu:
 
 [Factures et bulletins de versement](#factures-et-bulletins-de-versement-suisse)
 
-[Types, d'abonnement, distributions et types de distribution](#types-dabonnement-distributions-et-types-de-distribution)
+[Types d'abonnement, distributions et types de distribution](#types-dabonnement-distributions-et-types-de-distribution)
 
 ## Factures et bulletins de versement (Suisse)
 
