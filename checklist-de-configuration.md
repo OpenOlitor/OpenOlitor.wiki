@@ -39,7 +39,6 @@ Au sein d'un type d'abonnement, plusiers distributions peuvent ête crées. Par 
 
 | Types d'abonnement        | Jours de distribution et dates de distribution           | Lieux de distribution  | Types de distribution
 | ------------- |:-------------:| -----:| -----:|
-| Un type d'abonnement réunit les abonnements qui ont les paramètres suivants en commun: nom du type d'abonnement, cadence de livraison, durée de contrat, délai de résiliation, solde minimu requis, nombre d'absence requis, code couleur, prix cible, prix par panier, pourcentage d'administration des producteurs.  | - | - | - |
 | Grand végi  | lundi | tous les deux semaines, semaines impaires | dépot 1, dépot 2, depot 4, livraison par poste |
 | Grand végi  | lundi | tous les deux semaines, semaines paires | dépot 5 |
 | Grand végi  | vendredi | chaque semaine | dépot 8 |
