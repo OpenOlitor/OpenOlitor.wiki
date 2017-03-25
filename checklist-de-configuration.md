@@ -2,7 +2,7 @@ Cette documentation est en cours de traitement.
 
 Contenu:
 
-[Factures et bulletins de versement](
+[Factures et bulletins de versement](#factures-et-bulletins-de-versement-suisse)
 
 [Types, d'abonnement, distributions et types de distribution](https://github.com/OpenOlitor/OpenOlitor/wiki/checklist-de-configuration#types-dabonnement-distributions-et-types-de-distribution)
 
