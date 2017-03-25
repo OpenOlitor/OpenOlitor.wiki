@@ -37,7 +37,7 @@ Au sein d'un type d'abonnement, plusiers distributions peuvent ête crées. Par 
 
 * Créer un tableau qui énumère les types d'abonnement, les jours de distribution et les dates de distribution ainsi que les types de distribution:
 
-| Types d'abonnement        | Jours de distribution et dates de distribution           | Lieux de distribution  | Types de distribution
+| Types d'abonnement        | Jours de distribution et dates de distribution           | Lieux de distribution  | Types de distribution (dépots, tours, livraison par poste)
 | ------------- |:-------------:| -----:| -----:|
 | Grand végi  | lundi | tous les deux semaines, semaines impaires à partir du 13 mars 2017 | dépot 1, dépot 2, depot 4, livraison par poste |
 | Grand végi  | lundi | tous les deux semaines, semaines paires à partir du 6 mars 2017 | dépot 5 |
