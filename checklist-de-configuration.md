@@ -26,6 +26,17 @@ OpenOlitor peut créer des données de facture (montant, données d'adresse, n°
 #### Question:
 * Comment configurer les types d'abonnement et les distributions dans OpenOlitor?
 
+#### Description:
+
+Un type d'abonnement est caractérisé par le fait que tous les paniers de ce type d'abonnement partagent les paramüetres suivants: nom du type d'abonnement, cadence de livraison, durée de contrat, délai de résiliation, solde minimu requis, nombre d'absence requis, code couleur, prix cible, prix par panier, pourcentage d'administration des producteurs.
+
+Au sein d'un type d'abonnement, plusiers distributions peuvent ête crées. Par distribution, les paniers doivent avoir le même jour de livraison et les mêmes dates de livraison. Au sein de chaque distribution, on peut ensuite créer différents types de distribution: divers dépots, divers tours de livraison et/ou livraison par poste.
+
+
+#### Evaluation:
+
+* Créer un tableau:
+
 | Types d'abonnement        | Jours de distribution et dates de distribution           | Lieux de distribution  | Types de distribution
 | ------------- |:-------------:| -----:| -----:|
 | Un type d'abonnement réunit les abonnements qui ont les paramètres suivants en commun: nom du type d'abonnement, cadence de livraison, durée de contrat, délai de résiliation, solde minimu requis, nombre d'absence requis, code couleur, prix cible, prix par panier, pourcentage d'administration des producteurs.  | - | - | - |
