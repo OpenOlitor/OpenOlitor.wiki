@@ -1,6 +1,6 @@
 # OpenOlitor - Willkommen | Bienvenue | Welcome
 
-[Deutsch](https://github.com/OpenOlitor/OpenOlitor/wiki#willkommen-bei-openolitor-1) | [Français](https://github.com/OpenOlitor/OpenOlitor/wiki#bienvenue-sur-le-site-github-de-openolitor-1) | [English](https://github.com/OpenOlitor/OpenOlitor/wiki#welcome-1)
+[Deutsch](#willkommen-bei-openolitor) | [Français](#bienvenue-sur-le-site-github-de-openolitor) | [English](#welcome-at-openolitor)
 
 
 ## Willkommen bei OpenOlitor
