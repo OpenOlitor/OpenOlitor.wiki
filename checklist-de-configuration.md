@@ -54,6 +54,15 @@ Au sein d'un type d'abonnement, plusiers distributions peuvent ête crées. Par 
 
 * Dans ce cas, dans la planification des livraison (qui se fait par type d'abonnement et distribution), il faut remplir 4 paniers: Petit végi, Grand végi quinzomadaire lundi impaire, Grand végi quinzomadaire lundi paire et Grand végi hebdomadaire
 
+Voilà le resultat en tableau structure en style OpenOlitor:
+
+| Types d'abonnement        | Distribution | Jours  | Depots/Tours/Poste | Dates de livraison |
+| ------------- |:-------------:| -----:| -----:|-----:|
+| Grand végi  | lundi, impaire | lundi | dépot 1, dépot 2, depot 4, livraison par poste | 13.03.2017,<br>27.03.2017,<br>10.04.2017,<br>... |
+| "  | lundi, paire | lundi | dépot 5 |  06.03.2017,<br>20.03.2017,<br>03.04.2017,<br>... |
+| "  | vendredi | chaque semaine | dépot 8 | 10.03.2017,<br>17.03.2017,<br>24.03.2017,<br>... |
+| Petit végi  | lundi | chaque semaine | dépot 1, dépot 2, depot 4, depot 11, depot 12 | 06.03.2017,<br>13.03.2017,<br>20.03.2017,<br>27.03.2017,<br>03.04.2017,<br>10.04.2017,<br>...
+
 #### Trucs et astuces
 
 * La cadence de livraison n'est utilisé que pour créer automatiquement des dates de livraison. S'il vous est possible de créer les dates de livraison manuellement dans OpenOlitor (entrer toutes les dates une par une), un type d'abonnement peut porter sur des paniers avec différentes cadences de livraison.
