@@ -1,12 +1,6 @@
-# Willkommen bei OpenOlitor
-# Bienvenue sur le site Github de OpenOlitor
-# Welcome at OpenOlitor
+# OpenOlitor - Willkommen | Bienvenue | Welcome
 
-[Deutsch](https://github.com/OpenOlitor/OpenOlitor/wiki#willkommen-bei-openolitor-1)
-
-[Français](https://github.com/OpenOlitor/OpenOlitor/wiki#bienvenue-sur-le-site-github-de-openolitor-1)
-
-[English](https://github.com/OpenOlitor/OpenOlitor/wiki#welcome-1)
+[Deutsch](https://github.com/OpenOlitor/OpenOlitor/wiki#willkommen-bei-openolitor-1) | [Français](https://github.com/OpenOlitor/OpenOlitor/wiki#bienvenue-sur-le-site-github-de-openolitor-1) | [English](https://github.com/OpenOlitor/OpenOlitor/wiki#welcome-1)
 
 
 ## Willkommen bei OpenOlitor
@@ -21,7 +15,7 @@ Zu OpenOlitor sind die folgenden Online-Informationen verfügbar:
 
 ## Bienvenue sur le site Github de OpenOlitor
 
-###
+La traduction va suivre....
 
 ## Welcome at OpenOlitor
 
