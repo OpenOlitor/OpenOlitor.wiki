@@ -60,8 +60,8 @@ Voilà le resultat en tableau structure en style OpenOlitor:
 | ------------- |:-------------:| -----:| -----:|-----:|
 | Grand végi  | distr. lundi, impaire | lundi | dépot 1, dépot 2, depot 4, livraison par poste | 13.03.2017,<br>27.03.2017,<br>10.04.2017,<br>... |
 | "  | distr. lundi, paire | lundi | dépot 5 |  06.03.2017,<br>20.03.2017,<br>03.04.2017,<br>... |
-| "  | distr. vendredi | chaque semaine | dépot 8 | 10.03.2017,<br>17.03.2017,<br>24.03.2017,<br>... |
-| Petit végi  | distr. lundi | chaque semaine | dépot 1, dépot 2, depot 4, depot 11, depot 12 | 06.03.2017,<br>13.03.2017,<br>20.03.2017,<br>27.03.2017,<br>03.04.2017,<br>10.04.2017,<br>...
+| "  | distr. vendredi | vendredi | dépot 8 | 10.03.2017,<br>17.03.2017,<br>24.03.2017,<br>... |
+| Petit végi  | distr. lundi | vendredi | dépot 1, dépot 2, depot 4, depot 11, depot 12 | 06.03.2017,<br>13.03.2017,<br>20.03.2017,<br>27.03.2017,<br>03.04.2017,<br>10.04.2017,<br>...
 
 #### Trucs et astuces
 
