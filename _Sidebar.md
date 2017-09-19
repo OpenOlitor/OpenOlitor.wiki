@@ -10,6 +10,8 @@
 
 [Doku Konfigurations-Checkliste](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Konfigurations-Checkliste)
 
+[Technische Dokumentation](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch)
+
 ### Documentation (fr)
 
 [Docu selon rubriques de menu]
