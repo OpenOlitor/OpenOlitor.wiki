@@ -39,12 +39,15 @@ Falls mehrere Umgebungen vorhanden sind (Prod, Test-Prod, ...) muss dieser Ablau
   * Neue Konfiguration-Abschnitt einfügen und ensprechend anpassen (Sub-Domain, mariadb-object, smtp-object)
   * Konfiguration publizieren (git oder anders)
 6. Client-Konfiguration anpassen (openolitor-server-[env].conf auf dem Server Projekt)
-  * Gruntfile.js auf openolitor-client-kundenportal anpassen: API_URL_CONFIG einfügen
-  * Gruntfile.js auf openolitor-client-admin anpassen: API_URL_CONFIG einfügen
+  * [Gruntfile.js](https://github.com/OpenOlitor/openolitor-client-kundenportal/blob/prod/Gruntfile.js) auf openolitor-client-kundenportal anpassen: API_URL_CONFIG einfügen
+  * [Gruntfile.js](https://github.com/OpenOlitor/openolitor-client-admin/blob/prod/Gruntfile.js) auf openolitor-client-admin anpassen: API_URL_CONFIG einfügen
   * Konfigurationen publizieren (git oder anders)
-7. Allfällige CI-Umgebungen anpassen (Spezifisch pro Betriebsumgebung) 
-8. Server und Client neu installieren
+7. Manifests anpassen
+  * Manifest für Client: Eintrag hinzufügen (je nach Build zu installierendes Artifakt angeben)
+  * Manifest für Server: Services-Verbindung mit neuer DB ergänzen
+8. Allfällige CI-Umgebungen anpassen (Automatische Builds, Deployments, Backups) (Spezifisch pro Betriebsumgebung) 
+9. Server und Client neu installieren
   * Server neu installieren (von Hand oder mit Hilfe der CI-Umgebung)
   * Client(s) neu installieren (von Hand oder mit Hilfe der CI-Umgebung)
 
-<sup>1</sup> Es ist sinnvoll diese Angaben zentral (versioniert) abzulegen.
+<sup>1</sup> Es ist sinnvoll diese Angaben privat, zentral und versioniert pro Betriebs-Organisation abzulegen.
