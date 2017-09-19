@@ -1,5 +1,20 @@
 ## Technische Dokumentation
 
+### Grundlagen / Basics / Allgemeines
+
+* [Basics: Git Branching-Model](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Basics_Branching-Model)
+* [Basics: Einführen von neuen Entitäten](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Basics_Neue-Entitäten)
+* [Basics: REST-Schnittstellen](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Basics_REST-Schnittstellen)
+
+### Testing / Error-Reporting
+
+* [Testing: Fehlersuche aufgrund produktiver- oder Test-Daten](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Testing_Fehlersuche)
+* [Testing: Test der ReportEngine oder Berichtsvorlagen](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Testing_Report-Engine)
+
+### Betrieb
+
+* [Betrieb: Import-von-initialien-Daten](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Betrieb_Import-von-initialien-Daten)
+
 ### Server-Komponente (Scala)
 
 [GitHub Projekt: Server Komponente](https://github.com/OpenOlitor/openolitor-server/)
