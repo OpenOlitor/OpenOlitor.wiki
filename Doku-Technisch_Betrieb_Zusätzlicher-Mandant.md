@@ -18,8 +18,8 @@ Folgende Informationen werden benötigt um den Ablauf erfolgreich abschliessen z
 Falls mehrere Umgebungen vorhanden sind (Prod, Test-Prod, ...) muss dieser Ablauf mehrmals durchgeführt werden! Die mit CF: versehenen Schitte beziehen sich auf die [Swisscom Dev-Console](https://console.developer.swisscom.com).
 
 1. Zusätzlich bereitzustellende Komponenten auf der Cloundfoundry-Umgebung erstellen:
-  1.1. CF: App: Staticfile für Web-Komponente (64MB RAM)
-  1.2. CF: Service: MariaDB klein
+  * CF: App: Staticfile für Web-Komponente (64MB RAM)
+  * CF: Service: MariaDB klein
 2. Konfiguration der Web-Komponente
   2.1. CF: Name entsprechend des Patterns
   2.2. CF: Zusätzlicher Route einfügen bspw. projektX.openolitor.ch
