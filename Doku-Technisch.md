@@ -7,7 +7,6 @@
 * [Basics: REST-Schnittstellen](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Basics_REST-Schnittstellen)
 * [Basics: Command Handling, Event Sourcing, Level 1, Level 2](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Command-Handling)
 
-
 ### Testing / Error-Reporting
 
 * [Testing: Fehlersuche aufgrund produktiver- oder Test-Daten](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Testing_Fehlersuche)
@@ -16,6 +15,7 @@
 ### Betrieb
 
 * [Betrieb: Import-von-initialien-Daten](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Betrieb_Import-von-initialien-Daten)
+* [Betrieb: Anfügen eines zusätzlichen Mandanten](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Betrieb_Zusätzlicher-Mandant)
 
 ### Server-Komponente (Scala)
 
