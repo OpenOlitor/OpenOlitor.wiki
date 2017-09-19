@@ -4,8 +4,8 @@
 
 [GitHub Projekt: Server Komponente](https://github.com/OpenOlitor/openolitor-server/)
 
-* [Server:Entwicklungs-Setup]
-* [Server:Cloud-Setup]
+* [Server:Entwicklungs-Setup](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Server_Ent-Setup)
+* [Server:Cloud-Setup](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Server_Cloud-Setup)
 
 ### Client-Komponenten (AngularJS)
 
