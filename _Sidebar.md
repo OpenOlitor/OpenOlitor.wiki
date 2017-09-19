@@ -10,10 +10,6 @@
 
 [Doku Konfigurations-Checkliste](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Konfigurations-Checkliste)
 
-[Doku zur Server-Komponente](https://github.com/OpenOlitor/openolitor-server)
-
-[Doku zur Web-Komponente](https://github.com/OpenOlitor/openolitor-client)
-
 ### Documentation (fr)
 
 [Docu selon rubriques de menu]
