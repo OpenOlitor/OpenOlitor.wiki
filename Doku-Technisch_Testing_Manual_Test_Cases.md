@@ -50,6 +50,7 @@
 ### Overview
 - [ ] Alle Lieferplanungen sind in der Overview sichtbar
 - [ ] Suche funktioniert
+- [ ] Export funktioniert
 - [ ] Neue Lieferplanung generieren, Lieferungen, Counts, Körbe überprüfen
 - [ ] Lieferplanungsbericht
 - [ ] Detail aufrufen
@@ -61,8 +62,69 @@
 - [ ] Lieferplanung löschen
 - [ ] Lieferplanung abschliessen
 - [ ] Lieferplanung editieren
+- [ ] Bestellung an einzelne Lieferanten aus Produzentenübersicht
 - [ ] Bestellung an alle Lieferanten
 - [ ] Lieferplanung verrechnen
 - [ ] Abrechnungen anzeigen
 - [ ] Produkte und Abotyp Drag and Drop
+- [ ] Depot/Tour/Post Auslieferungen anzeigen
+
+## Abrechnungen
+### Overview
+- [ ] Alle Abrechnungen sind in der Overview sichtbar
+- [ ] Suche funktioniert
+- [ ] Export funktioniert
+- [ ] Abrechnen
+- [ ] Lieferantenbericht
+### Detail
+- [ ] Daten korrekt
+
+## Auslieferungen
+### Overview
+- [ ] Alle Auslieferungen sind in der Overview sichtbar
+- [ ] Suche funktioniert
+- [ ] Export funktioniert
+- [ ] Lieferschein drucken
+- [ ] Lieferetiketten drucken
+- [ ] Korbübersicht drucken
+- [ ] Als Ausgelifert markieren -> Effekt auf Guthaben der betroffenen Abos, Korbstatus
+### Detail
+- [ ] Daten korrekt
+- [ ] Lieferschein drucken
+- [ ] Lieferetiketten drucken
+- [ ] Korbübersicht drucken
+- [ ] Als Ausgelifert markieren -> Effekt auf Guthaben der betroffenen Abos, Korbstatus
+- [ ] Tourauslieferung: Position mittels Drag and Drop verändern
+
+## Rechnungen
+### Overview
+- [ ] Alle Rechnungen sind in der Overview sichtbar
+- [ ] Suche funktioniert
+- [ ] Export funktioniert
+- [ ] Rechnung erstellen
+- [ ] Rechnungsdokumente erstellen
+- [ ] Mahnungsdokumente erstellen
+- [ ] Rechnungsdokumente herunterladen
+- [ ] Mahnungsdokumente herunterladen
+- [ ] Rechnung verschickt markieren
+- [ ] Kundenliste anzeigen
+- [ ] Rechnungen löschen
+### Detail
+- [ ] Daten korrekt
+- [ ] Update funktioniert
+- [ ] Statusdiagramm durchgehen und überprüfen -> Einfluss auf Guthaben der Abos
+- [ ] Rechnungsdokument erstellen
+- [ ] Mahnungsdokument erstellen
+
+## Zahlungs-Imports
+### Overview
+- [ ] Alle Zahlungs-Imports sind in der Overview sichtbar
+- [ ] Suche funktioniert
+- [ ] Export funktioniert
+- [ ] Datei importieren (ESR/camt.054)
+### Detail
+- [ ] Überprüfen der importierten Zahlungseingänge
+- [ ] Automatisches erledigen von Eingängen überprüfen
+- [ ] Manuelles erledigen von Eingängen überprüfen
+- [ ] Bemerkung hinterlegen
 
