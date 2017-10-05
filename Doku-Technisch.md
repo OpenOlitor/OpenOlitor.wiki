@@ -11,6 +11,7 @@
 
 * [Testing: Fehlersuche aufgrund produktiver- oder Test-Daten](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Testing_Fehlersuche)
 * [Testing: Test der ReportEngine oder Berichtsvorlagen](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Testing_Report-Engine)
+* [Testing: Manual Test Cases](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Testing_Manual_Test_Cases)
 
 ### Betrieb
 
