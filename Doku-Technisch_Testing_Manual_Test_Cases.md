@@ -2,8 +2,8 @@
 ## Kunden
 ### Overview
 - [x] Alle Kunden sind in der Overview sichtbar (All the customers are visible in the Overview screen)
-- [ ] Suche funktioniert ("Search" functionality works)
-- [ ] Export funktioniert ("Export" functionality works )
+- [x] Suche funktioniert ("Search" functionality works)
+- [-] Export funktioniert ("Export" functionality works )
 - [ ] Kunde erstellen (customer creation)
 - [ ] Report Kundenbrief erstellen (Customer report creation)
 - [ ] Email versenden (Send email)
