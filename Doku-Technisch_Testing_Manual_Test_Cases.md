@@ -10,12 +10,12 @@
 - [x] Detail aufrufen (Detail overview)
 ### Detail
 - [x] Update funktioniert (update works)
-- [ ] Ansprechpersonen hinzufügen, entfernen ()
-- [ ] Lieferadresse abweichend -> Effekt in Heimlieferung, Postlieferung ()
-- [ ] Pendenzen erfassen, erledigen, löschen ()
-- [ ] Abo für Kunden erstellen ()
-- [ ] Liste der Rechnungen korrekt ()
-- [ ] Link für manuelle Rechnung erstellen funktioniert ()
+- [ ] Ansprechpersonen hinzufügen, entfernen (Add a contact person)
+- [ ] Lieferadresse abweichend -> Effekt in Heimlieferung, Postlieferung (delivery address absence -> effect in home delivery and post delivery)
+- [ ] Pendenzen erfassen, erledigen, löschen (save, complete, delete tasks)
+- [ ] Abo für Kunden erstellen (Create subscriptions for customers)
+- [ ] Liste der Rechnungen korrekt (Correct list of invoices)
+- [ ] Link für manuelle Rechnung erstellen funktioniert (Link for manual invoice creation works)
 
 ## Personen
 ### Overview
