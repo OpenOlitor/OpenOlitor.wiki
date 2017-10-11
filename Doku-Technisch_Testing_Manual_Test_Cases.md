@@ -3,7 +3,7 @@
 ### Overview
 - [x] Alle Kunden sind in der Overview sichtbar (All the customers are visible in the Overview screen)
 - [x] Suche funktioniert ("Search" functionality works)
-- [ ] Export funktioniert ("Export" functionality works )
+- [x] Export funktioniert ("Export" functionality works )
 - [x] Kunde erstellen (customer creation)
 - [ ] Report Kundenbrief erstellen (Customer report creation)
 - [ ] Email versenden (Send email)
@@ -11,7 +11,7 @@
 ### Detail
 - [x] Update funktioniert (update works)
 - [x] Ansprechpersonen hinzufügen, entfernen (Add a contact person)
-- [] Lieferadresse abweichend -> Effekt in Heimlieferung, Postlieferung (delivery address deviation -> effect in home delivery and post delivery)
+- [ ] Lieferadresse abweichend -> Effekt in Heimlieferung, Postlieferung (delivery address deviation -> effect in home delivery and post delivery)
 - [x] Pendenzen erfassen, erledigen, löschen (save, complete, delete issues)
 - [x] Abo für Kunden erstellen (Create subscriptions for customers)
 - [ ] Liste der Rechnungen korrekt (Correct list of invoices) 
@@ -21,10 +21,10 @@ get : Cannot read property 'exp' of undefined
 
 ## Personen
 ### Overview
-- [ ] Alle Personen sind in der Overview sichtbar
-- [ ] Suche funktioniert
-- [ ] Export funktioniert
-- [ ] Email versenden
+- [*] Alle Personen sind in der Overview sichtbar (All persons are visible in the overview)
+- [*] Suche funktioniert ("Search" functionality works)
+- [*] Export funktioniert ("Export" functionality works)
+- [ ] Email versenden (Send email)
 
 ## Abos
 ### Overview
