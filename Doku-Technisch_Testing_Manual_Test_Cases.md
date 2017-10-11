@@ -1,7 +1,7 @@
 # Admin
 ## Kunden
 ### Overview
-- [ ] Alle Kunden sind in der Overview sichtbar (All the customers are visible in the Overview screen)
+- [x] Alle Kunden sind in der Overview sichtbar (All the customers are visible in the Overview screen)
 - [ ] Suche funktioniert ("Search" functionality works)
 - [ ] Export funktioniert ("Export" functionality works )
 - [ ] Kunde erstellen (customer creation)
