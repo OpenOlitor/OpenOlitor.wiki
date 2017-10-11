@@ -4,18 +4,18 @@
 - [x] Alle Kunden sind in der Overview sichtbar (All the customers are visible in the Overview screen)
 - [x] Suche funktioniert ("Search" functionality works)
 - [ ] Export funktioniert ("Export" functionality works )
-- [ ] Kunde erstellen (customer creation)
+- [x] Kunde erstellen (customer creation)
 - [ ] Report Kundenbrief erstellen (Customer report creation)
 - [ ] Email versenden (Send email)
-- [ ] Detail aufrufen (Detail overview)
+- [x] Detail aufrufen (Detail overview)
 ### Detail
-- [ ] Update funktioniert
-- [ ] Ansprechpersonen hinzufügen, entfernen
-- [ ] Lieferadresse abweichend -> Effekt in Heimlieferung, Postlieferung
-- [ ] Pendenzen erfassen, erledigen, löschen
-- [ ] Abo für Kunden erstellen
-- [ ] Liste der Rechnungen korrekt
-- [ ] Link für manuelle Rechnung erstellen funktioniert
+- [x] Update funktioniert (update works)
+- [ ] Ansprechpersonen hinzufügen, entfernen ()
+- [ ] Lieferadresse abweichend -> Effekt in Heimlieferung, Postlieferung ()
+- [ ] Pendenzen erfassen, erledigen, löschen ()
+- [ ] Abo für Kunden erstellen ()
+- [ ] Liste der Rechnungen korrekt ()
+- [ ] Link für manuelle Rechnung erstellen funktioniert ()
 
 ## Personen
 ### Overview
