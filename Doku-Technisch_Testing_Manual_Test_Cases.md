@@ -10,12 +10,14 @@
 - [x] Detail aufrufen (Detail overview)
 ### Detail
 - [x] Update funktioniert (update works)
-- [ ] Ansprechpersonen hinzufügen, entfernen (Add a contact person)
-- [ ] Lieferadresse abweichend -> Effekt in Heimlieferung, Postlieferung (delivery address absence -> effect in home delivery and post delivery)
-- [ ] Pendenzen erfassen, erledigen, löschen (save, complete, delete tasks)
-- [ ] Abo für Kunden erstellen (Create subscriptions for customers)
-- [ ] Liste der Rechnungen korrekt (Correct list of invoices)
+- [x] Ansprechpersonen hinzufügen, entfernen (Add a contact person)
+- [] Lieferadresse abweichend -> Effekt in Heimlieferung, Postlieferung (delivery address deviation -> effect in home delivery and post delivery)
+- [x] Pendenzen erfassen, erledigen, löschen (save, complete, delete issues)
+- [x] Abo für Kunden erstellen (Create subscriptions for customers)
+- [ ] Liste der Rechnungen korrekt (Correct list of invoices) 
+get : Cannot read property 'exp' of undefined
 - [ ] Link für manuelle Rechnung erstellen funktioniert (Link for manual invoice creation works)
+get : Cannot read property 'exp' of undefined
 
 ## Personen
 ### Overview
