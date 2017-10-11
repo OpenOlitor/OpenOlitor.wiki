@@ -12,10 +12,10 @@
 - [x] Update funktioniert (update works)
 - [x] Ansprechpersonen hinzufügen, entfernen (Add a contact person)
 - [ ] Lieferadresse abweichend -> Effekt in Heimlieferung, Postlieferung (delivery address deviation -> effect in home delivery and post delivery)
+Heimlieferung good but postlieferung cannot be seen after lieferplanung creation
 - [x] Pendenzen erfassen, erledigen, löschen (save, complete, delete issues)
 - [x] Abo für Kunden erstellen (Create subscriptions for customers)
-- [ ] Liste der Rechnungen korrekt (Correct list of invoices) 
-get : Cannot read property 'exp' of undefined
+- [x] Liste der Rechnungen korrekt (Correct list of invoices) 
 - [ ] Link für manuelle Rechnung erstellen funktioniert (Link for manual invoice creation works)
 get : Cannot read property 'exp' of undefined
 
@@ -28,31 +28,31 @@ get : Cannot read property 'exp' of undefined
 
 ## Abos
 ### Overview
-- [ ] Alle Abos sind in der Overview sichtbar
-- [ ] Suche funktioniert
-- [ ] Export funktioniert
-- [ ] Rechnung (Anzahl Lieferungen/Bis Guthaben) für selektierte Abos erstellen
-- [ ] Email versenden
-- [ ] Detail aufrufen
+- [ ] Alle Abos sind in der Overview sichtbar (all the abos are visible)
+- [ ] Suche funktioniert ("Search" functionality works)
+- [ ] Export funktioniert ("Export" functionality works )
+- [ ] Rechnung (Anzahl Lieferungen/Bis Guthaben) für selektierte Abos erstellen Invoice (number of deliveries / Up credit) for selected subscriptions
+- [ ] Email versenden (Send E-Mail)
+- [ ] Detail aufrufen (View detail)
 ### Detail
-- [ ] Update funktioniert, Laufzeit -> Effekt auf Lieferung
-- [ ] Löschen
-- [ ] Guthaben anpassen -> Effekt auf Lieferung
-- [ ] Vertriebsart anpassen -> Effekt auf Lieferung
-- [ ] Manuelle Rechnung erstellen Link funktioniert
-- [ ] Abwesenheiten eintragen
-- [ ] Abwesenheiten löschen
+- [ ] Update funktioniert, Laufzeit -> Effekt auf Lieferung (Update works, runtime -> effect on delivery)
+- [ ] Löschen (delete)
+- [ ] Guthaben anpassen -> Effekt auf Lieferung (Adjust credit -> Effect on delivery)
+- [ ] Vertriebsart anpassen -> Effekt auf Lieferung (Change sales type -> Effect on delivery)
+- [ ] Manuelle Rechnung erstellen Link funktioniert (Manual invoice creation link works)
+- [ ] Abwesenheiten eintragen (Enter absences)
+- [ ] Abwesenheiten löschen (Delete absences)
 
 ## Pendenzen
 ### Overview
 - [ ] Alle Pendenzen sind in der Overview sichtbar
-- [ ] Suche funktioniert
+- [ ] Suche funktioniert ("Search" functionality works)
 
 ## Lieferplanung
 ### Overview
 - [ ] Alle Lieferplanungen sind in der Overview sichtbar
-- [ ] Suche funktioniert
-- [ ] Export funktioniert
+- [ ] Suche funktioniert ("Search" functionality works)
+- [ ] Export funktioniert ("Export" functionality works )
 - [ ] Neue Lieferplanung generieren, Lieferungen, Counts, Körbe überprüfen
 - [ ] Lieferplanungsbericht
 - [ ] Detail aufrufen
@@ -74,24 +74,24 @@ get : Cannot read property 'exp' of undefined
 ## Abrechnungen
 ### Overview
 - [ ] Alle Abrechnungen sind in der Overview sichtbar
-- [ ] Suche funktioniert
-- [ ] Export funktioniert
+- [ ] Suche funktioniert ("Search" functionality works)
+- [ ] Export funktioniert ("Export" functionality works )
 - [ ] Abrechnen
 - [ ] Lieferantenbericht
 ### Detail
-- [ ] Daten korrekt
+- [ ] Daten korrekt (data is correct)
 
 ## Auslieferungen
 ### Overview
 - [ ] Alle Auslieferungen sind in der Overview sichtbar
-- [ ] Suche funktioniert
-- [ ] Export funktioniert
+- [ ] Suche funktioniert ("Search" functionality works)
+- [ ] Export funktioniert ("Export" functionality works )
 - [ ] Lieferschein drucken
 - [ ] Lieferetiketten drucken
 - [ ] Korbübersicht drucken
 - [ ] Als Ausgelifert markieren -> Effekt auf Guthaben der betroffenen Abos, Korbstatus
 ### Detail
-- [ ] Daten korrekt
+- [ ] Daten korrekt ()
 - [ ] Lieferschein drucken
 - [ ] Lieferetiketten drucken
 - [ ] Korbübersicht drucken
@@ -101,7 +101,7 @@ get : Cannot read property 'exp' of undefined
 ## Rechnungen
 ### Overview
 - [ ] Alle Rechnungen sind in der Overview sichtbar
-- [ ] Suche funktioniert
+- [ ] Suche funktioniert ("Search" functionality works)
 - [ ] Export funktioniert
 - [ ] Rechnung erstellen
 - [ ] Rechnungsdokumente erstellen
@@ -112,8 +112,8 @@ get : Cannot read property 'exp' of undefined
 - [ ] Kundenliste anzeigen
 - [ ] Rechnungen löschen
 ### Detail
-- [ ] Daten korrekt
-- [ ] Update funktioniert
+- [ ] Daten korrekt (data is correct )
+- [ ] Update funktioniert (update works)
 - [ ] Statusdiagramm durchgehen und überprüfen -> Einfluss auf Guthaben der Abos
 - [ ] Rechnungsdokument erstellen
 - [ ] Mahnungsdokument erstellen
@@ -121,8 +121,8 @@ get : Cannot read property 'exp' of undefined
 ## Zahlungs-Imports
 ### Overview
 - [ ] Alle Zahlungs-Imports sind in der Overview sichtbar
-- [ ] Suche funktioniert
-- [ ] Export funktioniert
+- [ ] Suche funktioniert ("Search" functionality works)
+- [ ] Export funktioniert ("Export" functionality works )
 - [ ] Datei importieren (ESR/camt.054)
 ### Detail
 - [ ] Überprüfen der importierten Zahlungseingänge
