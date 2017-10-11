@@ -21,9 +21,9 @@ get : Cannot read property 'exp' of undefined
 
 ## Personen
 ### Overview
-- [*] Alle Personen sind in der Overview sichtbar (All persons are visible in the overview)
-- [*] Suche funktioniert ("Search" functionality works)
-- [*] Export funktioniert ("Export" functionality works)
+- [x] Alle Personen sind in der Overview sichtbar (All persons are visible in the overview)
+- [x] Suche funktioniert ("Search" functionality works)
+- [x] Export funktioniert ("Export" functionality works)
 - [ ] Email versenden (Send email)
 
 ## Abos
