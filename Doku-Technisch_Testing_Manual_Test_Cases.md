@@ -13,9 +13,10 @@
 - [ ] Ansprechpersonen hinzufügen, entfernen (Add a contact person)
 - [ ] Lieferadresse abweichend -> Effekt in Heimlieferung, Postlieferung (delivery address deviation -> effect in home delivery and post delivery)
 - [ ] Pendenzen erfassen, erledigen, löschen (save, complete, delete issues)
-- [ ] Abo für Kunden erstellen (Create subscriptions for customers)
+- [ ] Abo für Kunden erstellen, Vertriebe korrekt (Create subscriptions for customers)
 - [ ] Liste der Rechnungen korrekt (Correct list of invoices) 
 - [ ] Link für manuelle Rechnung erstellen funktioniert (Link for manual invoice creation works)
+- [ ] Abo Vertrieb wechseln, -> Körbe für offene Lieferplanungen bzw. Lieferungen, existierende offene Körbe werden gelöscht
 
 ## Personen
 ### Overview
@@ -189,3 +190,51 @@
 ### Detail
 - [ ] Daten korrekt (data is correct)
 - [ ] Update funktioniert -> Einfluss auf Ungeplante Lieferungen abotypBeschrieb, DepotlieferungAbo.abotypName, HeimlieferungAbo.abotypName, PostlieferungAbo.abotypName
+#### Vertrieb
+- [ ] Letzte Lieferung korrekt
+- [ ] Update funktioniert -> Einfluss auf Lieferung(Offen, Ungeplant).vertriebBeschrieb, DepotlieferungAbo.vertriebBeschrieb, HeimlieferungAbo.vertriebBeschrieb, PostlieferungAbo.vertriebBeschrieb
+- [ ] Lieferdaten erfassen, löschen -> Einfluss auf Lieferung create, delete
+
+## Produzenten
+### Overview
+- [ ] Alle Produzenten sind in der Overview sichtbar
+- [ ] Suche funktioniert ("Search" functionality works)
+- [ ] Export funktioniert ("Export" functionality works )
+- [ ] Produzent erstellen (customer creation)
+- [ ] Report Produzentenbrief funktioniert
+
+### Detail
+- [ ] Daten korrekt (data is correct)
+- [ ] Update funktioniert
+
+## Produkte
+### Overview
+- [ ] Alle Produkte sind in der Overview sichtbar
+- [ ] Suche funktioniert ("Search" functionality works)
+- [ ] Export funktioniert ("Export" functionality works )
+- [ ] Produkte können in-line erstellt werden
+- [ ] Produkte können in-line editiert werden
+- [ ] Produkte können in-line gelöscht werden
+
+## Projekt
+### Detail
+- [ ] Daten korrekt (data is correct)
+- [ ] Update funktioniert
+#### Dateien
+- [ ] Logo und Styles können hoch- und runtergeladen werden
+#### Unterhalt
+- [ ] Erfasste Nachrichten werden vor dem Login oder nach dem Login angezeigt
+- [ ] Unterhaltsmodus blockiert das Login auf Kundenportal
+#### Kontodaten
+- [ ] Haben Einfluss auf neu erstellte Rechnungen und Rechnungsdokumente
+#### Kundentypen
+- [ ] Daten sind korrekt, inkl. Anzahl
+- [ ] Neue Kundentypen können erfasst werden
+- [ ] Updates haben Einfluss auf Kunde.kundenTypen
+#### Produktekategorien
+- [ ] Produktekategorien könenn erfasst werden
+- [ ] Update funktioniert
+
+## Vorlagen
+- [ ] Definierte Vorlagen können überschrieben bzw. verändert werden
+- [ ] Vorlagen können heruntergeladen werden
