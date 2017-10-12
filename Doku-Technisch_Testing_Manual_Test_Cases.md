@@ -1,29 +1,27 @@
 # Admin
 ## Kunden
 ### Overview
-- [x] Alle Kunden sind in der Overview sichtbar (All the customers are visible in the Overview screen)
-- [x] Suche funktioniert ("Search" functionality works)
-- [x] Export funktioniert ("Export" functionality works )
-- [x] Kunde erstellen (customer creation)
+- [ ] Alle Kunden sind in der Overview sichtbar (All the customers are visible in the Overview screen)
+- [ ] Suche funktioniert ("Search" functionality works)
+- [ ] Export funktioniert ("Export" functionality works )
+- [ ] Kunde erstellen (customer creation)
 - [ ] Report Kundenbrief erstellen (Customer report creation)
 - [ ] Email versenden (Send email)
-- [x] Detail aufrufen (Detail overview)
+- [ ] Detail aufrufen (Detail overview)
 ### Detail
-- [x] Update funktioniert (update works)
-- [x] Ansprechpersonen hinzufügen, entfernen (Add a contact person)
+- [ ] Update funktioniert (update works)
+- [ ] Ansprechpersonen hinzufügen, entfernen (Add a contact person)
 - [ ] Lieferadresse abweichend -> Effekt in Heimlieferung, Postlieferung (delivery address deviation -> effect in home delivery and post delivery)
-Heimlieferung good but postlieferung cannot be seen after lieferplanung creation
-- [x] Pendenzen erfassen, erledigen, löschen (save, complete, delete issues)
-- [x] Abo für Kunden erstellen (Create subscriptions for customers)
-- [x] Liste der Rechnungen korrekt (Correct list of invoices) 
+- [ ] Pendenzen erfassen, erledigen, löschen (save, complete, delete issues)
+- [ ] Abo für Kunden erstellen (Create subscriptions for customers)
+- [ ] Liste der Rechnungen korrekt (Correct list of invoices) 
 - [ ] Link für manuelle Rechnung erstellen funktioniert (Link for manual invoice creation works)
-get : Cannot read property 'exp' of undefined
 
 ## Personen
 ### Overview
-- [x] Alle Personen sind in der Overview sichtbar (All persons are visible in the overview)
-- [x] Suche funktioniert ("Search" functionality works)
-- [x] Export funktioniert ("Export" functionality works)
+- [ ] Alle Personen sind in der Overview sichtbar (All persons are visible in the overview)
+- [ ] Suche funktioniert ("Search" functionality works)
+- [ ] Export funktioniert ("Export" functionality works)
 - [ ] Email versenden (Send email)
 
 ## Abos
@@ -31,7 +29,7 @@ get : Cannot read property 'exp' of undefined
 - [ ] Alle Abos sind in der Overview sichtbar (all the abos are visible)
 - [ ] Suche funktioniert ("Search" functionality works)
 - [ ] Export funktioniert ("Export" functionality works )
-- [ ] Rechnung (Anzahl Lieferungen/Bis Guthaben) für selektierte Abos erstellen Invoice (number of deliveries / Up credit) for selected subscriptions
+- [ ] Rechnung (Anzahl Lieferungen/Bis Guthaben) für selektierte Abos erstellen (Invoice (number of deliveries / Up credit) for selected subscriptions)
 - [ ] Email versenden (Send E-Mail)
 - [ ] Detail aufrufen (View detail)
 ### Detail
