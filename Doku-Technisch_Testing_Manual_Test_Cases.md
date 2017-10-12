@@ -160,3 +160,32 @@
 - [ ] Manuelles erledigen von Eingängen überprüfen
 - [ ] Bemerkung hinterlegen
 
+## Depots
+### Overview
+- [ ] Alle Depots sind in der Overview sichtbar
+- [ ] Suche funktioniert ("Search" functionality works)
+- [ ] Depotbrief erstellen funktioniert
+- [ ] Email an Kunden versenden funktioniert
+### Detail
+- [ ] Daten korrekt (data is correct)
+- [ ] Update funktioniert -> Einfluss auf DepotlieferungAbo.depotName (update works)
+
+## Touren
+### Overview
+- [ ] Alle Touren sind in der Overview sichtbar
+- [ ] Suche funktioniert ("Search" functionality works)
+- [ ] Email an Kunden versenden funktioniert
+### Detail
+- [ ] Daten korrekt (data is correct)
+- [ ] Update funktioniert -> Einfluss auf Tourlieferung.tourName, HeimlieferungAbo.tourName (update works)
+- [ ] Tourlieferungen lassen sich mittels Drag & Drop verändern -> Einfluss auf Tourlieferung.sort
+
+## Abotypen
+### Overview
+- [ ] Alle Abotypen sind in der Overview sichtbar
+- [ ] Suche funktioniert ("Search" functionality works)
+- [ ] Email an Kunden versenden funktioniert
+
+### Detail
+- [ ] Daten korrekt (data is correct)
+- [ ] Update funktioniert -> Einfluss auf Ungeplante Lieferungen abotypBeschrieb, DepotlieferungAbo.abotypName, HeimlieferungAbo.abotypName, PostlieferungAbo.abotypName
