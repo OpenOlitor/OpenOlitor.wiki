@@ -184,12 +184,20 @@
 ## Abotypen
 ### Overview
 - [ ] Alle Abotypen sind in der Overview sichtbar
-- [ ] Suche funktioniert ("Search" functionality works)
-- [ ] Email an Kunden versenden funktioniert
+- [ ] Suche funktioniert (Abotypen "Search" functionality works)
+- [ ] fur abotypen Email an Kunden versenden funktioniert 
+- [ ] Alle Zusatzabotypen sind in der Overview sichtbar
+- [ ] Suche funktioniert (zusatzabotypen "Search" functionality works)
+- [ ] fur zusatzabotypen Email an Kunden versenden funktioniert
 
-### Detail
+### Detail abotypen
 - [ ] Daten korrekt (data is correct)
 - [ ] Update funktioniert -> Einfluss auf Ungeplante Lieferungen abotypBeschrieb, DepotlieferungAbo.abotypName, HeimlieferungAbo.abotypName, PostlieferungAbo.abotypName
+
+### Detail zusatzabotypen
+- [ ] Daten korrekt (data is correct)
+- [ ] Update funktioniert 
+
 #### Vertrieb
 - [ ] Letzte Lieferung korrekt
 - [ ] Update funktioniert -> Einfluss auf Lieferung(Offen, Ungeplant).vertriebBeschrieb, DepotlieferungAbo.vertriebBeschrieb, HeimlieferungAbo.vertriebBeschrieb, PostlieferungAbo.vertriebBeschrieb
