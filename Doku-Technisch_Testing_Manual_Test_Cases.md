@@ -97,36 +97,36 @@
 
 ## Tourauslieferungen 
 ### Overview
-- [x] Alle Auslieferungen sind in der Overview sichtbar ( All deliveries are visible in the overview)
-- [x] Suche funktioniert ("Search" functionality works)
-- [-] Export funktioniert ("Export" functionality works)
+- [ ] Alle Auslieferungen sind in der Overview sichtbar ( All deliveries are visible in the overview)
+- [ ] Suche funktioniert ("Search" functionality works)
+- [ ] Export funktioniert ("Export" functionality works)
 - [ ] Lieferschein drucken (Print delivery note)
 - [ ] Lieferetiketten drucken (Print delivery labels)
 - [ ] Korbübersicht drucken (Print basket overview)
 - [ ] Als Ausgelifert markieren -> Effekt auf Guthaben der betroffenen Abos, Korbstatus (Mark as Ausgelifert -> Effect on Credits of affected subscriptions, Korbstatus) 
 ### Detail
-- [-] Daten korrekt (Data is correct )
+- [ ] Daten korrekt (Data is correct )
 - [ ] Lieferschein drucken (Print delivery note)
 - [ ] Lieferetiketten drucken (Print delivery labels)
 - [ ] Korbübersicht drucken (Print basket overview)
 - [ ] Als Ausgelifert markieren -> Effekt auf Guthaben der betroffenen Abos, Korbstatus (Mark as Ausgelifert -> Effect on Credits of affected subscriptions, Korbstatus)
-- [x] Position mittels Drag and Drop verändern (Tour delivery: Change position using drag and drop)
+- [ ] Position mittels Drag and Drop verändern (Tour delivery: Change position using drag and drop)
 
 ## Postauslieferungen
 ### Overview
-- [x] Alle Auslieferungen sind in der Overview sichtbar ( All deliveries are visible in the overview)
-- [x] Suche funktioniert ("Search" functionality works)
-- [-] Export funktioniert ("Export" functionality works)
-- [-] Lieferschein drucken (Print delivery note) Remark: if more than 1, it never finishes
-- [x] Lieferetiketten drucken (Print delivery labels)
-- [x] Korbübersicht drucken (Print basket overview)
+- [ ] Alle Auslieferungen sind in der Overview sichtbar ( All deliveries are visible in the overview)
+- [ ] Suche funktioniert ("Search" functionality works)
+- [ ] Export funktioniert ("Export" functionality works)
+- [ ] Lieferschein drucken (Print delivery note) Remark: if more than 1, it never finishes
+- [ ] Lieferetiketten drucken (Print delivery labels)
+- [ ] Korbübersicht drucken (Print basket overview)
 - [ ] Als Ausgelifert markieren -> Effekt auf Guthaben der betroffenen Abos, Korbstatus (Mark as Ausgelifert -> Effect on Credits of affected subscriptions, Korbstatus) 
 ### Detail
-- [x] Daten korrekt (Data is correct )
-- [x] Lieferschein drucken (Print delivery note)
-- [x] Lieferetiketten drucken (Print delivery labels)
-- [x] Korbübersicht drucken (Print basket overview)
-- [x] Als Ausgelifert markieren -> Effekt auf Guthaben der betroffenen Abos, Korbstatus (Mark as Ausgelifert -> Effect on Credits of affected subscriptions, Korbstatus)
+- [ ] Daten korrekt (Data is correct )
+- [ ] Lieferschein drucken (Print delivery note)
+- [ ] Lieferetiketten drucken (Print delivery labels)
+- [ ] Korbübersicht drucken (Print basket overview)
+- [ ] Als Ausgelifert markieren -> Effekt auf Guthaben der betroffenen Abos, Korbstatus (Mark as Ausgelifert -> Effect on Credits of affected subscriptions, Korbstatus)
 
 ## Rechnungen
 ### Overview
