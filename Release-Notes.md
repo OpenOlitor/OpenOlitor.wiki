@@ -18,23 +18,23 @@ Die erste Ausbaustufe der zweiten Hauptversion beinhaltet folgende Erweiterungen
 ## Rechnungspositionen
 Damit komplexere Angebote optimal abgerechnet werden können, haben wir Rechnungspositionen eingefügt. Erstellte Rechnungspositionen können per Kunde zusammen gefasst und Rechnungen generiert werden.
 
-[Bild]
+![Wizard zum Erstellen von Rechnungspositionen für Abos](https://raw.githubusercontent.com/OpenOlitor/OpenOlitor/prod/images/release-notes/v2.0.x/rechnungspositionen.png)
 
 ## Zusatzabos
 Neu können an ein bestehendes Abo Zusatzabos angehängt werden. Die Lieferdaten werden vom Hauptabo übernommen und in der Auslieferung erscheinen diese als Zusatz zum Hauptabo.
 
-[Bild]
+![Zusatzabo in der LIeferplanung](https://raw.githubusercontent.com/OpenOlitor/OpenOlitor/prod/images/release-notes/v2.0.x/zusatzabo.png)
 
 ## Auswertungen
 Da jede Initiative andere Anforderungen an die notwendigen Datenauswertungen hat, wurde eine generische Auswertungsmöglichkeit geschaffen. Die Erfassung von Auswertungen bedingt Datenbank-Wissen. Die einmal erfassten SQL-Abfragen können dann anschliessend einfach ausgeführt und die zusammen getragenen Daten exportiert werden.
 
-[Bild]
+![Praktisch beliebige Auswertungen können erstellt werden](https://raw.githubusercontent.com/OpenOlitor/OpenOlitor/prod/images/release-notes/v2.0.x/auswertungen.png)
 
 ## UX Überarbeitung
 Aufgrund der gesammelten Erfahrungen der letzten Monate wurde das Backend hinsichtlich einer optimalen Nutzung angepasst. Dabei wurde die Menüstruktur überarbeitet, die Anzeige der Detail- und Wizard-Elemente verändert sowie viele weitere Detailanpassungen vorgenommen.
 Zudem wurde ein Dashboard eingefügt, welches einige wichtige Informationen zusammenfasst und den Admins als erste Seite zur Verfügung steht.
 
-[Bild]
+![Ein Teil der neuen Menüstruktur](https://raw.githubusercontent.com/OpenOlitor/OpenOlitor/prod/images/release-notes/v2.0.x/restructured-menu.png)
 
 ## Architektur
 Die Software-Architektur wurde insbesondere auf Seiten der Datenhaltung etwas überarbeitet und einige 
