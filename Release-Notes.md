@@ -3,7 +3,12 @@ Die Versionsnummer von OpenOlitor setzt sich folgendermassen zusammen:
 
 `[Hauptversion].[Ausbaustufe].[Fix]`
 
-Hauptversion und Ausbaustufe sind jeweils die erwähnten Projekte hinweg die selben. Fixes können auch nur auf einem Projekt nachgereicht werden. Die aktuelle Version von Frontend und Backend kann in der unteren rechten Ecke der Applikation eingesehen werden.
+Hauptversion und Ausbaustufe sind jeweils über alle Haupt-Projekte hinweg die selben. Es sind dies die folgenden:
+* [OpenOlitor-Server](https://github.com/OpenOlitor/openolitor-server)
+* [OpenOlitor-Client-Adminportal](https://github.com/OpenOlitor/openolitor-client-admin)
+* [OpenOlitor-Client-Kundenportal](https://github.com/OpenOlitor/openolitor-client-kundenportal)
+
+Fixes können auch nur auf einem Projekt nachgereicht werden. Die aktuelle Version von Frontend und Backend kann in der unteren rechten Ecke der Applikation eingesehen werden.
 
 [Bild]
 
