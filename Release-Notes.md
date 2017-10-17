@@ -37,7 +37,7 @@ Zudem wurde ein Dashboard eingefügt, welches einige wichtige Informationen zusa
 ![Ein Teil der neuen Menüstruktur](https://raw.githubusercontent.com/OpenOlitor/OpenOlitor/prod/images/release-notes/v2.0.x/restructured-menu.png)
 
 ## Architektur
-Die Software-Architektur wurde insbesondere auf Seiten der Datenhaltung etwas überarbeitet und einige 
+Die Software-Architektur wurde insbesondere auf Seiten der Datenhaltung etwas überarbeitet und einige eingesetzte Bibliotheken aktualisiert.
 
 # Version 1.0.x (Herbst 2016)
 Die erste Version von OpenOlitor wurde im Herbst 2016 veröffentlicht und bis Sommer 2017 ergänzt und verbessert. Folgende Module sind darin enthalten:
