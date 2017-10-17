@@ -15,7 +15,13 @@ Zu OpenOlitor sind die folgenden Online-Informationen verfügbar:
 
 ## Bienvenue sur le site Github de OpenOlitor
 
-La traduction va suivre....
+Les informations suivantes sont à votre disposition:
+
+* [www.openolitor.org](http://www.openolitor.org/fr/): Notre page web principle vous fournit plain d'informations de base, décrit les modules couvert par OpenOlitor, l'organisation des personnes impliquées et le financement. En plus vous y trouvez des informations actuelles, des propositions pour une collaboration au projet, nos coordonées et une possibilité de s'inscire au newsletter.
+
+* La documententation est à disposition sur ce Wiki. Les chapitres ce trouvent dans la navigation à droite.
+
+* Il y a un autre Wiki reservé à l'équipe activement impliqué dans le projet. Il sert à coordoner les travaux ainsi qu'à l'élaboration de textes et pour sauver les PV des séances.
 
 ## Welcome at OpenOlitor
 
