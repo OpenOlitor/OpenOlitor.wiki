@@ -10,7 +10,7 @@ Hauptversion und Ausbaustufe sind jeweils über alle Haupt-Projekte hinweg die s
 
 Fixes können auch nur auf einem Projekt nachgereicht werden. Die aktuelle Version von Frontend und Backend kann in der unteren rechten Ecke der Applikation eingesehen werden.
 
-[Bild]
+![Version Info at the bottom right](https://raw.githubusercontent.com/OpenOlitor/OpenOlitor/prod/images/release-notes/v2.0.x/version-info.png)
 
 # Version 2.0.x (Oktober 2017)
 Die erste Ausbaustufe der zweiten Hauptversion beinhaltet folgende Erweiterungen und Anpassungen:
