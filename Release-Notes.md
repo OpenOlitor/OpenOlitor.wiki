@@ -15,17 +15,25 @@ Fixes können auch nur auf einem Projekt nachgereicht werden. Die aktuelle Versi
 # Version 2.0.x (Oktober 2017)
 Die erste Ausbaustufe der zweiten Hauptversion beinhaltet folgende Erweiterungen und Anpassungen:
 
+## Rechnungspositionen
+Damit komplexere Angebote optimal abgerechnet werden können, haben wir Rechnungspositionen eingefügt. Erstellte Rechnungspositionen können per Kunde zusammen gefasst und Rechnungen generiert werden.
+
+[Bild]
+
 ## Zusatzabos
 Neu können an ein bestehendes Abo Zusatzabos angehängt werden. Die Lieferdaten werden vom Hauptabo übernommen und in der Auslieferung erscheinen diese als Zusatz zum Hauptabo.
+
 [Bild]
 
 ## Auswertungen
 Da jede Initiative andere Anforderungen an die notwendigen Datenauswertungen hat, wurde eine generische Auswertungsmöglichkeit geschaffen. Die Erfassung von Auswertungen bedingt Datenbank-Wissen. Die einmal erfassten SQL-Abfragen können dann anschliessend einfach ausgeführt und die zusammen getragenen Daten exportiert werden.
+
 [Bild]
 
 ## UX Überarbeitung
 Aufgrund der gesammelten Erfahrungen der letzten Monate wurde das Backend hinsichtlich einer optimalen Nutzung angepasst. Dabei wurde die Menüstruktur überarbeitet, die Anzeige der Detail- und Wizard-Elemente verändert sowie viele weitere Detailanpassungen vorgenommen.
 Zudem wurde ein Dashboard eingefügt, welches einige wichtige Informationen zusammenfasst und den Admins als erste Seite zur Verfügung steht.
+
 [Bild]
 
 ## Architektur
