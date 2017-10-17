@@ -1,5 +1,7 @@
 ### Dokumentation
 
+[OpenOlitor-Versionen](https://github.com/OpenOlitor/OpenOlitor/wiki/release-notes)
+
 [Doku nach Menupunkten](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Menupunkten)
 
 [Doku nach Masken](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-nach-Masken)
