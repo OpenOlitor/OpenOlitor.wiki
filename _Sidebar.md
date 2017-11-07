@@ -31,3 +31,4 @@
 [Docu des composantes Web]
 
 ### Documentation (en)
+[Technical documentation](https://github.com/OpenOlitor/OpenOlitor/wiki/technical-documentation)
