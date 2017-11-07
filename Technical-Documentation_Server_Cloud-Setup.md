@@ -6,7 +6,7 @@ All necessary configurations can be found in the file [manifest.yml] (https://gi
 * domain*
 * name*
 * memory
-* # instances
+* \# instances
 * Path of the file to be installed
 
 (*) must to be changed during deployment to other environments
