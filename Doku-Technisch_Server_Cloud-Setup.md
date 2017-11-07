@@ -6,7 +6,7 @@ Alle notwendigen Konfigurationen finden sich in der Datei [manifest.yml](https:/
 * domain*
 * name*
 * memory
-* # instanzen
+* \# instanzen
 * Pfad der zu installierenden Datei
 
 (*) müssen beim Deployment auf andere Umgebungen geändert werden
