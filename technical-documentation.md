@@ -35,7 +35,7 @@
 
 * [Client: Dev-Setup](https://github.com/OpenOlitor/OpenOlitor/wiki/Technical-Documentation_Client_Dev-Setup)
 * [Client: Cloud-Setup](https://github.com/OpenOlitor/OpenOlitor/wiki/Technical-Documentation_Client_Cloud-Setup)
-
+* [Release new Client-Core](https://github.com/OpenOlitor/OpenOlitor/wiki/Technical-Documentation_Client_core_release)
 ### Other technical components and projects
 
 [GitHub Project: Scripts zum Packen des Clients](https://github.com/OpenOlitor/openolitor-client-package)
