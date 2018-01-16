@@ -70,6 +70,16 @@
 - [ ] Produkte und Abotyp Drag and Drop
 - [ ] Depot/Tour/Post Auslieferungen anzeigen
 
+If lieferplanung open:
+- [ ] If a subscription is created and it is active for the dates of the lieferplanung, the lieferplanung must plan this subscription
+- [ ] If a subscription is deleted and it is was active for the dates of the lieferplanung, the lieferplanung must delete this subscription
+- [ ] If a subscription that was inactive for the lieferplanung is modified to be active, the lieferplanung must plan this subscription
+- [ ] If a subscription that was active for the lieferplanung is modified to be inactive, the lieferplanung must delete this subscription
+- [ ] If an additional subscription is created and it is active for the dates of the lieferplanung, the lieferplanung must plan this additional subscription
+- [ ] If a additional subscription is deleted and it is was active for the dates of the lieferplanung, the lieferplanung must delete this additional subscription
+- [ ] If a additional subscription that was inactive for the lieferplanung is modified to be active, the lieferplanung must plan this additional subscription
+- [ ] If a additional subscription that was active for the lieferplanung is modified to be inactive, the lieferplanung must delete this additional subscription
+
 ## Abrechnungen
 ### Overview
 - [ ] Alle Abrechnungen sind in der Overview sichtbar
