@@ -72,14 +72,14 @@
 
 If lieferplanung open:
 - [x] If a subscription is created and it is active for the dates of the lieferplanung, the lieferplanung must plan this subscription
-- [] If a subscription is deleted and it is active for the dates of the lieferplanung, the lieferplanung must delete this subscription
+- [ ] If a subscription is deleted and it is active for the dates of the lieferplanung, the lieferplanung must delete this subscription
 - [x] If a subscription that was inactive (out of lieferplanung dates) for the lieferplanung is modified to be active (in the lieferplanung dates), the lieferplanung must plan this subscription
 - [x] If a subscription that was active (in the lieferplanung dates) for the lieferplanung is modified to be inactive (out of lieferplanung dates), the lieferplanung must delete this subscription
-- [] If a new subscription type is created and a new subscription is created for the dates of the lieferplanung, the lieferplanung must plan this subscription
+- [ ] If a new subscription type is created and a new subscription is created for the dates of the lieferplanung, the lieferplanung must plan this subscription
 - [x] If an additional subscription is created and it is active for the dates of the lieferplanung, the lieferplanung must plan this additional subscription
 - [x] If an additional subscription is deleted and it is was active for the dates of the lieferplanung, the lieferplanung must delete this additional subscription
 - [x] If an additional subscription that was inactive(out of lieferplanung dates) for the lieferplanung is modified to be active(in the lieferplanung dates), the lieferplanung must plan this additional subscription
-- [] If an additional subscription that was active(in the lieferplanung dates) for the lieferplanung is modified to be inactive(out of lieferplanung dates), the lieferplanung must delete this additional subscription
+- [ ] If an additional subscription that was active(in the lieferplanung dates) for the lieferplanung is modified to be inactive(out of lieferplanung dates), the lieferplanung must delete this additional subscription
 
 ## Abrechnungen
 ### Overview
