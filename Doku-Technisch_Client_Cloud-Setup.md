@@ -6,7 +6,7 @@ Alle notwendigen Konfigurationen finden sich in der Datei [manifest.yml](https:/
 * domain*
 * name*
 * memory
-* # instanzen
+* &#35; instanzen
 * Pfad der zu installierenden Datei
 * Buildpack (damit die Scala-App im Java-Container ausgeführt wird)
 * Umgebungsvariablen:
