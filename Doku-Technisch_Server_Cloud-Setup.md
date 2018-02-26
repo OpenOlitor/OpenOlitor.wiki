@@ -18,5 +18,8 @@ Folgende Schritte müssen durchgeführt werden, um ein Deployment von der Konsol
 * Applikation in CF pushen: `cf push`
 * Fertig :)
 
+Weitere, allgemeine [Cloud-Foundry spezifische Dokumentation](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_CF).
 
+# Weitere Cloud-Plattformen
 In Zukunft können hier Anleitungen weiterer Cloud-Plattformen hinzu kommen.
+Falls Sie OpenOlitor auf einer anderen Plattform betreiben, dann tragen Sie bitte zur Dokumentation bei. Danke!
