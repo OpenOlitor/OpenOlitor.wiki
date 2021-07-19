@@ -38,6 +38,8 @@
 * [Release new Client-Core](https://github.com/OpenOlitor/OpenOlitor/wiki/Technical-Documentation_Client_core_release)
 ### Other technical components and projects
 
+[Hosting OpenOlitor on your own server with local storage and without docker](https://github.com/OpenOlitor/OpenOlitor/wiki/Hosting-OpenOlitor-on-your-own-server-with-local-storage-and-without-docker)
+
 [GitHub Project: Scripts zum Packen des Clients](https://github.com/OpenOlitor/openolitor-client-package)
 
 [GitHub Project: Deploybarer Server zur Konvertierung von ODF-Dateien in PDF](https://github.com/OpenOlitor/openolitor-tools-pdf)
