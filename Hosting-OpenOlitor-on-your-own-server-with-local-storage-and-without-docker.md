@@ -76,6 +76,8 @@ Pre-create the database schema by running the commands from [here](https://githu
 
 Note: Your will need around 6GB of RAM and some patience to compile the server.
 
+Install `sbt` and the java 8 runtime.
+
 ### clone the repo
 
 In a directory for the backend server, clone the repo
