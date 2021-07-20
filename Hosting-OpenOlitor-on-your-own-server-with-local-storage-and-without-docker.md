@@ -146,7 +146,7 @@ After=network.target
 
 [Service]
 User=openolitor
-WorkingDirectory=/opt/openolitor-server
+WorkingDirectory=/opt/openolitor
 ExecStart=sbt run -Dconfig.file=/etc/openolitor.conf
 Restart=on-failure
 Nice=10
