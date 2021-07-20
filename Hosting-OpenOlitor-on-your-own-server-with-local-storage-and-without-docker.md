@@ -32,7 +32,8 @@ npm install
 
 ### configure backend API URLs in your frontend
 
-modify `app/environments/config.js`: replace `server:8080` with the base URL to your frontend
+Modify `app/environments/config.js`: replace `server:8080` with the base URL to your frontend.
+Also replace "dev" with "prod" for the ENV value to get rid of the notice with login credentials for testing purposes.
 
 ### build the frontends
 
