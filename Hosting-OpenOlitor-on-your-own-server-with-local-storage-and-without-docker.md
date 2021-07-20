@@ -165,4 +165,4 @@ Frontends: You will need to apply the modifications from your prior `config.js` 
 
 Backend: Check for changes in the configuration file and merge them to your `/etc/openolitor.conf` if need be.
 
-You might want to use symlinks pointing to the currently active version, e. g. `/opt/openolitor-server -> /opt/openolitor-server-2.4.16` and simply update the symlink to the directory of the new release before restarting the backend server or systemd service. Of course, you can do the same for the frontends.
+You might want to use symlinks pointing to the currently active version, e. g. `/opt/openolitor -> /opt/openolitor-server-2.4.16` and simply update the symlink to the directory of the new release before restarting the backend server or systemd service. Of course, you can do the same for the frontends.
