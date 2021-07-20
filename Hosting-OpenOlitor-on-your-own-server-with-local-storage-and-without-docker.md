@@ -167,3 +167,170 @@ Frontends: You will need to apply the modifications from your prior `config.js` 
 Backend: Check for changes in the configuration file and merge them to your `/etc/openolitor.conf` if need be.
 
 You might want to use symlinks pointing to the currently active version, e. g. `/opt/openolitor -> /opt/openolitor-server-2.4.16` and simply update the symlink to the directory of the new release before restarting the backend server or systemd service. Of course, you can do the same for the frontends.
+
+You can also simply use the following script to automate the update procedure.
+
+### Update with script
+Don't forget to adjust the variables.
+```
+#!/bin/bash
+
+##### Adjust these #####
+# Set the versions to install
+server_version="2.4.16"
+client_version="2.4.8"
+# Where to put the backend and the frontend
+put_server_in="/opt"
+put_client_in="/srv"
+# The URL to your OpenOlitor instance (should be the same as in nginx)
+client_url="http://openolitor.example.com"
+# The system user running the backend (should be the same as in the systemd unit)
+user=openolitor
+# The user your webserver runs with
+webserver_user=http
+
+
+# Check for correct nodejs version
+if [[ $(node -v) != "v12.21.0" ]]; then
+	echo "Please install nodejs 12.21.0"
+	exit 1
+fi
+
+
+# Ask for confirmation
+echo "This will download and install backend $server_version and frontend $client_version."
+printf "Continue? [y/N]: "
+read -r confirmation
+if [[ ! $confirmation == "y" ]]; then
+	echo "Aborting."
+	exit 0
+fi
+
+
+# Check if the versions to install are already present
+echo "Checking for installed versions"
+if [[ -d $put_server_in/openolitor-$server_version || -d $put_client_in/openolitor-$client_version ]]; then
+	echo "Version to be downloaded is already installed. Aborting."
+	exit 1
+fi
+
+
+# Download the releases
+echo "Download the releases"
+curl -L https://github.com/OpenOlitor/openolitor-server/archive/refs/tags/$server_version.tar.gz --output openolitor-server.tar.gz || { echo 'Download failed' ; exit 1; }
+curl -L https://github.com/OpenOlitor/openolitor-client-kundenportal/archive/refs/tags/$client_version.tar.gz --output openolitor-client-kundenportal.tar.gz || { echo 'Download failed' ; exit 1; }
+curl -L https://github.com/OpenOlitor/openolitor-client-admin/archive/refs/tags/$client_version.tar.gz --output openolitor-client-admin.tar.gz || { echo 'Download failed' ; exit 1; }
+
+# Unpack and remove the archives
+echo "Unpack and remove the archives"
+tar -xf openolitor-server.tar.gz || { echo 'Failed to unpack' ; exit 1; }
+rm openolitor-server.tar.gz
+tar -xf openolitor-client-kundenportal.tar.gz || { echo 'Failed to unpack' ; exit 1; }
+rm openolitor-client-kundenportal.tar.gz
+tar -xf openolitor-client-admin.tar.gz || { echo 'Failed to unpack' ; exit 1; }
+rm openolitor-client-admin.tar.gz
+
+
+# Backend Server
+echo "Backend server"
+
+# Move the server in place
+echo "Move the server to $put_server_in/openolitor-server-$server_version"
+sudo mv openolitor-server-$server_version $put_server_in/
+
+# Set the server to be owned by the openolitor system user
+echo "Set the server to be owned by $user"
+sudo chown -R $user:$user $put_server_in/openolitor-server-$server_version
+
+
+# Frontend client kundenportal
+echo "Frontend client kundenportal"
+cd openolitor-client-kundenportal-$client_version || exit
+
+# Install dependencies
+echo "Install dependencies"
+rm package-lock.json
+npm install || { echo 'Failed to install dependencies' ; exit 1; }
+
+# Configure server URL in client and set ENV to prod
+echo "Set $client_url in the config.js"
+sed -i "s|http://localhost:8080|$client_url|g" app/environments/config.js
+echo "Set ENV to prod"
+sed -i 's|"dev"|"prod"|g' app/environments/config.js
+
+# Build the frontend
+echo "Build the kundenportal frontend"
+./node_modules/grunt/bin/grunt build || { echo 'Failed to build frontend' ; exit 1; }
+
+cd ..
+
+
+# Frontend client admin
+echo "Frontend client admin"
+cd openolitor-client-admin-$client_version || exit
+
+# Install dependencies
+echo "Install dependencies"
+rm package-lock.json
+npm install || { echo 'Failed to install dependencies' ; exit 1; }
+
+# Configure server URL in client and set ENV to prod
+echo "Set $client_url in the config.js"
+sed -i "s|http://localhost:8080|$client_url|g" app/environments/config.js
+echo "Set ENV to prod"
+sed -i 's|"dev"|"prod"|g' app/environments/config.js
+
+# Build the frontend
+echo "Build the admin frontend"
+./node_modules/grunt/bin/grunt build || { echo 'Failed to build frontend' ; exit 1; }
+
+cd ..
+
+
+# Move the built frontends to the webserver root
+echo "Move the built frontends to $put_client_in/openolitor-$client_version"
+sudo mv openolitor-client-kundenportal-$client_version/dist $put_client_in/openolitor-$client_version
+sudo mv openolitor-client-admin-$client_version/dist $put_client_in/openolitor-$client_version/admin
+
+# Clean up
+echo "Clean up openolitor-client-kundenportal-$client_version"
+rm -r openolitor-client-kundenportal-$client_version
+echo "Clean up openolitor-client-admin-$client_version"
+rm -r openolitor-client-admin-$client_version
+
+# Set the client frontends to be owned by the webserver user
+echo "Set the frontends to be owned by the webserver user $webserver_user"
+sudo chown -R $webserver_user:$webserver_user $put_client_in/openolitor-$client_version
+
+
+# Display a diff between the old and the new backend configuration file
+# and remind to merge differences if need be
+if [[ -f /etc/openolitor.conf ]]; then
+        echo "You might want to merge differences with the new backend config file:"
+        diff -u /etc/openolitor.conf $put_server_in/openolitor-server-$server_version/src/main/resources/application.conf
+fi
+
+
+# Ask if the symlinks should be updated to point to the new version
+printf "Update symlinks to point to the newer version? [y/N]: "
+read -r update_symlinks
+if [[ $update_symlinks == "y" ]]; then
+	# Backend
+	echo "Update backend symlink"
+	sudo unlink $put_server_in/openolitor
+	sudo ln -s $put_server_in/openolitor-server-$server_version $put_server_in/openolitor
+	# Frontend
+	echo "Update frontend symlink"
+	sudo unlink $put_client_in/openolitor
+	sudo ln -s $put_client_in/openolitor-$client_version $put_client_in/openolitor
+fi
+
+
+# Ask if the backend systemd service should be restarted
+printf "Restart the systemd openolitor.service? [y/N]: "
+read -r restart_backend
+if [[ $restart_backend == "y" ]]; then
+	echo "Restart systemd openolitor.service"
+	sudo systemctl restart openolitor.service
+fi
+```
