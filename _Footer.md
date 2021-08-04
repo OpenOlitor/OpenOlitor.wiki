@@ -1,1 +1,1 @@
-Verein OpenOlitor [www.openolitor.ch](http://www.openolitor.ch)
+Verein OpenOlitor [www.openolitor.org](http://www.openolitor.org)
