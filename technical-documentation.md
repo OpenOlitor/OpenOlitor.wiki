@@ -33,8 +33,8 @@
 
 [GitHub Project: Client-Core](https://github.com/OpenOlitor/openolitor-client-core)
 
-* [Client: Dev-Setup](https://github.com/OpenOlitor/OpenOlitor/wiki/Technical-Documentation_Client_Dev-Setup)
-* [Client: Cloud-Setup](https://github.com/OpenOlitor/OpenOlitor/wiki/Technical-Documentation_Client_Cloud-Setup)
+* [Client: Dev-Setup](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Client_Ent-Setup)
+* [Client: Cloud-Setup](https://github.com/OpenOlitor/OpenOlitor/wiki/Doku-Technisch_Client_Cloud-Setup)
 * [Release new Client-Core](https://github.com/OpenOlitor/OpenOlitor/wiki/Technical-Documentation_Client_core_release)
 ### Other technical components and projects
 
