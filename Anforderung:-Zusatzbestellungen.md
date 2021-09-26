@@ -1,6 +1,6 @@
 _Dieser Anforderungsbeschrieb wurde in einem Austausch mit einer Solawi erstellt._
 
-Wir hatten bereits früher überlegt, wie Zusatzbestellungen abgedeckt werden könnten. Viele der Elemente sind sehr ähnlich. Kurz zusammengefasst, könnte eine Zusatzbestellung mit dem vorliegenden Konzept wie folgt abgedeckt werden:
+Wir hatten bereits früher überlegt, wie Zusatzbestellungen abgedeckt werden könnten. Viele der Elemente sind sehr ähnlich. Kurz zusammengefasst, könnte eine Zusatzbestellung mit dem [vorliegenden Konzept](https://github.com/OpenOlitor/OpenOlitor/wiki/Anforderung:-Individuelle-Anpassung-der-Mengen-pro-Korb) wie folgt abgedeckt werden:
 
 1. Es wird ein (Zusatz-)Abotyp `Zusatzbestellung` erstellt.
 2. Dieser wird allen Kunden resp. Abos hinzugefügt.
