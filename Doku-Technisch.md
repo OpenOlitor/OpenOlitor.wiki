@@ -43,3 +43,7 @@
 [GitHub Projekt: Scripts zum Packen des Clients](https://github.com/OpenOlitor/openolitor-client-package)
 
 [GitHub Projekt: Deploybarer Server zur Konvertierung von ODF-Dateien in PDF](https://github.com/OpenOlitor/openolitor-tools-pdf)
+
+### Best Practices
+
+* [Minio Migration](https://github.com/OpenOlitor/OpenOlitor/wiki/MinioMigration)
