@@ -48,7 +48,7 @@ Minio changed the way it stores data in local datastores (your disk). Unfortunat
         ipv4_address: 172.16.0.3
 
   s3:
-    image: minio
+    image: minio/minio
     restart: unless-stopped
     volumes:
       - ./data/s3new:/data
