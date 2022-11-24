@@ -9,6 +9,7 @@ Minio changed the way it stores data in local datastores (your disk). Unfortunat
 3. pull minio 
    - `docker-compose pull s3 `
 4. recreate the s3 services   
+   - `docker-compose up -d s3old s3`
 5. install minio-client on a system that has access to the two minio-instances (e.ie. docker-compose host)    
 6. connect minio-client to the two systems (credentials as in docker-compose.yml)
    - `mc alias set s3old http://localhost:9050 [minio-user] [minio-pwd]`
