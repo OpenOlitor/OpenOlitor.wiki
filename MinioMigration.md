@@ -59,7 +59,7 @@ Minio changed the way it stores data in local datastores (your disk). Unfortunat
     command: server /data
     ## depending on network setup
     ports:
-      - "9050:9000"
+      - "9060:9000"
     healthcheck:
       test: ["CMD", "curl", "-f", "http://s3:9000/minio/health/live"]
       interval: 30s
