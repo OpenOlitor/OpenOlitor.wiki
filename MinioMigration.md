@@ -3,7 +3,7 @@ Minio changed the way it stores data in local datastores (your disk). Unfortunat
 1. modify docker-compose.yml file: 
    - add new s3 service (latest minio version)
    - rename old s3 service
-   - Example
+   - [See example](#example-of-docker-composeyml-with-second-minio-instance)
 2. stop s3 service
    - `docker-compose stop s3`
 3. pull minio 
